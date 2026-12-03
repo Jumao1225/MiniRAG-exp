@@ -1,0 +1,31 @@
+{
+  "LiHua-World": {
+    "documents": 442,
+    "queries": 637,
+    "types": {
+      "Multi": 66,
+      "Single": 506,
+      "Null": 65
+    },
+    "source": "https://github.com/HKUDS/MiniRAG",
+    "sha256": {
+      "dataset/LiHua-World/data/LiHuaWorld.zip": "aac215cda60dd4aefb37fb8da8e68cee7ba1178c11056adc185dafbc79d7941e",
+      "dataset/LiHua-World/qa/query_set.json": "7662f32334d3c65423ad3cf765a2aca5a69450ef1459fd4c9860716a915dbbab"
+    }
+  },
+  "MultiHop-RAG": {
+    "documents": 609,
+    "queries": 2556,
+    "types": {
+      "inference_query": 816,
+      "comparison_query": 856,
+      "null_query": 301,
+      "temporal_query": 583
+    },
+    "source": "https://huggingface.co/datasets/yixuantt/MultiHopRAG",
+    "sha256": {
+      "dataset/MultiHop-RAG/raw/corpus.json": "20b61b5ab84de84a927420c5d265b7ec8d859ae49980699958a787ade9e4d28f",
+      "dataset/MultiHop-RAG/raw/MultiHopRAG.json": "03cfb4926461f868684903aadc8024447bdda5bb3f6804741424cce338515bff"
+    }
+  }
+}

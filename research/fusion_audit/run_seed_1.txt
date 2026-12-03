@@ -1,0 +1,331 @@
+{
+  "snapshot": {
+    "documents": 59,
+    "chunks": 60,
+    "nodes": {
+      "total": 189,
+      "multi_source": 39,
+      "description_source_count_mismatch": 12,
+      "equal_count_over_five": 5,
+      "multiple_chat_timestamps": 39,
+      "missing_source_references": 0
+    },
+    "edges": {
+      "total": 241,
+      "multi_source": 29,
+      "description_source_count_mismatch": 5,
+      "equal_count_over_five": 3,
+      "multiple_chat_timestamps": 29,
+      "missing_source_references": 0
+    },
+    "fully_covered_answerable_queries": 29,
+    "covered_query_types": {
+      "Multi": 3,
+      "Single": 26
+    }
+  },
+  "controlled_probes": {
+    "independent_provenance_lists": {
+      "merged_description_order": [
+        "event0 location0 detail0",
+        "event1 location1 detail1",
+        "event10 location10 detail10",
+        "event11 location11 detail11",
+        "event2 location2 detail2",
+        "event3 location3 detail3",
+        "event4 location4 detail4",
+        "event5 location5 detail5",
+        "event6 location6 detail6",
+        "event7 location7 detail7",
+        "event8 location8 detail8",
+        "event9 location9 detail9"
+      ],
+      "merged_source_order": [
+        "chunk-5",
+        "chunk-9",
+        "chunk-11",
+        "chunk-2",
+        "chunk-10",
+        "chunk-4",
+        "chunk-3",
+        "chunk-1",
+        "chunk-0",
+        "chunk-6",
+        "chunk-8",
+        "chunk-7"
+      ],
+      "positional_mismatch_count": 11,
+      "queries_losing_true_source": 6,
+      "total_controlled_queries": 12,
+      "example": {
+        "query": "event0 location0 detail0",
+        "selected_sources": [
+          "chunk-5",
+          "chunk-9",
+          "chunk-11",
+          "chunk-2",
+          "chunk-10",
+          "chunk-4"
+        ],
+        "true_source": "chunk-0",
+        "wrong_description_source_pairs": 6,
+        "true_source_retained": false
+      },
+      "actual_path2chunk_sources": [
+        "seed-source",
+        "chunk-5",
+        "chunk-9",
+        "chunk-11",
+        "chunk-2",
+        "chunk-10",
+        "chunk-4"
+      ],
+      "paired_record_control_retained": 12
+    },
+    "first_edge_only": {
+      "expected_edge_sources": [
+        "edge-ab",
+        "edge-bc"
+      ],
+      "selected": [
+        "edge-ab",
+        "node-a",
+        "node-b",
+        "node-c"
+      ],
+      "second_edge_missing": true
+    },
+    "last_path_only": {
+      "earlier_path_score_components": [
+        9,
+        9
+      ],
+      "last_path_score_components": [
+        0,
+        0
+      ],
+      "selected": [
+        "seed",
+        "distractor"
+      ],
+      "earlier_evidence_missing": true
+    },
+    "description_cache_collision": {
+      "selected": [
+        "seed",
+        "evidence-b"
+      ],
+      "second_entity_source_missing": true,
+      "cause": "Distinct nodes use the first description string as cache key."
+    },
+    "in_memory_implementation_repairs": {
+      "all_edge_sources": [
+        "edge-ab",
+        "edge-bc",
+        "node-a",
+        "node-b",
+        "node-c"
+      ],
+      "all_path_sources": [
+        "seed",
+        "gold-evidence",
+        "distractor"
+      ],
+      "entity_key_cache_sources": [
+        "seed",
+        "evidence-b",
+        "evidence-c"
+      ],
+      "production_code_modified": false
+    },
+    "relation_fusion": {
+      "input_records": [
+        {
+          "description": "Alice invited Bob on January 1",
+          "source_id": "january",
+          "keywords": "invitation",
+          "weight": 1
+        },
+        {
+          "description": "Bob paid Alice on February 1",
+          "source_id": "february",
+          "keywords": "payment",
+          "weight": 1
+        }
+      ],
+      "merged_edge": {
+        "weight": 2,
+        "description": "Alice invited Bob on January 1<SEP>Bob paid Alice on February 1",
+        "keywords": "invitation<SEP>payment",
+        "source_id": "february<SEP>january"
+      },
+      "note": "Descriptions still contain dates/directions as text; structured record binding is absent."
+    }
+  },
+  "real_graph_fallback_probes": [
+    {
+      "query_id": "32",
+      "question": "Who introduced the bread delivery service and recommend Alice for the delivery?",
+      "gold_timestamps": [
+        "20260318_15:00",
+        "20260329_13:00"
+      ],
+      "fixed_seed": "\"ALICE\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-7caeaad985c94ff88810184741a0a0d5",
+        "chunk-5236b78b5d4233e67f96fd08819486b5"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260329_13:00"
+        ],
+        [
+          "20260531_08:01"
+        ]
+      ],
+      "gold_recall": 0.5,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    },
+    {
+      "query_id": "32",
+      "question": "Who introduced the bread delivery service and recommend Alice for the delivery?",
+      "gold_timestamps": [
+        "20260318_15:00",
+        "20260329_13:00"
+      ],
+      "fixed_seed": "\"BREAD DELIVERY\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-5236b78b5d4233e67f96fd08819486b5",
+        "chunk-b73e3ba6c4ff76878f47a5c79831bc0f"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260531_08:01"
+        ],
+        [
+          "20260502_08:14"
+        ]
+      ],
+      "gold_recall": 0.0,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    },
+    {
+      "query_id": "115",
+      "question": "What is the address where Li Hua wants the bread delivery to be made?",
+      "gold_timestamps": [
+        "20260314_17:00"
+      ],
+      "fixed_seed": "\"ALICE\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-7caeaad985c94ff88810184741a0a0d5",
+        "chunk-5236b78b5d4233e67f96fd08819486b5"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260329_13:00"
+        ],
+        [
+          "20260531_08:01"
+        ]
+      ],
+      "gold_recall": 0.0,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    },
+    {
+      "query_id": "115",
+      "question": "What is the address where Li Hua wants the bread delivery to be made?",
+      "gold_timestamps": [
+        "20260314_17:00"
+      ],
+      "fixed_seed": "\"BREAD DELIVERY\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-5236b78b5d4233e67f96fd08819486b5",
+        "chunk-b73e3ba6c4ff76878f47a5c79831bc0f"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260531_08:01"
+        ],
+        [
+          "20260502_08:14"
+        ]
+      ],
+      "gold_recall": 0.0,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    },
+    {
+      "query_id": "119",
+      "question": "What does Li Hua suggest to Hailey regarding the frequency of bread delivery?",
+      "gold_timestamps": [
+        "20260318_15:00"
+      ],
+      "fixed_seed": "\"ALICE\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-7caeaad985c94ff88810184741a0a0d5",
+        "chunk-5236b78b5d4233e67f96fd08819486b5"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260329_13:00"
+        ],
+        [
+          "20260531_08:01"
+        ]
+      ],
+      "gold_recall": 0.0,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    },
+    {
+      "query_id": "119",
+      "question": "What does Li Hua suggest to Hailey regarding the frequency of bread delivery?",
+      "gold_timestamps": [
+        "20260318_15:00"
+      ],
+      "fixed_seed": "\"BREAD DELIVERY\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-5236b78b5d4233e67f96fd08819486b5",
+        "chunk-b73e3ba6c4ff76878f47a5c79831bc0f"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260531_08:01"
+        ],
+        [
+          "20260502_08:14"
+        ]
+      ],
+      "gold_recall": 0.0,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    }
+  ]
+}

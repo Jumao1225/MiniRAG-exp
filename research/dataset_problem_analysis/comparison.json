@@ -1,0 +1,125 @@
+{
+  "scope": "Local raw corpus and original question annotations only; no model calls or new graph construction.",
+  "LiHua-World": {
+    "documents": 442,
+    "queries": 637,
+    "types": {
+      "Multi": 66,
+      "Single": 506,
+      "Null": 65
+    },
+    "multi_questions_containing_before_or_after": 40
+  },
+  "MultiHop-RAG": {
+    "documents": 609,
+    "queries": 2556,
+    "types": {
+      "inference_query": 816,
+      "comparison_query": 856,
+      "null_query": 301,
+      "temporal_query": 583
+    },
+    "answerable": 2255,
+    "distinct_evidence_documents": {
+      "3": 774,
+      "2": 1169,
+      "4": 312
+    },
+    "cross_source_questions": 1657
+  },
+  "cases": [
+    {
+      "dataset": "LiHua-World",
+      "id": "2",
+      "question": "Did Li Hua agree to go out for dinner after Wolfgang first asked him if he wanted to go out for dinner?",
+      "answer": "Yes",
+      "evidence": "20260123_17:00<and>20260930_16:00",
+      "type": "Multi",
+      "source_files": [
+        "dataset/LiHua-World/data/LiHua-World/week3/20260123_1700.txt",
+        "dataset/LiHua-World/data/LiHua-World/week39/20260930_1600.txt"
+      ],
+      "note": "ID2 has an initiator/acceptor discrepancy in its September evidence; do not count it as a model fusion error."
+    },
+    {
+      "dataset": "LiHua-World",
+      "id": "27",
+      "question": "What time does Li Hua watch the movie \"Overwatch 3\"?",
+      "answer": "20260122",
+      "evidence": "20260122_17:00<and>20260121_13:00",
+      "type": "Multi",
+      "source_files": [
+        "dataset/LiHua-World/data/LiHua-World/week3/20260122_1700.txt",
+        "dataset/LiHua-World/data/LiHua-World/week3/20260121_1300.txt"
+      ],
+      "note": "Annotation links the prior-day plan and next-day reminder."
+    },
+    {
+      "dataset": "LiHua-World",
+      "id": "28",
+      "question": "Who does Li Hua go to watch the movie \"Overwatch 3\" with?",
+      "answer": "Wolfgang",
+      "evidence": "20260122_17:00<and>20260121_13:00",
+      "type": "Multi",
+      "source_files": [
+        "dataset/LiHua-World/data/LiHua-World/week3/20260122_1700.txt",
+        "dataset/LiHua-World/data/LiHua-World/week3/20260121_1300.txt"
+      ],
+      "note": "Annotation links the prior-day plan and next-day reminder."
+    },
+    {
+      "dataset": "MultiHop-RAG",
+      "raw_zero_based_index": 6,
+      "query": "Does the TechCrunch article on Twitch's subscription revenue split policy indicate a different monetization strategy compared to the TechCrunch article on Beeper's plans for Beeper Mini subscriptions?",
+      "answer": "Yes",
+      "question_type": "comparison_query",
+      "evidence_list": [
+        {
+          "title": "Twitch’s money guy talks about the revenue split controversy and its monetization long game",
+          "author": "Morgan Sung",
+          "url": "https://techcrunch.com/2023/10/26/twitch-mike-minton-chief-monetization-officer-twitchcon-2023-partner-plus-revenue-split/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-10-26T22:28:10+00:00",
+          "fact": "Last year, the company announced that it would end the 70/30 subscription revenue split deal that it had offered select streamers in favor of prioritizing ad revenue."
+        },
+        {
+          "title": "Beeper Mini is back in operation after Apple’s attempt to shut it down",
+          "author": "Sarah Perez",
+          "url": "https://techcrunch.com/2023/12/11/beeper-mini-is-back-in-operation-after-apples-attempt-to-shut-it-down/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-12-11T18:08:48+00:00",
+          "fact": "“As soon as things stabilize (we hope they will), we’ll look at turning on subscriptions again,” the blog post reads."
+        }
+      ]
+    },
+    {
+      "dataset": "MultiHop-RAG",
+      "raw_zero_based_index": 12,
+      "query": "After the TechCrunch report on October 7, 2023, concerning Dave Clark's comments on Flexport, and the subsequent TechCrunch article on October 30, 2023, regarding Ryan Petersen's actions at Flexport, was there a change in the nature of the events reported?",
+      "answer": "Yes",
+      "question_type": "temporal_query",
+      "evidence_list": [
+        {
+          "title": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+          "author": "Kyle Wiggers",
+          "url": "https://techcrunch.com/2023/10/07/sam-altman-backs-a-teens-startup-google-unveils-the-pixel-8-and-tiktok-tests-an-ad-free-tier/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-10-07T20:15:26+00:00",
+          "fact": "Turmoil at Flexport: Dave Clark, the former Amazon executive who was ousted as CEO of Flexport just a year into the job, fired back at its founder and board, calling recent reporting on the logistics company “deeply concerning.” Clark made the comments Monday in a lengthy post on social media site X following a report from CNBC that provided new information about his last days at Flexport, a freight forwarding and customs brokerage startup valued at $8 billion."
+        },
+        {
+          "title": "Cruise hits the brakes on driverless, UAW makes progress and more EV backpedaling",
+          "author": "Kirsten Korosec",
+          "url": "https://techcrunch.com/2023/10/30/cruise-hits-the-brakes-on-driverless-uaw-makes-progress-and-more-ev-backpedaling/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-10-30T10:15:24+00:00",
+          "fact": "Petersen has spent the past month cutting costs, including laying off about 20% of its workers, or about 600 people."
+        }
+      ]
+    }
+  ]
+}

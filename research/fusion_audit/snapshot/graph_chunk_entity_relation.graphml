@@ -1,0 +1,2400 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d5" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d4" for="edge" attr.name="description" attr.type="string"/>
+<key id="d3" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d2" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d1" for="node" attr.name="description" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_type" attr.type="string"/>
+<graph edgedefault="undirected"><node id="&quot;ALICE&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Alice is a new clerk hired by HaileyJohnson to handle doorstep delivery of milk and bread orders, working Mondays and Fridays at 8am."&lt;SEP&gt;"Alice is a person associated with Hailey's bakery who has delivered bread and is notifying the recipient to pick it up."&lt;SEP&gt;"Alice is a person associated with Hailey's bakery who is notifying someone about a bread delivery that needs to be picked up."&lt;SEP&gt;"Alice is a person who works at or owns Hailey's bakery and is communicating about a bread delivery."&lt;SEP&gt;"Alice is a person who works at Hailey's bakery and is delivering bread to a customer."&lt;SEP&gt;"Alice is a person who works at Hailey's bakery and is delivering a message about bread pickup."&lt;SEP&gt;"Alice is a person from Hailey's bakery who is communicating about a bread delivery."&lt;SEP&gt;"Alice is the sender of a delivery notification message, stating she is from Hailey's bakery and informing the recipient about a bread delivery pickup."&lt;SEP&gt;"Alice is the sender of the message, identifying herself as someone from Hailey's bakery, notifying the recipient about a bread delivery that needs to be picked up."&lt;SEP&gt;"Alice is the speaker who delivers a message about bread pickup from Hailey's bakery."&lt;SEP&gt;"Alice is a person associated with Hailey's bakery who is contacting someone about a bread delivery."&lt;SEP&gt;"Alice is a person who works at or is associated with Hailey's bakery and is notifying about a bread delivery."&lt;SEP&gt;"Alice works at Hailey's bakery and is contacting someone about a bread delivery that needs to be picked up."&lt;SEP&gt;"Alice is a person who works at or owns Hailey's bakery and is responsible for delivering bread."&lt;SEP&gt;"Alice is the sender of the message, informing about a bread delivery from Hailey's Bakery and requesting prompt pickup."&lt;SEP&gt;"Alice is a representative of Hailey's bakery who is notifying the recipient about a bread delivery."&lt;SEP&gt;"Alice is a person associated with Hailey's bakery, delivering a message about bread pickup."&lt;SEP&gt;"Alice is the person delivering bread from Hailey's bakery, contacting someone to pick up their order."&lt;SEP&gt;"Alice is a person who works at Hailey's bakery and is responsible for delivering bread."&lt;SEP&gt;"Alice is a person associated with Hailey's bakery who is delivering bread and contacting a recipient about pickup."&lt;SEP&gt;"Alice is from Hailey's bakery and is contacting someone about bread delivery pickup."</data>
+  <data key="d2">chunk-e3f927937e7eeeda30e1cc187743da89&lt;SEP&gt;chunk-7caeaad985c94ff88810184741a0a0d5&lt;SEP&gt;chunk-5236b78b5d4233e67f96fd08819486b5&lt;SEP&gt;chunk-6bf75038aea107a7e98bfc7fce2d59c2&lt;SEP&gt;chunk-75662529e92b2bed1b7485662aa32119&lt;SEP&gt;chunk-b73e3ba6c4ff76878f47a5c79831bc0f&lt;SEP&gt;chunk-6e89a18ec61ba6fd3364c28c60f6389b&lt;SEP&gt;chunk-8d341bebbc7e67d614ed36d23d1f2c1e&lt;SEP&gt;chunk-a38e05cee5facfe29c9b1a112bad61fe&lt;SEP&gt;chunk-f57298202266dbfe577b789cecb111a4&lt;SEP&gt;chunk-0024c41ea7633b462eff70df59652e6d&lt;SEP&gt;chunk-2582e00e2907b8cb026afc2ef380841d&lt;SEP&gt;chunk-9a012da75271c3151dab8645d86b0a44&lt;SEP&gt;chunk-3476b8517e68b8bc20a4d3ef7043bbff&lt;SEP&gt;chunk-755b6b0962066b125031e8e968699dbf&lt;SEP&gt;chunk-6d9d67c16e209b1694313d0e0b50ee18&lt;SEP&gt;chunk-bedf0587378f22c62f7273b9f792c6db&lt;SEP&gt;chunk-5b35207ea3e4e2952977002e4bc76a2b</data>
+</node>
+<node id="&quot;HAILEY'S BAKERY&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Hailey's Bakery is a bakery business mentioned as Alice's workplace, involved in bread delivery."&lt;SEP&gt;"Hailey's Bakery is a business entity that delivers bread and employs or is associated with Alice."&lt;SEP&gt;"Hailey's bakery is a bakery business from which a bread delivery has been made and is awaiting pickup."&lt;SEP&gt;"Hailey's Bakery is a physical location where bread is produced and from which deliveries are made, serving as both a business establishment and a place the customer must visit to collect their order."&lt;SEP&gt;"Hailey's bakery is a bakery establishment where Alice works and from which bread has been delivered to a customer."&lt;SEP&gt;"Hailey's bakery is a bakery where Alice works, known for delivering bread."&lt;SEP&gt;"Hailey's bakery is the organization that Alice represents, responsible for delivering bread."&lt;SEP&gt;"Hailey's bakery is a business that delivers bread, and Alice is affiliated with it as a representative or employee."&lt;SEP&gt;"Hailey's bakery is the business establishment where Alice is associated, which has delivered bread to the recipient."&lt;SEP&gt;"Hailey's bakery is the business where Alice works and from which bread has been delivered."&lt;SEP&gt;"Hailey's bakery is a business that delivered bread and is the workplace of Alice."&lt;SEP&gt;"Hailey's bakery is a bakery business mentioned as the origin or workplace of Alice."&lt;SEP&gt;"Hailey's Bakery is a bakery business where Alice works, responsible for delivering bread."&lt;SEP&gt;"Hailey's Bakery is the physical location associated with Alice's workplace, though primarily functioning as the organization responsible for the bread delivery."&lt;SEP&gt;"Hailey's Bakery is a business where Alice works and from which bread was delivered."&lt;SEP&gt;"Hailey's Bakery is the establishment that delivered the bread, as mentioned by Alice in the message."&lt;SEP&gt;"Hailey's Bakery is a bakery that has delivered bread to the recipient."&lt;SEP&gt;"Hailey's Bakery is a business establishment from which Alice is communicating, involving bread delivery."&lt;SEP&gt;"Hailey's Bakery is the business that Alice works for, responsible for delivering bread."&lt;SEP&gt;"Hailey's bakery is a business establishment where Alice works and from which bread has been delivered."&lt;SEP&gt;"Hailey's Bakery is an organization (bakery) run by or associated with Alice, involved in bread delivery."&lt;SEP&gt;"Hailey's Bakery is a business that delivers bread and employs Alice."</data>
+  <data key="d2">chunk-e3f927937e7eeeda30e1cc187743da89&lt;SEP&gt;chunk-5236b78b5d4233e67f96fd08819486b5&lt;SEP&gt;chunk-75662529e92b2bed1b7485662aa32119&lt;SEP&gt;chunk-6bf75038aea107a7e98bfc7fce2d59c2&lt;SEP&gt;chunk-b73e3ba6c4ff76878f47a5c79831bc0f&lt;SEP&gt;chunk-6e89a18ec61ba6fd3364c28c60f6389b&lt;SEP&gt;chunk-8d341bebbc7e67d614ed36d23d1f2c1e&lt;SEP&gt;chunk-a38e05cee5facfe29c9b1a112bad61fe&lt;SEP&gt;chunk-f57298202266dbfe577b789cecb111a4&lt;SEP&gt;chunk-0024c41ea7633b462eff70df59652e6d&lt;SEP&gt;chunk-2582e00e2907b8cb026afc2ef380841d&lt;SEP&gt;chunk-9a012da75271c3151dab8645d86b0a44&lt;SEP&gt;chunk-3476b8517e68b8bc20a4d3ef7043bbff&lt;SEP&gt;chunk-755b6b0962066b125031e8e968699dbf&lt;SEP&gt;chunk-6d9d67c16e209b1694313d0e0b50ee18&lt;SEP&gt;chunk-bedf0587378f22c62f7273b9f792c6db&lt;SEP&gt;chunk-5b35207ea3e4e2952977002e4bc76a2b</data>
+</node>
+<node id="&quot;BREAD DELIVERY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A bread delivery event occurred on 2026-04-29 at 08:01, prompting Alice to contact the recipient to pick up the order."&lt;SEP&gt;"A bread delivery event where baked goods from Hailey's Bakery have been delivered and need to be picked up."&lt;SEP&gt;"A bread delivery event where bread has been delivered and needs to be picked up by the recipient."&lt;SEP&gt;"The bread delivery is an event where bread has been delivered by Alice from Hailey's bakery, requiring the recipient to pick it up."&lt;SEP&gt;"The bread delivery is the event where Hailey's bakery has delivered bread to a customer, who is being notified to pick it up soon."&lt;SEP&gt;"The Bread Delivery refers to the event where bread from Hailey's bakery was delivered and is awaiting pickup by the customer."&lt;SEP&gt;"The bread delivery is the event being communicated about, where bread from Hailey's bakery has been delivered and needs to be picked up."&lt;SEP&gt;"The delivery of bread from Hailey's bakery, with a request for immediate pickup."&lt;SEP&gt;"The bread delivery is an event where bread prepared by Hailey's bakery has been delivered and requires the recipient to pick it up promptly."&lt;SEP&gt;"The delivery of bread from Hailey's bakery, which is the central action described in the message."&lt;SEP&gt;"A bread delivery event where bread has been delivered to someone and needs to be picked up."&lt;SEP&gt;"The event of bread being delivered from Hailey's bakery to the customer, as referenced in Alice's message."&lt;SEP&gt;"A bread delivery event occurred, with items ready for pickup at Hailey's Bakery."&lt;SEP&gt;"A bread delivery event where bread prepared by Hailey's Bakery has been delivered and requires pickup."&lt;SEP&gt;"Bread Delivery is the event where Alice notifies the customer that their bread order has been delivered and needs to be picked up."&lt;SEP&gt;"A bread delivery event where Alice informs the recipient that their bread has arrived and needs to be picked up promptly."</data>
+  <data key="d2">chunk-e3f927937e7eeeda30e1cc187743da89&lt;SEP&gt;chunk-5236b78b5d4233e67f96fd08819486b5&lt;SEP&gt;chunk-b73e3ba6c4ff76878f47a5c79831bc0f&lt;SEP&gt;chunk-75662529e92b2bed1b7485662aa32119&lt;SEP&gt;chunk-6e89a18ec61ba6fd3364c28c60f6389b&lt;SEP&gt;chunk-8d341bebbc7e67d614ed36d23d1f2c1e&lt;SEP&gt;chunk-0024c41ea7633b462eff70df59652e6d&lt;SEP&gt;chunk-f57298202266dbfe577b789cecb111a4&lt;SEP&gt;chunk-2582e00e2907b8cb026afc2ef380841d&lt;SEP&gt;chunk-9a012da75271c3151dab8645d86b0a44&lt;SEP&gt;chunk-6d9d67c16e209b1694313d0e0b50ee18&lt;SEP&gt;chunk-bedf0587378f22c62f7273b9f792c6db&lt;SEP&gt;chunk-5b35207ea3e4e2952977002e4bc76a2b</data>
+</node>
+<node id="&quot;20260408_08:38&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The timestamp 20260408_08:38 represents the date and time when the bread delivery notification was sent, marking a specific moment in the transaction between Hailey's bakery and the customer."&lt;SEP&gt;"The timestamp indicating when the delivery notification occurred on April 8, 2026 at 08:38."&lt;SEP&gt;"The timestamp representing when the message was sent, indicating the date and time of the bread delivery notification."</data>
+  <data key="d2">chunk-f57298202266dbfe577b789cecb111a4</data>
+</node>
+<node id="&quot;RECIPIENT&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The unnamed person being addressed by Alice, who is the intended recipient of the bread delivery notification."</data>
+  <data key="d2">chunk-f57298202266dbfe577b789cecb111a4</data>
+</node>
+<node id="&quot;HAILEY&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Hailey is associated with Hailey's bakery, possibly the owner or operator."&lt;SEP&gt;"Hailey is likely the owner or namesake of Hailey's Bakery, referenced in the bakery's name."&lt;SEP&gt;"Hailey is the namesake of Hailey's bakery, indicating she is the owner or operator of the bakery establishment."&lt;SEP&gt;"Hailey is the owner or namesake of Hailey's bakery, as indicated by the possessive form in the text."&lt;SEP&gt;"Hailey is the owner or founder of Hailey's Bakery, mentioned as the namesake of the bakery."&lt;SEP&gt;"Hailey is the person associated with the bakery, likely the owner or primary figure behind Hailey's bakery."&lt;SEP&gt;"Hailey is the namesake of Hailey's Bakery, indicating ownership or association with the business."</data>
+  <data key="d2">chunk-5236b78b5d4233e67f96fd08819486b5&lt;SEP&gt;chunk-75662529e92b2bed1b7485662aa32119&lt;SEP&gt;chunk-6e89a18ec61ba6fd3364c28c60f6389b&lt;SEP&gt;chunk-8d341bebbc7e67d614ed36d23d1f2c1e&lt;SEP&gt;chunk-f57298202266dbfe577b789cecb111a4&lt;SEP&gt;chunk-2582e00e2907b8cb026afc2ef380841d&lt;SEP&gt;chunk-3476b8517e68b8bc20a4d3ef7043bbff</data>
+</node>
+<node id="&quot;20260412_08:11&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The timestamp 20260412_08:11 marks the time when Alice's bread delivery message was sent."&lt;SEP&gt;"The timestamp indicating when the message was sent, marking the specific time of the bread delivery notification."</data>
+  <data key="d2">chunk-75662529e92b2bed1b7485662aa32119</data>
+</node>
+<node id="&quot;BREAD&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Bread is the product delivered by Hailey's bakery that requires pickup by the recipient."&lt;SEP&gt;"The bread being referred to as delivered from Hailey's Bakery, requiring pickup by the recipient."&lt;SEP&gt;"Freshly baked bread is the product being delivered and received, central to the business relationship between Hailey Johnson and LiHua."</data>
+  <data key="d2">chunk-11b2c270955c458bffe80e66a22092ee&lt;SEP&gt;chunk-9a012da75271c3151dab8645d86b0a44&lt;SEP&gt;chunk-75662529e92b2bed1b7485662aa32119</data>
+</node>
+<node id="&quot;CUSTOMER&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The Customer is an unnamed individual who ordered bread from Hailey's bakery and is being contacted by Alice to pick up their delivered order."</data>
+  <data key="d2">chunk-f57298202266dbfe577b789cecb111a4</data>
+</node>
+<node id="&quot;20260415_08:08&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The time stamp represents the specific moment when the communication about the bread delivery was made."</data>
+  <data key="d2">chunk-bedf0587378f22c62f7273b9f792c6db</data>
+</node>
+<node id="&quot;BREAD DELIVERY EVENT 20260422_08:21&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A bread delivery event occurred at 08:21 on April 22, 2026, involving bread from Hailey's bakery that was delivered and requires pickup by the recipient."</data>
+  <data key="d2">chunk-2582e00e2907b8cb026afc2ef380841d</data>
+</node>
+<node id="&quot;20260426_08:04&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The timestamp of the message, indicating when the bread delivery notification was sent."</data>
+  <data key="d2">chunk-0024c41ea7633b462eff70df59652e6d</data>
+</node>
+<node id="&quot;BREAD PICKUP&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The requested action for the recipient to come and collect their delivered bread from Hailey's bakery."</data>
+  <data key="d2">chunk-0024c41ea7633b462eff70df59652e6d</data>
+</node>
+<node id="&quot;20260429_08:01&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The timestamp marks the specific moment when Alice sent the bread delivery notification message."</data>
+  <data key="d2">chunk-9a012da75271c3151dab8645d86b0a44</data>
+</node>
+<node id="&quot;20260502_08:14&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The timestamp indicating when the message was sent (May 2, 2026 at 08:14)."</data>
+  <data key="d2">chunk-b73e3ba6c4ff76878f47a5c79831bc0f</data>
+</node>
+<node id="&quot;THE CUSTOMER&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The Customer is the recipient of the message from Alice, who needs to pick up the delivered bread from Hailey's Bakery."&lt;SEP&gt;"The unnamed customer receiving the message about bread delivery and pickup."</data>
+  <data key="d2">chunk-e3f927937e7eeeda30e1cc187743da89&lt;SEP&gt;chunk-6d9d67c16e209b1694313d0e0b50ee18</data>
+</node>
+<node id="&quot;20260516_08:14&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The timestamp indicates the specific date and time when the message was sent or the delivery notification occurred."</data>
+  <data key="d2">chunk-a38e05cee5facfe29c9b1a112bad61fe</data>
+</node>
+<node id="&quot;20260517_08:01&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The timestamp indicating when the message was sent, providing temporal context for the bread delivery communication."</data>
+  <data key="d2">chunk-6d9d67c16e209b1694313d0e0b50ee18</data>
+</node>
+<node id="&quot;20260523_08:30&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The timestamp represents the date and time of the bakery delivery notification."</data>
+  <data key="d2">chunk-6e89a18ec61ba6fd3364c28c60f6389b</data>
+</node>
+<node id="&quot;20260524_08:13&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A timestamped event indicating when the bread delivery message was sent, marking the date and time of the interaction."</data>
+  <data key="d2">chunk-3476b8517e68b8bc20a4d3ef7043bbff</data>
+</node>
+<node id="&quot;20260531_08:01&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The timestamp marks the specific date and time when the bread delivery notification was sent by Alice."</data>
+  <data key="d2">chunk-5236b78b5d4233e67f96fd08819486b5</data>
+</node>
+<node id="&quot;LIHUA&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"LiHua found a cool spot for photography and invited WolfgangSchulz to join for a photography walk, proposing to meet around 3 PM before sunset."&lt;SEP&gt;"LiHua has arrived in a city and is planning to meet WolfgangSchulz for lunch on the 8th."&lt;SEP&gt;"LiHua is a person coordinating a move-in visit with AdamSmith, communicating about timing and expressing excitement about seeing the place."&lt;SEP&gt;"LiHua is a person who has recently moved into a property and is communicating with AdamSmith to ask about the Wi-Fi password and house rules."&lt;SEP&gt;"LiHua is a person who reports a broken water tab in the apartment and communicates with AdamSmith regarding repair arrangements."&lt;SEP&gt;"LiHua is coordinating with AdamSmith to confirm a plumber visit for tomorrow at 10 AM to fix a water tap."&lt;SEP&gt;"LiHua is a new resident of the city who recently moved there and is enthusiastic about exploring the area and attending events this weekend."&lt;SEP&gt;"LiHua is requesting a repair for a squeaking door hinge and is flexible about scheduling."&lt;SEP&gt;"LiHua is confirming plans to meet WolfgangSchulz for lunch at a downtown café and is looking forward to it."&lt;SEP&gt;"LiHua is a tenant or resident who accidentally broke a light fixture in the apartment and reached out to AdamSmith for guidance on how to handle the situation."&lt;SEP&gt;"LiHua is a new resident of the city seeking photography location recommendations from a friend."&lt;SEP&gt;"LiHua is someone who recently moved into a house, expresses gratitude for a door hinge repair, and plans to explore the city this weekend."&lt;SEP&gt;"LiHua is a resident or new tenant who is inquiring about the process for reporting maintenance issues in the house."&lt;SEP&gt;"LiHua is looking for gyms or fitness centers to stay active and is open to trying new workout classes like kickboxing."&lt;SEP&gt;"LiHua is a tenant who recently moved to a new city, exploring local cafés, art galleries, and getting to know the area. They expressed appreciation to their landlord for help with a light fixture issue."&lt;SEP&gt;"LiHua is a web developer creating a demo website for Yuriko's studio and will present it at a meeting on Thursday morning."&lt;SEP&gt;"LiHua is a student requesting to switch their class schedule from Thursday to Friday at 10:00am."&lt;SEP&gt;"LiHua is someone who tested the new 'Automatically schedule available time' feature on YurikoYamamoto's studio's homepage and provides advice on promotion and finalization."&lt;SEP&gt;"LiHua is a new customer who received sourdough bread and milk as a welcome gift. They express appreciation for the bread and show interest in trying more items and learning about the baking process."&lt;SEP&gt;"LiHua is a person developing a website and arranging a meeting with YurikoYamamoto to present the final version for feedback."&lt;SEP&gt;"LiHua is someone who recently made a new friend named Yuriko and is organizing a Sunday jam session."&lt;SEP&gt;"LiHua is the person initiating the idea to invite Yuriko to join a Sunday jam session and is actively reaching out to her."&lt;SEP&gt;"LiHua is a customer who praises Hailey's bread and milk and requests regular biweekly deliveries on Mondays and Fridays at 8am."&lt;SEP&gt;"LiHua is organizing music jam sessions every Sunday night and inviting YurikoYamamoto to join."&lt;SEP&gt;"LiHua is a person who suggests playing 'Wonderwall' on Sunday and collaborates with WolfgangSchulz to plan a jam session."&lt;SEP&gt;"LiHua is the social connector who introduced Wolfgang and Yuriko, and is organizing a jam session with them for Sunday evening."&lt;SEP&gt;"LiHua is organizing and participating in a jam session on Sunday, suggesting songs and offering to play lead guitar on 'Wonderwall.'"&lt;SEP&gt;"LiHua is a person who receives honey oat bread from HaileyJohnson and expresses interest in new recipes."&lt;SEP&gt;"LiHua is a neighbor who will attend the bonfire singing party and bring a guitar."&lt;SEP&gt;"LiHua is a customer who receives bread deliveries from HaileyJohnson and expresses appreciation and anticipation for the products."&lt;SEP&gt;"LiHua is a band member who is excited about playing music and organizing jam sessions with friends."&lt;SEP&gt;"LiHua is a trainee who has been making good progress this month and is open to incorporating lower limb exercises and balance work into their routine."&lt;SEP&gt;"LiHua is a fellow musician who recommends drum brands like Pearl, Yamaha, and PDP, and suggests specific models like the PDP Concept series for Wolfgang."&lt;SEP&gt;"LiHua is a customer who receives bread deliveries and is interested in trying new bread varieties with different toppings."&lt;SEP&gt;"LiHua responds positively to AdamSmith's reminder and commits to following recycling rules, showing community engagement."&lt;SEP&gt;"LiHua is a participant in an upcoming jam session, expressing excitement about creating music with others and is eager to hear everyone's parts come together."&lt;SEP&gt;"LiHua is a customer of HaileyJohnson's delivery service, eager to receive bread and provide feedback."&lt;SEP&gt;"LiHua is a satisfied customer who regularly orders fresh bread from HaileyJohnson and eagerly anticipates deliveries."</data>
+  <data key="d2">chunk-eb1b2128606f39607cb4d1e6ede509f7&lt;SEP&gt;chunk-7caeaad985c94ff88810184741a0a0d5&lt;SEP&gt;chunk-5cf114eda1be7708431f8d24097bf07b&lt;SEP&gt;chunk-dd7c9264c63728f452d1326d5ec13646&lt;SEP&gt;chunk-eff9f65e9b457052b40f3ec2eea27d3e&lt;SEP&gt;chunk-22d421f1388c617f4162a944beee3e1b&lt;SEP&gt;chunk-d214b856bb85e5e18b66db7ab3e7bef4&lt;SEP&gt;chunk-b6bd518bddc4a404366febca950f73c0&lt;SEP&gt;chunk-a8cef1c1bfe2631a34a89b272635729e&lt;SEP&gt;chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-3f8e892dc9f329c2cee69c99943d8e01&lt;SEP&gt;chunk-805ca6f481801215c5633883aa173572&lt;SEP&gt;chunk-6ca9fc6bc04569c8ecb550e6791adaa9&lt;SEP&gt;chunk-d07e98afcccd0462f07dc66332064822&lt;SEP&gt;chunk-d5c8e2166283b15416bd49784ccb8427&lt;SEP&gt;chunk-09b195a6696ac95febc767836c4353c4&lt;SEP&gt;chunk-f3842fb52857ca78bcf3b33bb2f7db83&lt;SEP&gt;chunk-d3c725aafc6ec8ccdfa23550e3e8855f&lt;SEP&gt;chunk-ea255d16ab80f05102d8be94e8583962&lt;SEP&gt;chunk-f5a695a1728a00d555bf94a6f5d95bc8&lt;SEP&gt;chunk-261da2e0337a92d1f7a8f0e4690d68db&lt;SEP&gt;chunk-46bac3c02c73211e0916abd7e3d8775d&lt;SEP&gt;chunk-56112200dedc5e6c5140f8c0e91d9734&lt;SEP&gt;chunk-cf944ad3212ae840246d071571e81134&lt;SEP&gt;chunk-7c2d109d4400cb64b3a09a4c3051bd9d&lt;SEP&gt;chunk-9c8ecadc93d34075b0da1706d7d270a9&lt;SEP&gt;chunk-4a2229d7fb56a2e978136ad180f38adf&lt;SEP&gt;chunk-f3281427475f6d47792b7a67f82bebb6&lt;SEP&gt;chunk-8d47395f5c04a5afbdc957e73d4fc1ba&lt;SEP&gt;chunk-b39ef402a0690325c682e99e62f89e69&lt;SEP&gt;chunk-6121cfdaabcdbd4c63dcc7ace5496969&lt;SEP&gt;chunk-11b2c270955c458bffe80e66a22092ee&lt;SEP&gt;chunk-392ba4a5e9684bf5ecfb26dd88303d08&lt;SEP&gt;chunk-21a62c8919d04ba7ddb851be8988bf61&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3&lt;SEP&gt;chunk-85d63851a32c2c74ffed7b74d99ce939&lt;SEP&gt;chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</node>
+<node id="&quot;WOLFGANGSCHULZ&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Wolfgang Schulz used to play drums in college and has recently started playing again; he is enthusiastic about joining jam sessions with LiHua and Yuriko."&lt;SEP&gt;"WolfgangSchulz accepted LiHua's invitation for a photography walk, agreeing to meet at 3 PM."&lt;SEP&gt;"WolfgangSchulz is a friend offering photography spot recommendations to LiHua, including parks, squares, and observation decks."&lt;SEP&gt;"WolfgangSchulz is a local resident who knows the area well, makes plans for the weekend, and offers to show LiHua around."&lt;SEP&gt;"WolfgangSchulz is looking forward to catching up with LiHua and will find a nice spot for their lunch meeting on the 8th."&lt;SEP&gt;"WolfgangSchulz is arranging a lunch meeting with LiHua at a café downtown, expressing excitement about catching up."&lt;SEP&gt;"WolfgangSchulz is someone who codes for a living and visits FitZone to clear his head; he recommended the gym to LiHua and enjoys kickboxing classes there."&lt;SEP&gt;"WolfgangSchulz is a participant in the jam session who enthusiastically agrees to welcome Yuriko and is eager to have fresh energy."&lt;SEP&gt;"WolfgangSchulz is participating in the conversation about inviting Yuriko to join a Sunday jam session and is enthusiastic about it."&lt;SEP&gt;"WolfgangSchulz is a person who agrees to play 'Wonderwall' and suggests adding 'Hey Jude' and 'Come Together' to the setlist."&lt;SEP&gt;"WolfgangSchulz is excited about the jam session, agrees to play drums, and plans to bring snacks and drumsticks."&lt;SEP&gt;"WolfgangSchulz is a band member who prefers Beatles songs and can only practice on Sundays."&lt;SEP&gt;"WolfgangSchulz is a drummer looking to purchase new drums that are versatile for both rock and softer music, affordable, and plans to test them at a music store and play at the weekly Sunday jam."&lt;SEP&gt;"WolfgangSchulz is preparing for a jam session, promising to bring snacks, and is excited about playing Beatles songs with his friends."</data>
+  <data key="d2">chunk-eb1b2128606f39607cb4d1e6ede509f7&lt;SEP&gt;chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-b9a8500da7050d8775bda8dcde8ca5b2&lt;SEP&gt;chunk-5cf114eda1be7708431f8d24097bf07b&lt;SEP&gt;chunk-46bac3c02c73211e0916abd7e3d8775d&lt;SEP&gt;chunk-392ba4a5e9684bf5ecfb26dd88303d08&lt;SEP&gt;chunk-b6bd518bddc4a404366febca950f73c0&lt;SEP&gt;chunk-d07e98afcccd0462f07dc66332064822&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3&lt;SEP&gt;chunk-09b195a6696ac95febc767836c4353c4&lt;SEP&gt;chunk-f3842fb52857ca78bcf3b33bb2f7db83&lt;SEP&gt;chunk-8d47395f5c04a5afbdc957e73d4fc1ba&lt;SEP&gt;chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</node>
+<node id="&quot;THE CITY&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The city is the setting where LiHua has recently moved and where the photography spots are located."&lt;SEP&gt;"The city is where LiHua has arrived and where the lunch meeting with WolfgangSchulz will take place."&lt;SEP&gt;"The city is where both LiHua and WolfgangSchulz are currently residing, described as having a unique character and vibrant atmosphere."</data>
+  <data key="d2">chunk-d07e98afcccd0462f07dc66332064822&lt;SEP&gt;chunk-5cf114eda1be7708431f8d24097bf07b&lt;SEP&gt;chunk-8d47395f5c04a5afbdc957e73d4fc1ba</data>
+</node>
+<node id="&quot;LUNCH ON THE 8TH&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A planned lunch gathering between LiHua and WolfgangSchulz scheduled for the day after January 5th (the 8th)."</data>
+  <data key="d2">chunk-5cf114eda1be7708431f8d24097bf07b</data>
+</node>
+<node id="&quot;ADAMSMITH&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"AdamSmith appears to be a landlord, property manager, or caretaker who handles maintenance requests for the house."&lt;SEP&gt;"AdamSmith is a person hosting the move-in visit, providing availability details and offering assistance to LiHua upon arrival."&lt;SEP&gt;"AdamSmith is a person who provides LiHua with the Wi-Fi password and house rules, indicating they likely manage or own the property."&lt;SEP&gt;"AdamSmith is a responsive individual who arranges for someone to fix the broken water tab in the apartment and keeps LiHua updated on the repair schedule."&lt;SEP&gt;"AdamSmith is coordinating a plumber visit with LiHua, confirming the appointment for a water tap repair."&lt;SEP&gt;"AdamSmith is coordinating the door hinge repair and will arrange with the repair service."&lt;SEP&gt;"AdamSmith is likely the landlord or property manager who responded to LiHua's message, advising against self-repair and arranging for a professional to address the broken light fixture."&lt;SEP&gt;"AdamSmith is someone who arranged a door hinge repair for LiHua, offers ongoing assistance with the house, and maintains a friendly, supportive demeanor."&lt;SEP&gt;"AdamSmith is a landlord who promptly helped LiHua resolve a light fixture issue and is friendly, offering continued assistance. He enjoys spending weekends with family and is open to exploring local spots."&lt;SEP&gt;"AdamSmith is reminding LiHua about the building's recycling policy and encouraging community participation in environmental efforts."</data>
+  <data key="d2">chunk-d3c725aafc6ec8ccdfa23550e3e8855f&lt;SEP&gt;chunk-6121cfdaabcdbd4c63dcc7ace5496969&lt;SEP&gt;chunk-f5a695a1728a00d555bf94a6f5d95bc8&lt;SEP&gt;chunk-dd7c9264c63728f452d1326d5ec13646&lt;SEP&gt;chunk-3f8e892dc9f329c2cee69c99943d8e01&lt;SEP&gt;chunk-9c8ecadc93d34075b0da1706d7d270a9&lt;SEP&gt;chunk-7c2d109d4400cb64b3a09a4c3051bd9d&lt;SEP&gt;chunk-a8cef1c1bfe2631a34a89b272635729e&lt;SEP&gt;chunk-4a2229d7fb56a2e978136ad180f38adf&lt;SEP&gt;chunk-b39ef402a0690325c682e99e62f89e69</data>
+</node>
+<node id="&quot;MOVE-IN VISIT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The move-in visit is a scheduled event where LiHua will arrive at AdamSmith's house around 5:30 PM for orientation or relocation purposes."</data>
+  <data key="d2">chunk-a8cef1c1bfe2631a34a89b272635729e</data>
+</node>
+<node id="&quot;THE HOUSE&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The House is the residence where LiHua is moving in and where maintenance issues would be reported."&lt;SEP&gt;"The house is the location where the move-in visit will take place, referred to as 'the place' and explicitly mentioned as 'the house'."</data>
+  <data key="d2">chunk-a8cef1c1bfe2631a34a89b272635729e&lt;SEP&gt;chunk-3f8e892dc9f329c2cee69c99943d8e01</data>
+</node>
+<node id="&quot;PROPERTY&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The property refers to the residence or housing unit that LiHua is moving into and where house rules apply."</data>
+  <data key="d2">chunk-4a2229d7fb56a2e978136ad180f38adf</data>
+</node>
+<node id="&quot;SETTLING IN&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Settling In is the process of LiHua moving into the property and getting accustomed to the new environment."</data>
+  <data key="d2">chunk-4a2229d7fb56a2e978136ad180f38adf</data>
+</node>
+<node id="&quot;FRIENDS OVER&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Friends Over refers to the occasional gatherings or visits from friends that LiHua plans to have at the property."</data>
+  <data key="d2">chunk-4a2229d7fb56a2e978136ad180f38adf</data>
+</node>
+<node id="&quot;APARTMENT&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The apartment is the residential location where the broken water tab issue is taking place."&lt;SEP&gt;"The apartment is the residential setting where the light fixture was broken, serving as the location of the incident and subsequent repair arrangements."</data>
+  <data key="d2">chunk-d3c725aafc6ec8ccdfa23550e3e8855f&lt;SEP&gt;chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</node>
+<node id="&quot;WATER TAB REPAIR&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The Water Tab Repair is the planned maintenance event to fix the broken water tab in the apartment, coordinated by AdamSmith."</data>
+  <data key="d2">chunk-d3c725aafc6ec8ccdfa23550e3e8855f</data>
+</node>
+<node id="&quot;THE PLUMBER&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The plumber is being scheduled to arrive at 10 AM tomorrow to fix a water tap."</data>
+  <data key="d2">chunk-9c8ecadc93d34075b0da1706d7d270a9</data>
+</node>
+<node id="&quot;PLUMBER VISIT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The Plumber Visit is a scheduled appointment for a plumber to arrive at 10 AM tomorrow to fix a water tap."</data>
+  <data key="d2">chunk-9c8ecadc93d34075b0da1706d7d270a9</data>
+</node>
+<node id="&quot;DOWNTOWN&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Downtown is the area where the local festival with food stalls and live music is taking place, and where art exhibits are opening."&lt;SEP&gt;"Downtown is the general area where the cozy café is located, serving as the meeting point for WolfgangSchulz and LiHua."</data>
+  <data key="d2">chunk-09b195a6696ac95febc767836c4353c4&lt;SEP&gt;chunk-d07e98afcccd0462f07dc66332064822</data>
+</node>
+<node id="&quot;LOCAL FESTIVAL&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A local festival downtown featuring food stalls and live music, happening this weekend, attracting crowds and offering cultural experiences."</data>
+  <data key="d2">chunk-d07e98afcccd0462f07dc66332064822</data>
+</node>
+<node id="&quot;ART EXHIBITS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Several art exhibits opening up downtown this weekend, providing cultural and creative experiences for visitors and locals alike."</data>
+  <data key="d2">chunk-d07e98afcccd0462f07dc66332064822</data>
+</node>
+<node id="&quot;FOOD STALLS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Food Stalls are part of the local festival downtown, offering various food options for attendees, especially before the crowds arrive."</data>
+  <data key="d2">chunk-d07e98afcccd0462f07dc66332064822</data>
+</node>
+<node id="&quot;LIVE MUSIC&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Live Music is a feature of the local festival downtown, scheduled for later in the day after the food stalls have been explored."</data>
+  <data key="d2">chunk-d07e98afcccd0462f07dc66332064822</data>
+</node>
+<node id="&quot;2 PM&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"2 PM is the planned meetup time for LiHua and WolfgangSchulz to start their weekend activities downtown."</data>
+  <data key="d2">chunk-d07e98afcccd0462f07dc66332064822</data>
+</node>
+<node id="&quot;THIS WEEKEND&quot;">
+  <data key="d2">chunk-d07e98afcccd0462f07dc66332064822</data>
+  <data key="d1">"LiHua is looking forward to spending this weekend exploring the city and attending events with WolfgangSchulz."</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;REPAIR SERVICE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"A repair/maintenance service that will be contacted by AdamSmith to fix the door hinge."</data>
+  <data key="d2">chunk-b39ef402a0690325c682e99e62f89e69</data>
+</node>
+<node id="&quot;MAINTENANCE GUY&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The maintenance person who will perform the door hinge repair, to be coordinated by AdamSmith."</data>
+  <data key="d2">chunk-b39ef402a0690325c682e99e62f89e69</data>
+</node>
+<node id="&quot;DOOR HINGE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The squeaking door hinge that requires a small repair as discussed by LiHua and AdamSmith."</data>
+  <data key="d2">chunk-b39ef402a0690325c682e99e62f89e69</data>
+</node>
+<node id="&quot;DOWNTOWN CAFÉ&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"A cozy café located downtown where WolfgangSchulz and LiHua plan to meet for lunch at 12:00."</data>
+  <data key="d2">chunk-09b195a6696ac95febc767836c4353c4</data>
+</node>
+<node id="&quot;LUNCH MEETING&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A casual lunch gathering scheduled at 12:00 at the downtown café between WolfgangSchulz and LiHua."</data>
+  <data key="d2">chunk-09b195a6696ac95febc767836c4353c4</data>
+</node>
+<node id="&quot;COZY CAFÉ&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"A cozy café in downtown where WolfgangSchulz and LiHua plan to meet for lunch at 12:00."</data>
+  <data key="d2">chunk-09b195a6696ac95febc767836c4353c4</data>
+</node>
+<node id="&quot;SOUP&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Soup is a food option suggested by WolfgangSchulz for the lunch meeting, representing his preference for warm and hearty food."</data>
+  <data key="d2">chunk-09b195a6696ac95febc767836c4353c4</data>
+</node>
+<node id="&quot;SANDWICH&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Sandwich is another food option suggested by WolfgangSchulz as part of the lunch discussion with LiHua."</data>
+  <data key="d2">chunk-09b195a6696ac95febc767836c4353c4</data>
+</node>
+<node id="&quot;BURGER&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Burger is the food choice LiHua prefers for the lunch meeting, indicating their dining preference."</data>
+  <data key="d2">chunk-09b195a6696ac95febc767836c4353c4</data>
+</node>
+<node id="&quot;LIGHT FIXTURE REPAIR&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The Light Fixture Repair is the event concerning the accidental breakage of a light fixture in the apartment and the subsequent arrangement for professional repair coordinated by AdamSmith."</data>
+  <data key="d2">chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</node>
+<node id="&quot;LIGHT FIXTURE BREAKAGE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The accidental breaking of a light fixture by LiHua in the apartment, which initiated the communication with AdamSmith regarding repair."</data>
+  <data key="d2">chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</node>
+<node id="&quot;MESSAGE EXCHANGE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The conversation between LiHua and AdamSmith regarding the broken light fixture and subsequent repair arrangements."</data>
+  <data key="d2">chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</node>
+<node id="&quot;THE PARK BY THE RIVER&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"A recommended photography spot with stunning views, especially at sunset, suggested by WolfgangSchulz."</data>
+  <data key="d2">chunk-8d47395f5c04a5afbdc957e73d4fc1ba</data>
+</node>
+<node id="&quot;THE OLD TOWN SQUARE&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"A recommended photography location featuring amazing buildings, suggested by WolfgangSchulz."</data>
+  <data key="d2">chunk-8d47395f5c04a5afbdc957e73d4fc1ba</data>
+</node>
+<node id="&quot;THE OBSERVATION DECK&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"A recommended photography spot offering the best city skyline view, suggested by WolfgangSchulz."</data>
+  <data key="d2">chunk-8d47395f5c04a5afbdc957e73d4fc1ba</data>
+</node>
+<node id="&quot;SUNSET&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Sunset is mentioned as an optimal time for photography at the park by the river, offering stunning views."&lt;SEP&gt;"The time of day before which LiHua and WolfgangSchulz plan to complete their photography walk."</data>
+  <data key="d2">chunk-46bac3c02c73211e0916abd7e3d8775d&lt;SEP&gt;chunk-8d47395f5c04a5afbdc957e73d4fc1ba</data>
+</node>
+<node id="&quot;PHOTO ADVENTURE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Photo adventure is a planned activity between LiHua and WolfgangSchulz to explore the city together for photography."</data>
+  <data key="d2">chunk-8d47395f5c04a5afbdc957e73d4fc1ba</data>
+</node>
+<node id="&quot;CITY&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The city is where LiHua plans to explore and discover hidden gems over the weekend."&lt;SEP&gt;"The city where LiHua is settling in and exploring new places, including cafés and art galleries."</data>
+  <data key="d2">chunk-f5a695a1728a00d555bf94a6f5d95bc8&lt;SEP&gt;chunk-dd7c9264c63728f452d1326d5ec13646</data>
+</node>
+<node id="&quot;WEEKEND&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The weekend is a leisure period when LiHua plans to explore the city and discover new places."&lt;SEP&gt;"The weekend is the time period when WolfgangSchulz plans to visit a music store to try out drum kits before making a purchase."</data>
+  <data key="d2">chunk-f5a695a1728a00d555bf94a6f5d95bc8&lt;SEP&gt;chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</node>
+<node id="&quot;DOOR HINGE REPAIR&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The door hinge repair is a maintenance task arranged by AdamSmith for LiHua's house, which is now working perfectly."</data>
+  <data key="d2">chunk-f5a695a1728a00d555bf94a6f5d95bc8</data>
+</node>
+<node id="&quot;HOUSE&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The house is LiHua's new residence where they are settling in, expressing enjoyment of the space and feeling at home."</data>
+  <data key="d2">chunk-f5a695a1728a00d555bf94a6f5d95bc8</data>
+</node>
+<node id="&quot;ADAM&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Adam (short for AdamSmith) is referenced by LiHua as the person who arranged the door hinge repair; same entity as AdamSmith."</data>
+  <data key="d2">chunk-f5a695a1728a00d555bf94a6f5d95bc8</data>
+</node>
+<node id="&quot;PHOTOGRAPHY WALK&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A photography walk organized by LiHua and WolfgangSchulz, planned to meet around 3 PM to explore and capture photos before sunset."</data>
+  <data key="d2">chunk-46bac3c02c73211e0916abd7e3d8775d</data>
+</node>
+<node id="&quot;COOL SPOT&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"An attractive location for photography found by LiHua, suggested as the meeting place for the photography walk."</data>
+  <data key="d2">chunk-46bac3c02c73211e0916abd7e3d8775d</data>
+</node>
+<node id="&quot;WHATSAPP&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"WhatsApp is a messaging platform used by LiHua and AdamSmith to communicate about maintenance issues."</data>
+  <data key="d2">chunk-3f8e892dc9f329c2cee69c99943d8e01</data>
+</node>
+<node id="&quot;FITZONE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"FitZone is a gym with various classes and equipment, known for its chill vibe and helpful staff."</data>
+  <data key="d2">chunk-eb1b2128606f39607cb4d1e6ede509f7</data>
+</node>
+<node id="&quot;KICKBOXING CLASS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The kickboxing class at FitZone is an intense but fun workout that WolfgangSchulz tried and recommends."</data>
+  <data key="d2">chunk-eb1b2128606f39607cb4d1e6ede509f7</data>
+</node>
+<node id="&quot;PROPOSED WORKOUT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A planned joint workout session between LiHua and WolfgangSchulz that they intend to schedule in the future."</data>
+  <data key="d2">chunk-eb1b2128606f39607cb4d1e6ede509f7</data>
+</node>
+<node id="&quot;CODING&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"WolfgangSchulz's regular coding activity that he engages in throughout the day, which motivates his gym visits to clear his head."</data>
+  <data key="d2">chunk-eb1b2128606f39607cb4d1e6ede509f7</data>
+</node>
+<node id="&quot;FITNESS RECOMMENDATION CONVERSATION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The exchange between LiHua and WolfgangSchulz where gym recommendations and workout plans are discussed."</data>
+  <data key="d2">chunk-eb1b2128606f39607cb4d1e6ede509f7</data>
+</node>
+<node id="&quot;LOCAL GYM SCENE&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The general area or context of gyms and fitness centers in the vicinity where LiHua and WolfgangSchulz are located."</data>
+  <data key="d2">chunk-eb1b2128606f39607cb4d1e6ede509f7</data>
+</node>
+<node id="&quot;CAFÉ&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"A cool little café discovered by LiHua that serves amazing coffee and has a great vibe, located in the city LiHua is settling into."</data>
+  <data key="d2">chunk-dd7c9264c63728f452d1326d5ec13646</data>
+</node>
+<node id="&quot;ART GALLERY&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"A local art gallery checked out by LiHua that is considered worth visiting, located in the city LiHua is exploring."</data>
+  <data key="d2">chunk-dd7c9264c63728f452d1326d5ec13646</data>
+</node>
+<node id="&quot;PARKS&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Nice parks located near AdamSmith's residence, mentioned as places to relax and explore."</data>
+  <data key="d2">chunk-dd7c9264c63728f452d1326d5ec13646</data>
+</node>
+<node id="&quot;RESTAURANTS&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Nearby restaurants mentioned by AdamSmith as potential spots to visit in the area."</data>
+  <data key="d2">chunk-dd7c9264c63728f452d1326d5ec13646</data>
+</node>
+<node id="&quot;LIGHT FIXTURE ISSUE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A maintenance issue involving a light fixture that AdamSmith helped LiHua resolve, strengthening their landlord-tenant relationship."</data>
+  <data key="d2">chunk-dd7c9264c63728f452d1326d5ec13646</data>
+</node>
+<node id="&quot;YURIKO YAMAMOTO&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Yuriko Yamamoto is a person organizing a chat and brainstorming session with Li Hua on Thursday at 9am to discuss a studio homepage."&lt;SEP&gt;"Yuriko Yamamoto is a studio professional who is collaborating on a demo website and wants to highlight community outreach programs, testimonials, and photos from past events."</data>
+  <data key="d2">chunk-8ad87bb5dedc5ee9a0daaf6f38056412&lt;SEP&gt;chunk-21de16fffd4dc0af32991bb42d761be5</data>
+</node>
+<node id="&quot;LI HUA&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Li Hua is LiHua's alternate rendering; she acts as the social connector and organizer of the jam session, coordinating plans and bringing snacks and drinks."&lt;SEP&gt;"Li Hua is a customer interested in fresh bread delivery service. She met Hailey Johnson at a bake sale and ordered a trial run of artisanal sourdough for Tuesday delivery to her address at 123 Sunny Street."&lt;SEP&gt;"Li Hua is a person participating in a brainstorming session with Yuriko Yamamoto to discuss ideas for a studio homepage."&lt;SEP&gt;"Li Hua is a person who agrees to help test the new scheduling feature and provide feedback."&lt;SEP&gt;"Li Hua is interested in attending the community bake sale and has offered to help set things up."&lt;SEP&gt;"Li Hua is a website developer or designer who created a demo website for Yuriko Yamamoto and is offering to help add a community outreach section with layout and presentation support."&lt;SEP&gt;"Li Hua is a customer who receives bread deliveries from Hailey Johnson and expresses enthusiasm and appreciation for the products and service."</data>
+  <data key="d2">chunk-9d0aecdbbe2834c62872520a1002af62&lt;SEP&gt;chunk-2961eabe3a6f5065d584eee3d9543174&lt;SEP&gt;chunk-312e618ed3181caa024039fe337e57d4&lt;SEP&gt;chunk-21de16fffd4dc0af32991bb42d761be5&lt;SEP&gt;chunk-11b2c270955c458bffe80e66a22092ee&lt;SEP&gt;chunk-8ad87bb5dedc5ee9a0daaf6f38056412&lt;SEP&gt;chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</node>
+<node id="&quot;CENTRAL PERK&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Central Perk is a café or meeting place where Yuriko Yamamoto and Li Hua plan to hold their brainstorming session on Thursday at 9am."&lt;SEP&gt;"Central Perk is the meeting location where LiHua and Yuriko will meet on Thursday morning at 9am to discuss the website."</data>
+  <data key="d2">chunk-8ad87bb5dedc5ee9a0daaf6f38056412&lt;SEP&gt;chunk-261da2e0337a92d1f7a8f0e4690d68db</data>
+</node>
+<node id="&quot;STUDIO HOMEPAGE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The studio homepage is a project being discussed and brainstormed by Yuriko Yamamoto and Li Hua during their meeting."&lt;SEP&gt;"The studio homepage is the subject of discussion and brainstorming between Yuriko Yamamoto and Li Hua during their upcoming meeting."&lt;SEP&gt;"The studio homepage is the platform where the new automatic scheduling feature is being tested."</data>
+  <data key="d2">chunk-9d0aecdbbe2834c62872520a1002af62&lt;SEP&gt;chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</node>
+<node id="&quot;THURSDAY BRAINSTORMING SESSION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The Thursday brainstorming session at 9am at Central Perk is an upcoming meeting between Yuriko Yamamoto and Li Hua to discuss ideas for the studio homepage."</data>
+  <data key="d2">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</node>
+<node id="&quot;THURSDAY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Thursday is the day of the week when Yuriko Yamamoto and Li Hua plan to meet for their brainstorming session."&lt;SEP&gt;"Thursday is the original scheduled class day that LiHua wants to switch from."&lt;SEP&gt;"Thursday is the scheduled day for the meeting between LiHua and YurikoYamamoto to review the final website at 3pm."</data>
+  <data key="d2">chunk-eff9f65e9b457052b40f3ec2eea27d3e&lt;SEP&gt;chunk-8ad87bb5dedc5ee9a0daaf6f38056412&lt;SEP&gt;chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</node>
+<node id="&quot;9AM&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"9am is the scheduled time for the brainstorming session between Yuriko Yamamoto and Li Hua."</data>
+  <data key="d2">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</node>
+<node id="&quot;YURIKOYAMAMOTO&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Yuriko Yamamoto is a speech therapist with her own studio who plays bass and is excited to collaborate musically with Wolfgang and LiHua."&lt;SEP&gt;"Yuriko Yamamoto is a studio owner developing therapy techniques and community outreach programs, and is collaborating with LiHua on a demo website."&lt;SEP&gt;"YurikoYamamoto is a person requesting help to test a new feature for automatically scheduling available time on a studio homepage."&lt;SEP&gt;"YurikoYamamoto is the owner of a studio who is excited about the new scheduling feature and asks for promotion suggestions."&lt;SEP&gt;"YurikoYamamoto is a person who will provide feedback on LiHua's website and is meeting them at Central Perk café."&lt;SEP&gt;"YurikoYamamoto is a bass player who has been invited to join the Sunday night jam sessions and is excited to participate."&lt;SEP&gt;"YurikoYamamoto is enthusiastic about the jam session, plans to play guitar and lead on 'Come Together,' and emphasizes creativity and practice."&lt;SEP&gt;"YurikoYamamoto is a band member who enjoys playing bass and is enthusiastic about music collaboration."&lt;SEP&gt;"YurikoYamamoto is a fellow musician who advises trying drums in person for comfort and is excited about the upcoming Sunday jam session."&lt;SEP&gt;"YurikoYamamoto is an enthusiastic musician who shares an advanced drum techniques tutorial and plays bass. She is looking forward to a jam session with her friends and wants to play Beatles songs."</data>
+  <data key="d2">chunk-9d0aecdbbe2834c62872520a1002af62&lt;SEP&gt;chunk-b9a8500da7050d8775bda8dcde8ca5b2&lt;SEP&gt;chunk-ea255d16ab80f05102d8be94e8583962&lt;SEP&gt;chunk-261da2e0337a92d1f7a8f0e4690d68db&lt;SEP&gt;chunk-21a62c8919d04ba7ddb851be8988bf61&lt;SEP&gt;chunk-b6bd518bddc4a404366febca950f73c0&lt;SEP&gt;chunk-6ca9fc6bc04569c8ecb550e6791adaa9&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3&lt;SEP&gt;chunk-f3842fb52857ca78bcf3b33bb2f7db83&lt;SEP&gt;chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</node>
+<node id="&quot;THURSDAY MORNING MEETING&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The Thursday morning meeting at Central Perk where LiHua will present the demo website and discuss features with Yuriko."</data>
+  <data key="d2">chunk-261da2e0337a92d1f7a8f0e4690d68db</data>
+</node>
+<node id="&quot;DEMO WEBSITE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A demo website being developed by LiHua for Yuriko's studio, featuring therapy techniques and community outreach programs."&lt;SEP&gt;"The demo website is a collaborative project between Yuriko Yamamoto and Li Hua, currently in development with plans to add a community outreach section featuring programs, testimonials, and event photos."</data>
+  <data key="d2">chunk-261da2e0337a92d1f7a8f0e4690d68db&lt;SEP&gt;chunk-21de16fffd4dc0af32991bb42d761be5</data>
+</node>
+<node id="&quot;YURIKO'S STUDIO&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Yuriko's Studio is the organization owned by Yuriko Yamamoto, for which LiHua is developing a demo website featuring therapy techniques and community outreach programs."</data>
+  <data key="d2">chunk-261da2e0337a92d1f7a8f0e4690d68db</data>
+</node>
+<node id="&quot;JENNIFERMOORE&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"JenniferMoore is a fitness coach or trainer who checks in on LiHua's progress, provides workout recommendations focusing on lower limbs, and creates customized training plans."&lt;SEP&gt;"JenniferMoore is an instructor or scheduler who confirms and arranges the class time switch for LiHua."</data>
+  <data key="d2">chunk-eff9f65e9b457052b40f3ec2eea27d3e&lt;SEP&gt;chunk-cf944ad3212ae840246d071571e81134</data>
+</node>
+<node id="&quot;CLASS SWITCH&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The class switch is an event where LiHua's scheduled class moves from Thursday to Friday at 10:00am."</data>
+  <data key="d2">chunk-eff9f65e9b457052b40f3ec2eea27d3e</data>
+</node>
+<node id="&quot;FRIDAY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Friday is the new scheduled class day that LiHua is switching to."</data>
+  <data key="d2">chunk-eff9f65e9b457052b40f3ec2eea27d3e</data>
+</node>
+<node id="&quot;10:00AM&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"10:00am is the specific time slot for the class on Friday that both parties confirm."</data>
+  <data key="d2">chunk-eff9f65e9b457052b40f3ec2eea27d3e</data>
+</node>
+<node id="&quot;AUTOMATIC SCHEDULING FEATURE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The new feature for automatically scheduling available time on the studio homepage is the subject of the testing request."</data>
+  <data key="d2">chunk-9d0aecdbbe2834c62872520a1002af62</data>
+</node>
+<node id="&quot;STUDIO&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The studio is associated with Yuriko Yamamoto's work, described as having a gentle vibe, and is the context for the community outreach programs being featured on the website."&lt;SEP&gt;"The studio is the organization or business associated with the homepage where the new scheduling feature is being tested."</data>
+  <data key="d2">chunk-9d0aecdbbe2834c62872520a1002af62&lt;SEP&gt;chunk-21de16fffd4dc0af32991bb42d761be5</data>
+</node>
+<node id="&quot;THE STUDIO&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Studio is YurikoYamamoto's business with a homepage that now features the 'Automatically schedule available time' function."</data>
+  <data key="d2">chunk-21a62c8919d04ba7ddb851be8988bf61</data>
+</node>
+<node id="&quot;AUTOMATICALLY SCHEDULE AVAILABLE TIME&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Automatically Schedule Available Time is a new feature for the studio's homepage that allows clients to see available times immediately."</data>
+  <data key="d2">chunk-21a62c8919d04ba7ddb851be8988bf61</data>
+</node>
+<node id="&quot;CLIENTS&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Clients are the end users who will benefit from the easier scheduling through the new feature on the studio's homepage."</data>
+  <data key="d2">chunk-21a62c8919d04ba7ddb851be8988bf61</data>
+</node>
+<node id="&quot;SOCIAL MEDIA PLATFORMS&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Social media platforms are suggested promotional channels to showcase the new 'Automatically Schedule Available Time' feature and attract attention."</data>
+  <data key="d2">chunk-21a62c8919d04ba7ddb851be8988bf61</data>
+</node>
+<node id="&quot;NEWSLETTER&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"A newsletter is recommended as a promotional tool to highlight the new scheduling feature to existing clients."</data>
+  <data key="d2">chunk-21a62c8919d04ba7ddb851be8988bf61</data>
+</node>
+<node id="&quot;TUTORIAL&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A short tutorial is suggested to help clients understand how to use the new 'Automatically Schedule Available Time' feature effectively."</data>
+  <data key="d2">chunk-21a62c8919d04ba7ddb851be8988bf61</data>
+</node>
+<node id="&quot;END OF THE WEEK&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"End of the Week is the target timeline set to finalize the new feature before the weekend for promotion purposes."</data>
+  <data key="d2">chunk-21a62c8919d04ba7ddb851be8988bf61</data>
+</node>
+<node id="&quot;ADAM SMITH&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Adam Smith is organizing or coordinating a community bake sale and inviting Li Hua to attend."</data>
+  <data key="d2">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</node>
+<node id="&quot;COMMUNITY BAKE SALE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A community bake sale taking place on Sunday at 3 PM to support a local charity, bringing neighbors together."</data>
+  <data key="d2">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</node>
+<node id="&quot;LOCAL CHARITY&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"A local charity that is the beneficiary of the community bake sale fundraising event."</data>
+  <data key="d2">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</node>
+<node id="&quot;NEIGHBORS&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Neighbors are community members that Adam Smith and Li Hua hope to meet at the bake sale, representing the social connection aspect of the event."</data>
+  <data key="d2">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</node>
+<node id="&quot;SUNDAY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Sunday is the day when the community bake sale is scheduled to take place, marking an important temporal element in the text."&lt;SEP&gt;"Sunday is the scheduled day for the jam session practice, serving as the central time reference for the planned musical gathering."&lt;SEP&gt;"Sunday is the designated day when the band members gather to jam and practice music together."</data>
+  <data key="d2">chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-b6bd518bddc4a404366febca950f73c0&lt;SEP&gt;chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</node>
+<node id="&quot;BAKED GOODIES&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Baked Goodies are items mentioned by Li Hua as part of the community bake sale experience, representing the food and social enjoyment aspect of the event."</data>
+  <data key="d2">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</node>
+<node id="&quot;LOCAL COMMUNITY&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The local community is referenced as a group that both Adam Smith and Li Hua value connecting with, representing the social fabric around the bake sale event."</data>
+  <data key="d2">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</node>
+<node id="&quot;COMMUNITY OUTREACH PROGRAMS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Community outreach programs are initiatives offered by Yuriko Yamamoto that she wants highlighted on the demo website, including details about the programs, participant testimonials, and photos from past events."</data>
+  <data key="d2">chunk-21de16fffd4dc0af32991bb42d761be5</data>
+</node>
+<node id="&quot;HAILEY JOHNSON&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Hailey Johnson is a baker or bread supplier who delivers fresh bread to customers, actively engaging with clients like LiHua through reminders and feedback requests."&lt;SEP&gt;"Hailey Johnson is a service provider who offers doorstep delivery of fresh milk and bread, using locally sourced ingredients. She met Li Hua at a bake sale and arranged a delivery service."</data>
+  <data key="d2">chunk-11b2c270955c458bffe80e66a22092ee&lt;SEP&gt;chunk-312e618ed3181caa024039fe337e57d4</data>
+</node>
+<node id="&quot;BAKE SALE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A bake sale event where Hailey Johnson and Li Hua met. It served as the initial connection point for their business interaction regarding milk and bread delivery services."</data>
+  <data key="d2">chunk-312e618ed3181caa024039fe337e57d4</data>
+</node>
+<node id="&quot;123 SUNNY STREET&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The residential address of Li Hua where Hailey Johnson will deliver the fresh sourdough bread on Tuesday. This is the delivery destination for the trial run order."</data>
+  <data key="d2">chunk-312e618ed3181caa024039fe337e57d4</data>
+</node>
+<node id="&quot;FIRST ORDER&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The first order placed by Li Hua for fresh sourdough bread as part of Hailey Johnson's delivery service trial."</data>
+  <data key="d2">chunk-312e618ed3181caa024039fe337e57d4</data>
+</node>
+<node id="&quot;TRIAL RUN&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A test delivery arranged by Hailey Johnson for Li Hua to evaluate the doorstep delivery service before committing to regular scheduling."</data>
+  <data key="d2">chunk-312e618ed3181caa024039fe337e57d4</data>
+</node>
+<node id="&quot;TUESDAY DELIVERY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The scheduled delivery appointment on Tuesday for fresh sourdough bread to be delivered to 123 Sunny Street."</data>
+  <data key="d2">chunk-312e618ed3181caa024039fe337e57d4</data>
+</node>
+<node id="&quot;FRESH MILK AND BREAD SERVICE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Hailey Johnson's doorstep delivery business offering fresh milk and bread products, using locally sourced ingredients with flexible delivery options."</data>
+  <data key="d2">chunk-312e618ed3181caa024039fe337e57d4</data>
+</node>
+<node id="&quot;ARTISANAL SOURDOUGH&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A specific bread product recommended by Hailey Johnson as a customer favorite, ordered by Li Hua for the trial delivery."</data>
+  <data key="d2">chunk-312e618ed3181caa024039fe337e57d4</data>
+</node>
+<node id="&quot;CHOCOLATE CHIP BRIOCHE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Another artisanal bread product mentioned by Hailey Johnson as a customer favorite available through the delivery service."</data>
+  <data key="d2">chunk-312e618ed3181caa024039fe337e57d4</data>
+</node>
+<node id="&quot;HAILEYJOHNSON&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"HaileyJohnson is a baker or food provider who makes bread and milk and agrees to deliver them regularly to LiHua."&lt;SEP&gt;"HaileyJohnson is a baker who delivers fresh sourdough bread and other baked goods to customers. They start baking early at 4 AM and offer personalized recommendations like honey oat bread and rosemary focaccia."&lt;SEP&gt;"HaileyJohnson is a person who shares freshly baked honey oat bread with LiHua and offers to share new recipes in the future."&lt;SEP&gt;"HaileyJohnson is a bread supplier or baker who delivers fresh bread to customers, as shown by the delivery reminder to LiHua and engagement about product satisfaction."&lt;SEP&gt;"HaileyJohnson is a person who delivers fresh bread and provides recommendations for bread varieties and toppings."&lt;SEP&gt;"HaileyJohnson is the owner of a doorstep delivery service for milk and bread, actively hiring and managing staff while running the shop."&lt;SEP&gt;"HaileyJohnson is a baker who delivers fresh bread to customers, including Li Hua, and takes pride in their baking."</data>
+  <data key="d2">chunk-7caeaad985c94ff88810184741a0a0d5&lt;SEP&gt;chunk-11b2c270955c458bffe80e66a22092ee&lt;SEP&gt;chunk-805ca6f481801215c5633883aa173572&lt;SEP&gt;chunk-22d421f1388c617f4162a944beee3e1b&lt;SEP&gt;chunk-d214b856bb85e5e18b66db7ab3e7bef4&lt;SEP&gt;chunk-d5c8e2166283b15416bd49784ccb8427&lt;SEP&gt;chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</node>
+<node id="&quot;THE BAKERY&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Bakery is HaileyJohnson's baking business where they prepare fresh bread items including sourdough, honey oat bread, and rosemary focaccia. It operates with early morning baking starting at 4 AM."</data>
+  <data key="d2">chunk-805ca6f481801215c5633883aa173572</data>
+</node>
+<node id="&quot;SOURDOUGH LOAF&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The sourdough loaf is a fresh baked bread item left by HaileyJohnson at LiHua's doorstep as a welcome gift."</data>
+  <data key="d2">chunk-805ca6f481801215c5633883aa173572</data>
+</node>
+<node id="&quot;HONEY OAT BREAD&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The honey oat bread is a recommended sweet baked good offered by HaileyJohnson to LiHua as a suggestion for future orders."</data>
+  <data key="d2">chunk-805ca6f481801215c5633883aa173572</data>
+</node>
+<node id="&quot;ROSEMARY FOCACCIA&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Rosemary focaccia is a bread variety recommended by HaileyJohnson that LiHua is considering trying next week."&lt;SEP&gt;"The rosemary focaccia is a recommended adventurous baked good offered by HaileyJohnson to LiHua as a must-try item for future orders."</data>
+  <data key="d2">chunk-85d63851a32c2c74ffed7b74d99ce939&lt;SEP&gt;chunk-805ca6f481801215c5633883aa173572</data>
+</node>
+<node id="&quot;CENTRAL PERK CAFÉ&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Central Perk café is the meeting location where LiHua and YurikoYamamoto plan to meet on Thursday at 3pm."</data>
+  <data key="d2">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</node>
+<node id="&quot;THURSDAY MEETING&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Thursday Meeting is the scheduled event on Thursday at 3pm for LiHua to show YurikoYamamoto the final website."</data>
+  <data key="d2">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</node>
+<node id="&quot;WEBSITE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Website is the final product being developed by LiHua and presented to YurikoYamamoto for feedback on Thursday."</data>
+  <data key="d2">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</node>
+<node id="&quot;3PM&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"3pm is the specific time scheduled for the meeting at Central Perk café to review the website."</data>
+  <data key="d2">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</node>
+<node id="&quot;FEEDBACK&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Feedback refers to the constructive comments and suggestions YurikoYamamoto will provide on LiHua's website."</data>
+  <data key="d2">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</node>
+<node id="&quot;YURIKO&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Yuriko is LiHua's new friend who plays guitar and is being considered as a potential participant in the jam session."&lt;SEP&gt;"Yuriko is a new friend of LiHua who plays guitar and is being invited to join a Sunday jam session."&lt;SEP&gt;"Yuriko is Yuriko Yamamoto's informal name; she is a speech therapist and bass player who collaborates musically with Wolfgang and LiHua."</data>
+  <data key="d2">chunk-392ba4a5e9684bf5ecfb26dd88303d08&lt;SEP&gt;chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</node>
+<node id="&quot;SUNDAY JAM SESSION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The Sunday Jam Session is a musical gathering scheduled for Sunday at 8 pm where LiHua, WolfgangSchulz, and YurikoYamamoto plan to play songs together, including 'Wonderwall,' 'Hey Jude,' and 'Come Together.'"&lt;SEP&gt;"The Sunday jam session is a music gathering that LiHua and WolfgangSchulz are discussing adding Yuriko to."&lt;SEP&gt;"The Sunday jam session is a recurring music gathering that LiHua and WolfgangSchulz attend together, and they are discussing expanding it by adding Yuriko."&lt;SEP&gt;"The planned musical practice on Sunday where LiHua and WolfgangSchulz intend to play songs like 'Wonderwall', 'Hey Jude', and 'Come Together'."</data>
+  <data key="d2">chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-392ba4a5e9684bf5ecfb26dd88303d08&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</node>
+<node id="&quot;WEEKLY DELIVERY ARRANGEMENT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A recurring event involving the delivery of fresh bread and milk to LiHua on Mondays and Fridays at 8am, arranged between LiHua and HaileyJohnson."</data>
+  <data key="d2">chunk-d5c8e2166283b15416bd49784ccb8427</data>
+</node>
+<node id="&quot;MONDAYS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Mondays is one of the scheduled delivery days for the bread and milk arrangement between LiHua and HaileyJohnson, occurring at 8am."</data>
+  <data key="d2">chunk-d5c8e2166283b15416bd49784ccb8427</data>
+</node>
+<node id="&quot;FRIDAYS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Fridays is the second scheduled delivery day for the bread and milk arrangement between LiHua and HaileyJohnson, occurring at 8am."</data>
+  <data key="d2">chunk-d5c8e2166283b15416bd49784ccb8427</data>
+</node>
+<node id="&quot;WOLFGANG&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Wolfgang is Wolfgang Schulz's informal name; he played drums in college and recently resumed playing, serving as a key participant in the jam session."&lt;SEP&gt;"Wolfgang is part of the music jam session group that meets every Sunday night."</data>
+  <data key="d2">chunk-ea255d16ab80f05102d8be94e8583962&lt;SEP&gt;chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</node>
+<node id="&quot;SUNDAY NIGHT JAM SESSION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A recurring music jam session held every Sunday night around 8 pm, where LiHua, Wolfgang, and later YurikoYamamoto play music together."</data>
+  <data key="d2">chunk-ea255d16ab80f05102d8be94e8583962</data>
+</node>
+<node id="&quot;MUSIC JAM SESSIONS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The ongoing music jam sessions that LiHua, Wolfgang, and YurikoYamamoto participate in, characterized by playing favorites and exploring different songs together."</data>
+  <data key="d2">chunk-ea255d16ab80f05102d8be94e8583962</data>
+</node>
+<node id="&quot;WONDERWALL&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"'Wonderwall' is a song proposed for the jam session, with LiHua taking lead guitar due to their love for the riff."&lt;SEP&gt;"Wonderwall is a song proposed by LiHua to be played during the Sunday jam session, described as a fun and groovy choice."</data>
+  <data key="d2">chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</node>
+<node id="&quot;HEY JUDE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"'Hey Jude' is a classic song chosen for the jam session, which WolfgangSchulz and YurikoYamamoto express excitement about playing."&lt;SEP&gt;"Hey Jude is a classic song suggested by WolfgangSchulz to be mixed into the setlist alongside Wonderwall."</data>
+  <data key="d2">chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</node>
+<node id="&quot;COME TOGETHER&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"'Come Together' is a song selected for the jam session, with YurikoYamamoto volunteering to take charge."&lt;SEP&gt;"Come Together is another song WolfgangSchulz suggests adding to the set for its cool vibes and nice addition to the jam."</data>
+  <data key="d2">chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</node>
+<node id="&quot;JAM SESSION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A jam session is an informal musical gathering where Wolfgang and his friends play together, with the upcoming Sunday session being anticipated by all participants."&lt;SEP&gt;"The jam session is a planned musical gathering for Sunday evening at LiHua's basement, involving LiHua, Wolfgang on drums, and Yuriko on bass."&lt;SEP&gt;"The jam session is a musical gathering planned for the evening at 8 PM, involving YurikoYamamoto, LiHua, and WolfgangSchulz, who plan to play Beatles songs together."</data>
+  <data key="d2">chunk-b9a8500da7050d8775bda8dcde8ca5b2&lt;SEP&gt;chunk-f3842fb52857ca78bcf3b33bb2f7db83&lt;SEP&gt;chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</node>
+<node id="&quot;BASEMENT&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Basement is the planned location for the band's jam session, where they intend to have a mini-party with snacks."&lt;SEP&gt;"The basement is the planned venue for the Sunday evening jam session hosted by LiHua."</data>
+  <data key="d2">chunk-b6bd518bddc4a404366febca950f73c0&lt;SEP&gt;chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</node>
+<node id="&quot;YURIKO'S SPEECH THERAPY STUDIO&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Yuriko Yamamoto owns and operates her own speech therapy studio, representing her professional endeavor alongside her musical interests."</data>
+  <data key="d2">chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</node>
+<node id="&quot;WOLFGANG'S COLLEGE&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The college where Wolfgang played drums is referenced as part of his musical background and past experience with the instrument."</data>
+  <data key="d2">chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</node>
+<node id="&quot;SUNDAY EVENING JAM SESSION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The Sunday evening jam session at the basement is the specific planned musical gathering bringing together LiHua, Wolfgang, and Yuriko."</data>
+  <data key="d2">chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</node>
+<node id="&quot;MUSIC AND GOOD VIBES NIGHT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"An alternate conceptual name for the planned gathering, emphasizing the relaxed, creative, and social atmosphere the group hopes to create."</data>
+  <data key="d2">chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</node>
+<node id="&quot;A-GAME&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"A-game refers to one's best effort or highest level of performance, commonly used in competitive or event contexts."&lt;SEP&gt;"Refers to one's best performance or effort, used to motivate a group toward excellence in an upcoming event or competition."</data>
+  <data key="d2">chunk-292fb73d1088d0894a6747da4571c001</data>
+</node>
+<node id="&quot;WAIT!&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"An interjection indicating a pause or halt, possibly signaling the start or redirection of an activity."</data>
+  <data key="d2">chunk-292fb73d1088d0894a6747da4571c001</data>
+</node>
+<node id="&quot;HONEY OAT BREAD DELIVERY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The event where HaileyJohnson places freshly baked honey oat bread at LiHua's door, initiating a friendly exchange."</data>
+  <data key="d2">chunk-22d421f1388c617f4162a944beee3e1b</data>
+</node>
+<node id="&quot;RECIPE SHARING CONVERSATION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The conversation between HaileyJohnson and LiHua discussing baking and future recipe exchanges."</data>
+  <data key="d2">chunk-22d421f1388c617f4162a944beee3e1b</data>
+</node>
+<node id="&quot;FRESH HONEY OAT BREAD&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The honey oat bread item placed at LiHua's door, representing a shared gift in the interaction."</data>
+  <data key="d2">chunk-22d421f1388c617f4162a944beee3e1b</data>
+</node>
+<node id="&quot;CHAESONG-HWA&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"ChaeSong-hwa is hosting a bonfire singing party for the neighbors tomorrow at 9pm."</data>
+  <data key="d2">chunk-56112200dedc5e6c5140f8c0e91d9734</data>
+</node>
+<node id="&quot;BONFIRE SINGING PARTY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A bonfire singing party hosted by ChaeSong-hwa for the neighbors, scheduled for tomorrow at 9pm."&lt;SEP&gt;"A communal evening event hosted by ChaeSong-hwa featuring music, singing, and a bonfire, taking place tomorrow at 9pm."</data>
+  <data key="d2">chunk-56112200dedc5e6c5140f8c0e91d9734</data>
+</node>
+<node id="&quot;FRESH BREAD DELIVERY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A scheduled daily bread delivery service occurring at 8am, representing the core business interaction between Hailey Johnson and LiHua."&lt;SEP&gt;"Fresh bread delivery is an event occurring on the day of the conversation, with bread being delivered to LiHua."</data>
+  <data key="d2">chunk-11b2c270955c458bffe80e66a22092ee&lt;SEP&gt;chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</node>
+<node id="&quot;2026-03-23 08:00&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The timestamp of the bread delivery conversation, marking the date and time of the interaction."</data>
+  <data key="d2">chunk-11b2c270955c458bffe80e66a22092ee</data>
+</node>
+<node id="&quot;8AM&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The scheduled delivery time referenced in the conversation, indicating when the bread reaches the customer."</data>
+  <data key="d2">chunk-11b2c270955c458bffe80e66a22092ee</data>
+</node>
+<node id="&quot;ナギサ!!&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"ナギサ!! is a song or piece that the band members are excited to learn and play together."</data>
+  <data key="d2">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</node>
+<node id="&quot;HERE COMES THE SUN&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Here Comes the Sun is a Beatles song that the band wants to include in their jam sessions."</data>
+  <data key="d2">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</node>
+<node id="&quot;THE BEATLES&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The Beatles are a musical artist referenced as a style Wolfgang wants his drums to accommodate, with plans to play their songs at jam sessions."&lt;SEP&gt;"The Beatles is a band whose songs the group enjoys playing during their jam sessions."</data>
+  <data key="d2">chunk-b6bd518bddc4a404366febca950f73c0&lt;SEP&gt;chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</node>
+<node id="&quot;RECORDING SESSIONS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Recording sessions are a potential future activity proposed by LiHua to capture their jam performances."</data>
+  <data key="d2">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</node>
+<node id="&quot;ORIGINAL SONG&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Original Song refers to the dream of the band members creating their own collaborative music composition."</data>
+  <data key="d2">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</node>
+<node id="&quot;BASS LINES&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"Bass Lines are musical elements that YurikoYamamoto has been practicing and finding inspiration from."</data>
+  <data key="d2">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</node>
+<node id="&quot;SNACKS&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Snacks are food items proposed by YurikoYamamoto to enhance the jam session experience."</data>
+  <data key="d2">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</node>
+<node id="&quot;NEXT SESSION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The Next Session refers to the upcoming fitness training session between JenniferMoore and LiHua, focusing on lower limb exercises, squats, lunges, deadlifts, and balance work."</data>
+  <data key="d2">chunk-cf944ad3212ae840246d071571e81134</data>
+</node>
+<node id="&quot;LOWER LIMB EXERCISES&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Lower Limb Exercises refer to the targeted workout focus for strengthening legs and improving overall stability and performance, including squats, lunges, and deadlifts."</data>
+  <data key="d2">chunk-cf944ad3212ae840246d071571e81134</data>
+</node>
+<node id="&quot;PEARL&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Pearl is a drum brand recommended by LiHua as having awesome options for drummers."</data>
+  <data key="d2">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</node>
+<node id="&quot;YAMAHA&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Yamaha is a drum brand recommended by LiHua as having great options for drummers."</data>
+  <data key="d2">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</node>
+<node id="&quot;PDP&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"PDP is a drum brand noted for having affordable and versatile drum sets, including the PDP Concept series."</data>
+  <data key="d2">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</node>
+<node id="&quot;PDP CONCEPT SERIES&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The PDP Concept series is a specific line of drum kits recommended by LiHua as a great all-rounder for various music styles."</data>
+  <data key="d2">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</node>
+<node id="&quot;SUNDAY JAM&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The Sunday jam is a regular weekly music session where Wolfgang and his friends gather to play together, with special attention given to preparing for it."</data>
+  <data key="d2">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</node>
+<node id="&quot;MUSIC STORE&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"A music store where Wolfgang plans to visit over the weekend to try out drum kits in person before making a purchase."</data>
+  <data key="d2">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</node>
+<node id="&quot;REHEARSALS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Rehearsals are musical practice sessions that WolfgangSchulz restricts to the regular Sunday jam due to his busy schedule, avoiding extra practice outside that time."</data>
+  <data key="d2">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</node>
+<node id="&quot;PLAYING LIVE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Playing live refers to performing music in front of others or with other musicians, which LiHua anticipates Wolfgang will do with his new drums."</data>
+  <data key="d2">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</node>
+<node id="&quot;OLIVE OIL&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Olive oil is suggested as a topping for rosemary focaccia, to be drizzled on top."</data>
+  <data key="d2">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</node>
+<node id="&quot;SEA SALT&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Sea salt is recommended as a topping for rosemary focaccia, to be sprinkled on top."</data>
+  <data key="d2">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</node>
+<node id="&quot;CHERRY TOMATOES&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Cherry tomatoes are suggested as an additional topping for rosemary focaccia to add extra flavor."</data>
+  <data key="d2">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</node>
+<node id="&quot;FRESH BREAD&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Fresh bread is the product being delivered to LiHua, described as a highlight of their week."</data>
+  <data key="d2">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</node>
+<node id="&quot;OLIVES&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Olives are suggested as a topping option for rosemary focaccia to add extra burst of flavor."</data>
+  <data key="d2">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</node>
+<node id="&quot;BREAD TOPPINGS&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Bread toppings refer to various additions like olive oil, sea salt, cherry tomatoes, and olives that can enhance the flavor of focaccia."</data>
+  <data key="d2">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</node>
+<node id="&quot;WEEKLY BREAD ORDER&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Weekly bread order is a recurring event where LiHua receives fresh bread delivery and plans future orders."</data>
+  <data key="d2">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</node>
+<node id="&quot;THE BUILDING&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The building is the shared physical space where the recycling policy applies and where AdamSmith and LiHua interact."</data>
+  <data key="d2">chunk-6121cfdaabcdbd4c63dcc7ace5496969</data>
+</node>
+<node id="&quot;RECYCLING POLICY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The recycling policy is a set of rules promoted by AdamSmith to encourage environmental responsibility among the building's residents or employees."</data>
+  <data key="d2">chunk-6121cfdaabcdbd4c63dcc7ace5496969</data>
+</node>
+<node id="&quot;RECYCLING PROCESS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The recycling process refers to the practical procedures involved in following the building's recycling policy, which AdamSmith offers to help explain."</data>
+  <data key="d2">chunk-6121cfdaabcdbd4c63dcc7ace5496969</data>
+</node>
+<node id="&quot;ENVIRONMENT&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"The environment is the broader concern motivating the recycling policy and community participation discussed by AdamSmith and LiHua."</data>
+  <data key="d2">chunk-6121cfdaabcdbd4c63dcc7ace5496969</data>
+</node>
+<node id="&quot;BEATLES SONGS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The Beatles songs are the musical material the group plans to perform during their jam session, contributing to their excitement and anticipation."</data>
+  <data key="d2">chunk-f3842fb52857ca78bcf3b33bb2f7db83</data>
+</node>
+<node id="&quot;DOORSTEP DELIVERY SERVICE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A delivery service for milk and bread offered by HaileyJohnson, with Alice joining as the new clerk responsible for Monday and Friday morning deliveries."</data>
+  <data key="d2">chunk-7caeaad985c94ff88810184741a0a0d5</data>
+</node>
+<node id="&quot;SHOP&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The shop is the physical location where HaileyJohnson bakes and runs the doorstep delivery service for milk and bread."</data>
+  <data key="d2">chunk-7caeaad985c94ff88810184741a0a0d5</data>
+</node>
+<node id="&quot;MONDAY AND FRIDAY DELIVERY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The regular delivery schedule occurs on Mondays and Fridays at 8am, handled by clerk Alice for the doorstep delivery service."</data>
+  <data key="d2">chunk-7caeaad985c94ff88810184741a0a0d5</data>
+</node>
+<node id="&quot;MILK AND BREAD DELIVERY SERVICE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The organized service providing doorstep delivery of milk and bread, operated by HaileyJohnson with Alice as the clerk."</data>
+  <data key="d2">chunk-7caeaad985c94ff88810184741a0a0d5</data>
+</node>
+<edge source="&quot;ALICE&quot;" target="&quot;HAILEY'S BAKERY&quot;">
+  <data key="d3">169.0</data>
+  <data key="d4">"Alice identifies herself as being from Hailey's Bakery, indicating an affiliation or employment relationship."&lt;SEP&gt;"Alice identifies herself as being from Hailey's Bakery, indicating she works for or operates the bakery."&lt;SEP&gt;"Alice identifies herself as being from Hailey's bakery, indicating she is affiliated with or works there."&lt;SEP&gt;"Alice identifies herself as being from Hailey's bakery, indicating she works there or is affiliated with the establishment."&lt;SEP&gt;"Alice is associated with Hailey's bakery as its employee or representative, communicating about bread delivery."&lt;SEP&gt;"Alice is affiliated with Hailey's bakery as indicated by her statement of being from the bakery."&lt;SEP&gt;"Alice identifies herself as being from Hailey's bakery, indicating an affiliation or employment relationship."&lt;SEP&gt;"Alice identifies herself as being from Hailey's bakery, indicating her affiliation with the organization."&lt;SEP&gt;"Alice is associated with Hailey's bakery as she identifies herself as being from there."&lt;SEP&gt;"Alice is from Hailey's bakery, indicating she works there or is associated with it."&lt;SEP&gt;"Alice is from Hailey's bakery, indicating she works there or is associated with it."&lt;SEP&gt;"Alice is an employee of Hailey's Bakery and is reaching out on behalf of the bakery regarding a bread delivery."&lt;SEP&gt;"Alice is associated with Hailey's Bakery, likely as an employee or owner, and handles bread delivery for the business."&lt;SEP&gt;"Alice identifies herself as being from Hailey's Bakery, indicating an affiliation with the organization."&lt;SEP&gt;"Alice is associated with Hailey's Bakery as its representative communicating about a delivery."&lt;SEP&gt;"Alice identifies herself as being from Hailey's bakery, indicating she is affiliated with or works there."&lt;SEP&gt;"Alice is associated with Hailey's Bakery as someone who works there and is making a delivery call."&lt;SEP&gt;"Alice identifies herself as being from Hailey's bakery, indicating she works there or is affiliated with it."&lt;SEP&gt;"Alice identifies herself as being from Hailey's bakery, indicating she is affiliated with or works at the bakery."&lt;SEP&gt;"Alice is associated with Hailey's Bakery, representing the business in communicating about the delivery."</data>
+  <data key="d5">"affiliation, employment"&lt;SEP&gt;"employment, affiliation"&lt;SEP&gt;"employment, bakery operations"&lt;SEP&gt;"employment, bakery, delivery"&lt;SEP&gt;"employment, business affiliation"&lt;SEP&gt;"employment, business association"&lt;SEP&gt;"employment, business operation"&lt;SEP&gt;"employment, representation"</data>
+  <data key="d6">chunk-e3f927937e7eeeda30e1cc187743da89&lt;SEP&gt;chunk-5236b78b5d4233e67f96fd08819486b5&lt;SEP&gt;chunk-75662529e92b2bed1b7485662aa32119&lt;SEP&gt;chunk-6bf75038aea107a7e98bfc7fce2d59c2&lt;SEP&gt;chunk-b73e3ba6c4ff76878f47a5c79831bc0f&lt;SEP&gt;chunk-6e89a18ec61ba6fd3364c28c60f6389b&lt;SEP&gt;chunk-8d341bebbc7e67d614ed36d23d1f2c1e&lt;SEP&gt;chunk-a38e05cee5facfe29c9b1a112bad61fe&lt;SEP&gt;chunk-f57298202266dbfe577b789cecb111a4&lt;SEP&gt;chunk-0024c41ea7633b462eff70df59652e6d&lt;SEP&gt;chunk-2582e00e2907b8cb026afc2ef380841d&lt;SEP&gt;chunk-9a012da75271c3151dab8645d86b0a44&lt;SEP&gt;chunk-3476b8517e68b8bc20a4d3ef7043bbff&lt;SEP&gt;chunk-755b6b0962066b125031e8e968699dbf&lt;SEP&gt;chunk-6d9d67c16e209b1694313d0e0b50ee18&lt;SEP&gt;chunk-bedf0587378f22c62f7273b9f792c6db&lt;SEP&gt;chunk-5b35207ea3e4e2952977002e4bc76a2b</data>
+</edge>
+<edge source="&quot;ALICE&quot;" target="&quot;BREAD DELIVERY&quot;">
+  <data key="d3">119.0</data>
+  <data key="d4">"Alice communicated about the bread delivery, indicating her role in facilitating or notifying about the event."&lt;SEP&gt;"Alice is involved in notifying about the bread delivery event."&lt;SEP&gt;"Alice is the one who delivered the bread and is communicating about the delivery."&lt;SEP&gt;"Alice is the person communicating about the bread delivery, likely responsible for facilitating the pickup."&lt;SEP&gt;"Alice is the person who sent the notification about the bread delivery, indicating her role in facilitating the transaction."&lt;SEP&gt;"Alice is the person communicating about the bread delivery from Hailey's bakery."&lt;SEP&gt;"Alice is the messenger informing about the bread delivery event."&lt;SEP&gt;"Alice is communicating about the bread delivery on behalf of the bakery, facilitating the notification to the recipient."&lt;SEP&gt;"Alice informs the recipient about the bread delivery from the bakery."&lt;SEP&gt;"Alice is the person contacting about the bread delivery, likely responsible for notifying the customer."&lt;SEP&gt;"Alice is the one notifying about the bread delivery and asking someone to pick it up."&lt;SEP&gt;"Alice is communicating about the bread delivery, likely coordinating or notifying the customer."&lt;SEP&gt;"Alice is the messenger notifying about the bread delivery and requesting pickup."&lt;SEP&gt;"Alice communicates about the bread delivery and requests the customer to pick it up."&lt;SEP&gt;"Alice is the person making the delivery notification about the bread."&lt;SEP&gt;"Alice is the person communicating about the bread delivery and arranging for pickup."</data>
+  <data key="d5">"communication, coordination"&lt;SEP&gt;"communication, delivery notification"&lt;SEP&gt;"communication, notification"&lt;SEP&gt;"communication, responsibility"&lt;SEP&gt;"communication, service"&lt;SEP&gt;"delivery action, notification"&lt;SEP&gt;"delivery coordination, communication"&lt;SEP&gt;"delivery notification, customer service"&lt;SEP&gt;"notification, bakery service"&lt;SEP&gt;"notification, coordination"&lt;SEP&gt;"notification, delivery coordination"&lt;SEP&gt;"notification, delivery process"&lt;SEP&gt;"notification, involvement"&lt;SEP&gt;"notification, responsibility"</data>
+  <data key="d6">chunk-e3f927937e7eeeda30e1cc187743da89&lt;SEP&gt;chunk-5236b78b5d4233e67f96fd08819486b5&lt;SEP&gt;chunk-b73e3ba6c4ff76878f47a5c79831bc0f&lt;SEP&gt;chunk-75662529e92b2bed1b7485662aa32119&lt;SEP&gt;chunk-6e89a18ec61ba6fd3364c28c60f6389b&lt;SEP&gt;chunk-8d341bebbc7e67d614ed36d23d1f2c1e&lt;SEP&gt;chunk-0024c41ea7633b462eff70df59652e6d&lt;SEP&gt;chunk-f57298202266dbfe577b789cecb111a4&lt;SEP&gt;chunk-2582e00e2907b8cb026afc2ef380841d&lt;SEP&gt;chunk-9a012da75271c3151dab8645d86b0a44&lt;SEP&gt;chunk-6d9d67c16e209b1694313d0e0b50ee18&lt;SEP&gt;chunk-bedf0587378f22c62f7273b9f792c6db&lt;SEP&gt;chunk-5b35207ea3e4e2952977002e4bc76a2b</data>
+</edge>
+<edge source="&quot;ALICE&quot;" target="&quot;RECIPIENT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Alice is communicating directly with the recipient to inform them about the bread delivery."</data>
+  <data key="d5">"communication, notification"</data>
+  <data key="d6">chunk-f57298202266dbfe577b789cecb111a4</data>
+</edge>
+<edge source="&quot;ALICE&quot;" target="&quot;20260429_08:01&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Alice sent the notification message at the timestamp 20260429_08:01."</data>
+  <data key="d5">"timing, communication event"</data>
+  <data key="d6">chunk-9a012da75271c3151dab8645d86b0a44</data>
+</edge>
+<edge source="&quot;ALICE&quot;" target="&quot;HAILEY&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Alice works for or represents Hailey's bakery, indicating an employment or business affiliation with Hailey."</data>
+  <data key="d5">"employment, business affiliation"</data>
+  <data key="d6">chunk-8d341bebbc7e67d614ed36d23d1f2c1e</data>
+</edge>
+<edge source="&quot;ALICE&quot;" target="&quot;THE CUSTOMER&quot;">
+  <data key="d3">15.0</data>
+  <data key="d4">"Alice is communicating directly with the customer regarding the bread pickup."&lt;SEP&gt;"Alice is sending the message to the Customer, notifying them about the bread delivery and requesting pickup."</data>
+  <data key="d5">"communication, customer service"&lt;SEP&gt;"notification, communication"</data>
+  <data key="d6">chunk-e3f927937e7eeeda30e1cc187743da89&lt;SEP&gt;chunk-6d9d67c16e209b1694313d0e0b50ee18</data>
+</edge>
+<edge source="&quot;ALICE&quot;" target="&quot;20260516_08:14&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Alice sent the message at the timestamped time, indicating when the delivery notification was communicated."</data>
+  <data key="d5">"temporal reference, communication timestamp"</data>
+  <data key="d6">chunk-a38e05cee5facfe29c9b1a112bad61fe</data>
+</edge>
+<edge source="&quot;ALICE&quot;" target="&quot;20260524_08:13&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Alice sent the message at the timestamped time, making her the sender of the time-stamped communication."</data>
+  <data key="d5">"communication, timestamp"</data>
+  <data key="d6">chunk-3476b8517e68b8bc20a4d3ef7043bbff</data>
+</edge>
+<edge source="&quot;ALICE&quot;" target="&quot;20260531_08:01&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Alice sent the delivery notification at the timestamp 20260531_08:01."</data>
+  <data key="d5">"communication, timing"</data>
+  <data key="d6">chunk-5236b78b5d4233e67f96fd08819486b5</data>
+</edge>
+<edge source="&quot;ALICE&quot;" target="&quot;HAILEYJOHNSON&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"HaileyJohnson hired Alice as a clerk for the doorstep delivery service, indicating an employer-employee relationship."</data>
+  <data key="d5">"employment, management"</data>
+  <data key="d6">chunk-7caeaad985c94ff88810184741a0a0d5</data>
+</edge>
+<edge source="&quot;ALICE&quot;" target="&quot;LIHUA&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Alice will be delivering orders to LiHua, establishing a service provider-customer relationship."</data>
+  <data key="d5">"delivery service, customer interaction"</data>
+  <data key="d6">chunk-7caeaad985c94ff88810184741a0a0d5</data>
+</edge>
+<edge source="&quot;ALICE&quot;" target="&quot;MONDAY AND FRIDAY DELIVERY&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"Alice is responsible for executing the Monday and Friday delivery schedule at 8am."</data>
+  <data key="d5">"delivery schedule, employment responsibility"</data>
+  <data key="d6">chunk-7caeaad985c94ff88810184741a0a0d5</data>
+</edge>
+<edge source="&quot;HAILEY'S BAKERY&quot;" target="&quot;BREAD DELIVERY&quot;">
+  <data key="d3">119.0</data>
+  <data key="d4">"Hailey's Bakery is the organization responsible for the bread delivery event."&lt;SEP&gt;"Hailey's Bakery is the source of the bread delivery that Alice facilitated."&lt;SEP&gt;"Hailey's Bakery is the source of the delivered bread, connecting the organization to the delivery event."&lt;SEP&gt;"The bread delivery originated from Hailey's bakery."&lt;SEP&gt;"The bread delivery originates from Hailey's Bakery, which is the source of the delivered goods."&lt;SEP&gt;"Hailey's bakery is the source of the bread that was delivered, making it central to the delivery event."&lt;SEP&gt;"Hailey's bakery is the organization responsible for the bread delivery that has been completed."&lt;SEP&gt;"Hailey's bakery is the source of the bread being delivered."&lt;SEP&gt;"Hailey's bakery is the source of the bread that was delivered as part of the delivery event."&lt;SEP&gt;"Hailey's bakery is the source of the bread delivery."&lt;SEP&gt;"Hailey's bakery is the business that conducted the bread delivery."&lt;SEP&gt;"Hailey's Bakery is the source of the bread delivery."&lt;SEP&gt;"The bread was delivered from Hailey's Bakery, making the bakery the source of the delivery."&lt;SEP&gt;"Hailey's Bakery is the source of the bread that was delivered."&lt;SEP&gt;"The bread delivery originates from Hailey's Bakery as the source of the product."</data>
+  <data key="d5">"business operation, service delivery"&lt;SEP&gt;"business transaction, delivery"&lt;SEP&gt;"business transaction, product delivery"&lt;SEP&gt;"delivery, bakery operation"&lt;SEP&gt;"delivery, commerce"&lt;SEP&gt;"origin, source"&lt;SEP&gt;"product origin, business activity"&lt;SEP&gt;"product origin, delivery service"&lt;SEP&gt;"product source, business operation"&lt;SEP&gt;"product, origin"&lt;SEP&gt;"responsibility, delivery service"&lt;SEP&gt;"source, commerce"&lt;SEP&gt;"source, delivery"</data>
+  <data key="d6">chunk-e3f927937e7eeeda30e1cc187743da89&lt;SEP&gt;chunk-5236b78b5d4233e67f96fd08819486b5&lt;SEP&gt;chunk-75662529e92b2bed1b7485662aa32119&lt;SEP&gt;chunk-6e89a18ec61ba6fd3364c28c60f6389b&lt;SEP&gt;chunk-8d341bebbc7e67d614ed36d23d1f2c1e&lt;SEP&gt;chunk-0024c41ea7633b462eff70df59652e6d&lt;SEP&gt;chunk-f57298202266dbfe577b789cecb111a4&lt;SEP&gt;chunk-2582e00e2907b8cb026afc2ef380841d&lt;SEP&gt;chunk-9a012da75271c3151dab8645d86b0a44&lt;SEP&gt;chunk-6d9d67c16e209b1694313d0e0b50ee18&lt;SEP&gt;chunk-bedf0587378f22c62f7273b9f792c6db&lt;SEP&gt;chunk-5b35207ea3e4e2952977002e4bc76a2b</data>
+</edge>
+<edge source="&quot;HAILEY'S BAKERY&quot;" target="&quot;HAILEY&quot;">
+  <data key="d3">42.0</data>
+  <data key="d4">"Hailey is likely the owner or namesake of Hailey's bakery."&lt;SEP&gt;"Hailey is the owner or namesake of the bakery, as suggested by the possessive form."&lt;SEP&gt;"Hailey is the namesake and likely owner of Hailey's Bakery."&lt;SEP&gt;"Hailey is the namesake and likely owner of Hailey's bakery, establishing a direct association."&lt;SEP&gt;"Hailey is the person associated with and likely the owner of Hailey's Bakery."</data>
+  <data key="d5">"ownership, affiliation"&lt;SEP&gt;"ownership, association"&lt;SEP&gt;"ownership, business founding"&lt;SEP&gt;"ownership, naming"</data>
+  <data key="d6">chunk-5236b78b5d4233e67f96fd08819486b5&lt;SEP&gt;chunk-6e89a18ec61ba6fd3364c28c60f6389b&lt;SEP&gt;chunk-8d341bebbc7e67d614ed36d23d1f2c1e&lt;SEP&gt;chunk-f57298202266dbfe577b789cecb111a4&lt;SEP&gt;chunk-3476b8517e68b8bc20a4d3ef7043bbff</data>
+</edge>
+<edge source="&quot;HAILEY'S BAKERY&quot;" target="&quot;CUSTOMER&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The Customer needs to visit Hailey's Bakery to pick up their delivered bread order."</data>
+  <data key="d5">"pickup location, transaction"</data>
+  <data key="d6">chunk-f57298202266dbfe577b789cecb111a4</data>
+</edge>
+<edge source="&quot;HAILEY'S BAKERY&quot;" target="&quot;BREAD&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Bread is the product that was delivered by Hailey's bakery."</data>
+  <data key="d5">"product, business output"</data>
+  <data key="d6">chunk-9a012da75271c3151dab8645d86b0a44</data>
+</edge>
+<edge source="&quot;HAILEY'S BAKERY&quot;" target="&quot;20260524_08:13&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The bakery was the source of the bread delivery communicated at the timestamped time."</data>
+  <data key="d5">"delivery, source"</data>
+  <data key="d6">chunk-3476b8517e68b8bc20a4d3ef7043bbff</data>
+</edge>
+<edge source="&quot;HAILEY'S BAKERY&quot;" target="&quot;20260531_08:01&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The bread delivery from Hailey's Bakery occurred at the time 20260531_08:01."</data>
+  <data key="d5">"business activity, scheduling"</data>
+  <data key="d6">chunk-5236b78b5d4233e67f96fd08819486b5</data>
+</edge>
+<edge source="&quot;BREAD DELIVERY&quot;" target="&quot;20260408_08:38&quot;">
+  <data key="d3">12.0</data>
+  <data key="d4">"The timestamp marks when the bread delivery notification was sent."</data>
+  <data key="d5">"temporal marker, delivery timing"&lt;SEP&gt;"temporal marker, notification time"</data>
+  <data key="d6">chunk-f57298202266dbfe577b789cecb111a4</data>
+</edge>
+<edge source="&quot;BREAD DELIVERY&quot;" target="&quot;CUSTOMER&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The Customer is the recipient of the bread delivery and needs to pick up the order."</data>
+  <data key="d5">"recipient, pickup"</data>
+  <data key="d6">chunk-f57298202266dbfe577b789cecb111a4</data>
+</edge>
+<edge source="&quot;BREAD DELIVERY&quot;" target="&quot;20260412_08:11&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The timestamp 20260412_08:11 likely corresponds to when the bread delivery occurred or was notified."</data>
+  <data key="d5">"temporal association, event timing"</data>
+  <data key="d6">chunk-75662529e92b2bed1b7485662aa32119</data>
+</edge>
+<edge source="&quot;BREAD DELIVERY&quot;" target="&quot;20260415_08:08&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The time stamp indicates when the bread delivery notification was communicated by Alice."</data>
+  <data key="d5">"temporal reference, notification timing"</data>
+  <data key="d6">chunk-bedf0587378f22c62f7273b9f792c6db</data>
+</edge>
+<edge source="&quot;BREAD DELIVERY&quot;" target="&quot;20260426_08:04&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The timestamp marks when the bread delivery notification was communicated."</data>
+  <data key="d5">"timing, notification"</data>
+  <data key="d6">chunk-0024c41ea7633b462eff70df59652e6d</data>
+</edge>
+<edge source="&quot;BREAD DELIVERY&quot;" target="&quot;BREAD PICKUP&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The delivery necessitates a subsequent pickup action by the recipient."</data>
+  <data key="d5">"sequence, fulfillment"</data>
+  <data key="d6">chunk-0024c41ea7633b462eff70df59652e6d</data>
+</edge>
+<edge source="&quot;BREAD DELIVERY&quot;" target="&quot;BREAD&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Bread is the item that was delivered in the bread delivery event."</data>
+  <data key="d5">"product, delivery content"</data>
+  <data key="d6">chunk-9a012da75271c3151dab8645d86b0a44</data>
+</edge>
+<edge source="&quot;BREAD DELIVERY&quot;" target="&quot;20260429_08:01&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The bread delivery event occurred at or around the timestamp 20260429_08:01."</data>
+  <data key="d5">"temporal marker, event timing"</data>
+  <data key="d6">chunk-9a012da75271c3151dab8645d86b0a44</data>
+</edge>
+<edge source="&quot;BREAD DELIVERY&quot;" target="&quot;THE CUSTOMER&quot;">
+  <data key="d3">14.0</data>
+  <data key="d4">"The Customer is the person who needs to pick up the bread that was delivered from Hailey's Bakery."&lt;SEP&gt;"The customer is the intended recipient of the bread delivery and needs to pick it up."</data>
+  <data key="d5">"delivery recipient, pickup action"&lt;SEP&gt;"pickup, customer service"</data>
+  <data key="d6">chunk-e3f927937e7eeeda30e1cc187743da89&lt;SEP&gt;chunk-6d9d67c16e209b1694313d0e0b50ee18</data>
+</edge>
+<edge source="&quot;BREAD DELIVERY&quot;" target="&quot;20260523_08:30&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The timestamp records when the bread delivery notification occurred."</data>
+  <data key="d5">"temporal documentation, scheduling"</data>
+  <data key="d6">chunk-6e89a18ec61ba6fd3364c28c60f6389b</data>
+</edge>
+<edge source="&quot;BREAD&quot;" target="&quot;LI HUA&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Li Hua anticipates receiving and enjoying the bread delivered by Hailey Johnson."</data>
+  <data key="d5">"customer satisfaction, product enjoyment"</data>
+  <data key="d6">chunk-11b2c270955c458bffe80e66a22092ee</data>
+</edge>
+<edge source="&quot;BREAD&quot;" target="&quot;HAILEY JOHNSON&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Hailey Johnson bakes and supplies the fresh bread to customers."</data>
+  <data key="d5">"product creation, business operation"</data>
+  <data key="d6">chunk-11b2c270955c458bffe80e66a22092ee</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;WOLFGANGSCHULZ&quot;">
+  <data key="d3">100.0</data>
+  <data key="d4">"LiHua and WolfgangSchulz are collaborating on organizing the Sunday jam session and discussing inviting Yuriko."&lt;SEP&gt;"LiHua and WolfgangSchulz are friends making plans to explore the city together this weekend, with Wolfgang offering recommendations and guidance."&lt;SEP&gt;"LiHua and WolfgangSchulz are friends planning to meet for lunch, indicating a close personal relationship."&lt;SEP&gt;"WolfgangSchulz and LiHua are making plans to have lunch together and are coordinating food preferences."&lt;SEP&gt;"LiHua invited WolfgangSchulz to join a photography walk, and WolfgangSchulz accepted the invitation, coordinating meeting time."&lt;SEP&gt;"LiHua and WolfgangSchulz are friends who exchange gym recommendations and plan to work out together."&lt;SEP&gt;"LiHua and WolfgangSchulz are co‑planning a musical practice, discussing song choices and roles."&lt;SEP&gt;"LiHua introduced Wolfgang to Yuriko and is organizing a jam session with him."&lt;SEP&gt;"LiHua and WolfgangSchulz are collaborating on the jam session, discussing song choices and roles."&lt;SEP&gt;"LiHua and WolfgangSchulz coordinate their jam sessions and share musical interests."&lt;SEP&gt;"WolfgangSchulz and LiHua exchange recommendations and opinions about drum brands and models for Wolfgang's upcoming purchase."</data>
+  <data key="d5">"collaboration, advice exchange"&lt;SEP&gt;"collaboration, music planning"&lt;SEP&gt;"collaboration, planning"&lt;SEP&gt;"coordination, shared interests"&lt;SEP&gt;"friendship, guidance"&lt;SEP&gt;"friendship, social meeting"&lt;SEP&gt;"friendship, social plans"&lt;SEP&gt;"friendship, workout plans"&lt;SEP&gt;"introduction, collaboration"&lt;SEP&gt;"invitation, coordination"</data>
+  <data key="d6">chunk-eb1b2128606f39607cb4d1e6ede509f7&lt;SEP&gt;chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-f3281427475f6d47792b7a67f82bebb6&lt;SEP&gt;chunk-5cf114eda1be7708431f8d24097bf07b&lt;SEP&gt;chunk-46bac3c02c73211e0916abd7e3d8775d&lt;SEP&gt;chunk-392ba4a5e9684bf5ecfb26dd88303d08&lt;SEP&gt;chunk-b6bd518bddc4a404366febca950f73c0&lt;SEP&gt;chunk-d07e98afcccd0462f07dc66332064822&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3&lt;SEP&gt;chunk-09b195a6696ac95febc767836c4353c4&lt;SEP&gt;chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;THE CITY&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua has arrived in the city, establishing their current location."</data>
+  <data key="d5">"arrival, location"</data>
+  <data key="d6">chunk-5cf114eda1be7708431f8d24097bf07b</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;LUNCH ON THE 8TH&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"LiHua initiated the plan for the lunch meeting on the 8th."</data>
+  <data key="d5">"social plan, arrangement"</data>
+  <data key="d6">chunk-5cf114eda1be7708431f8d24097bf07b</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;ADAMSMITH&quot;">
+  <data key="d3">90.0</data>
+  <data key="d4">"AdamSmith and LiHua are communicating to coordinate a plumber appointment for a water tap repair."&lt;SEP&gt;"LiHua and AdamSmith are communicating to coordinate the timing and details of the move-in visit, showing a cooperative relationship."&lt;SEP&gt;"LiHua is communicating with AdamSmith about settling into a property, with AdamSmith providing information such as the Wi-Fi password and house rules."&lt;SEP&gt;"LiHua reports the broken water tab issue to AdamSmith, who responds by arranging for repairs and providing updates."&lt;SEP&gt;"AdamSmith is responding to LiHua's request for a door hinge repair, coordinating the arrangement and timeline."&lt;SEP&gt;"LiHua contacts AdamSmith to request and coordinate a door hinge repair."&lt;SEP&gt;"LiHua contacted AdamSmith to report the broken light fixture and seek guidance on next steps, indicating a tenant-landlord or resident-property manager relationship."&lt;SEP&gt;"LiHua thanks AdamSmith for arranging the door hinge repair; AdamSmith offers continued support and assistance with the house."&lt;SEP&gt;"LiHua contacts AdamSmith to report maintenance issues, indicating a tenant-landlord or property management relationship."&lt;SEP&gt;"LiHua and AdamSmith have a landlord-tenant relationship; Adam helped LiHua fix a light fixture, and they maintain a friendly, communicative rapport."&lt;SEP&gt;"AdamSmith reminds LiHua about recycling policy, and LiHua acknowledges and agrees to participate."</data>
+  <data key="d5">"communication, maintenance coordination"&lt;SEP&gt;"communication, responsibility, tenant-landlord"&lt;SEP&gt;"coordination, communication, hospitality"&lt;SEP&gt;"coordination, maintenance request"&lt;SEP&gt;"coordination, scheduling"&lt;SEP&gt;"gratitude, assistance, landlord-tenant relationship"&lt;SEP&gt;"landlord-tenant relationship, mutual assistance"&lt;SEP&gt;"landlord-tenant, communication"&lt;SEP&gt;"property management, maintenance communication"&lt;SEP&gt;"recycling policy, community engagement, environmental responsibility"</data>
+  <data key="d6">chunk-d3c725aafc6ec8ccdfa23550e3e8855f&lt;SEP&gt;chunk-6121cfdaabcdbd4c63dcc7ace5496969&lt;SEP&gt;chunk-f5a695a1728a00d555bf94a6f5d95bc8&lt;SEP&gt;chunk-dd7c9264c63728f452d1326d5ec13646&lt;SEP&gt;chunk-3f8e892dc9f329c2cee69c99943d8e01&lt;SEP&gt;chunk-9c8ecadc93d34075b0da1706d7d270a9&lt;SEP&gt;chunk-7c2d109d4400cb64b3a09a4c3051bd9d&lt;SEP&gt;chunk-a8cef1c1bfe2631a34a89b272635729e&lt;SEP&gt;chunk-4a2229d7fb56a2e978136ad180f38adf&lt;SEP&gt;chunk-b39ef402a0690325c682e99e62f89e69</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;MOVE-IN VISIT&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"LiHua is the visitor arriving at the move-in event, expressing anticipation about seeing the place."</data>
+  <data key="d5">"attendance, excitement"</data>
+  <data key="d6">chunk-a8cef1c1bfe2631a34a89b272635729e</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;THE HOUSE&quot;">
+  <data key="d3">17.0</data>
+  <data key="d4">"LiHua is moving into the house and will need to report maintenance issues there."&lt;SEP&gt;"LiHua is traveling to and will visit the house for the move-in visit, showing anticipation about seeing it."</data>
+  <data key="d5">"residency, tenant relationship"&lt;SEP&gt;"visitation, destination"</data>
+  <data key="d6">chunk-a8cef1c1bfe2631a34a89b272635729e&lt;SEP&gt;chunk-3f8e892dc9f329c2cee69c99943d8e01</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;APARTMENT&quot;">
+  <data key="d3">14.0</data>
+  <data key="d4">"LiHua is a resident of the apartment where the light fixture was broken."&lt;SEP&gt;"LiHua resides in or is occupying the apartment where the water tab issue occurred."</data>
+  <data key="d5">"residence, location association"&lt;SEP&gt;"residence, occupancy"</data>
+  <data key="d6">chunk-d3c725aafc6ec8ccdfa23550e3e8855f&lt;SEP&gt;chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;WATER TAB REPAIR&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua initiated the report about the broken water tab, prompting the repair event."</data>
+  <data key="d5">"reporting, maintenance initiation"</data>
+  <data key="d6">chunk-d3c725aafc6ec8ccdfa23550e3e8855f</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;THE PLUMBER&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"LiHua is the recipient of the plumber's services and will be ready for the appointment."</data>
+  <data key="d5">"service recipient, preparation"</data>
+  <data key="d6">chunk-9c8ecadc93d34075b0da1706d7d270a9</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;PLUMBER VISIT&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua is the recipient of the plumber visit and will be ready for the appointment."</data>
+  <data key="d5">"service recipient, preparation"</data>
+  <data key="d6">chunk-9c8ecadc93d34075b0da1706d7d270a9</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;LOCAL FESTIVAL&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua is excited about attending the local festival downtown and looks forward to trying the food and experiencing the live music."</data>
+  <data key="d5">"attendance, excitement"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;ART EXHIBITS&quot;">
+  <data key="d3">5.0</data>
+  <data key="d4">"LiHua shows interest in the art exhibits and agrees to check them out during their weekend plans."</data>
+  <data key="d5">"interest, attendance"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;THIS WEEKEND&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua is looking forward to spending this weekend exploring the city and attending events with WolfgangSchulz."</data>
+  <data key="d5">"anticipation, social plans"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;FOOD STALLS&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"LiHua is excited about trying all the food at the festival's food stalls."</data>
+  <data key="d5">"food interest, excitement"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;LIVE MUSIC&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"LiHua looks forward to soaking in the music at the festival, indicating interest in the musical performances."</data>
+  <data key="d5">"music interest, cultural engagement"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;2 PM&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua agrees to meet at 2 PM, showing acceptance of WolfgangSchulz's suggested meetup time."</data>
+  <data key="d5">"coordination, agreement"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;DOWNTOWN CAFÉ&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua is attending the lunch meeting at the downtown café."</data>
+  <data key="d5">"venue participation, social plans"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;LUNCH MEETING&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua is attending the lunch meeting event organized by WolfgangSchulz."</data>
+  <data key="d5">"event participation, social gathering"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;DOWNTOWN&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua is attending the lunch meeting in downtown at the café."</data>
+  <data key="d5">"meeting location, social plans"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;COZY CAFÉ&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua is attending the lunch at the cozy café."</data>
+  <data key="d5">"venue participation, social plans"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;BURGER&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua expresses preference for a burger for lunch."</data>
+  <data key="d5">"food preference, choice"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;LIGHT FIXTURE REPAIR&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"LiHua accidentally broke the light fixture, initiating the repair event, and will cooperate with the process."</data>
+  <data key="d5">"accident, responsibility, maintenance"</data>
+  <data key="d6">chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;LIGHT FIXTURE BREAKAGE&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"LiHua accidentally broke the light fixture, directly causing the incident."</data>
+  <data key="d5">"accident, responsibility"</data>
+  <data key="d6">chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;MESSAGE EXCHANGE&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua initiated the message exchange to report the breakage and seek guidance."</data>
+  <data key="d5">"communication, reporting"</data>
+  <data key="d6">chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;CITY&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua plans to explore and discover hidden gems in the city this weekend."</data>
+  <data key="d5">"exploration, leisure"</data>
+  <data key="d6">chunk-f5a695a1728a00d555bf94a6f5d95bc8</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;WEEKEND&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua is looking forward to the weekend as a time to explore the city and enjoy the new space."</data>
+  <data key="d5">"leisure, anticipation"</data>
+  <data key="d6">chunk-f5a695a1728a00d555bf94a6f5d95bc8</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;PHOTOGRAPHY WALK&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua is the organizer of the photography walk, having found the location and initiated the plan."</data>
+  <data key="d5">"organization, initiation"</data>
+  <data key="d6">chunk-46bac3c02c73211e0916abd7e3d8775d</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;COOL SPOT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua discovered the cool spot and proposed it as the destination for the photography walk."</data>
+  <data key="d5">"discovery, proposal"</data>
+  <data key="d6">chunk-46bac3c02c73211e0916abd7e3d8775d</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;SUNSET&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"LiHua set sunset as the deadline to complete the photography walk."</data>
+  <data key="d5">"time constraint, planning"</data>
+  <data key="d6">chunk-46bac3c02c73211e0916abd7e3d8775d</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;WHATSAPP&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua uses WhatsApp to contact AdamSmith regarding maintenance issues in the house."</data>
+  <data key="d5">"communication, platform usage"</data>
+  <data key="d6">chunk-3f8e892dc9f329c2cee69c99943d8e01</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;FITZONE&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"LiHua is interested in joining FitZone based on WolfgangSchulz's recommendation."</data>
+  <data key="d5">"recommendation, interest"</data>
+  <data key="d6">chunk-eb1b2128606f39607cb4d1e6ede509f7</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;CAFÉ&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua discovered and visited the café, enjoying its coffee and atmosphere, and suggested grabbing coffee there with AdamSmith."</data>
+  <data key="d5">"discovery, social invitation"</data>
+  <data key="d6">chunk-dd7c9264c63728f452d1326d5ec13646</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;ART GALLERY&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"LiHua explored and visited the local art gallery, finding it worthwhile and mentioning it to AdamSmith."</data>
+  <data key="d5">"exploration, local discovery"</data>
+  <data key="d6">chunk-dd7c9264c63728f452d1326d5ec13646</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;YURIKOYAMAMOTO&quot;">
+  <data key="d3">74.0</data>
+  <data key="d4">"LiHua and YurikoYamamoto are band members who communicate and plan music sessions together."&lt;SEP&gt;"LiHua and YurikoYamamoto are coordinating a meeting to review the website, with LiHua presenting and Yuriko providing feedback."&lt;SEP&gt;"LiHua is creating a demo website for Yuriko's studio and meeting with her to discuss features."&lt;SEP&gt;"LiHua worked with YurikoYamamoto to test and promote the new scheduling feature on the studio's homepage."&lt;SEP&gt;"LiHua invites YurikoYamamoto to join the jam sessions, appreciating her bass skills."&lt;SEP&gt;"LiHua introduced Yuriko to Wolfgang and is coordinating plans for a jam session with her."&lt;SEP&gt;"LiHua and YurikoYamamoto are coordinating their parts for the jam session, assigning lead roles for songs."&lt;SEP&gt;"LiHua and YurikoYamamoto coordinate plans for the Sunday jam session and share excitement about playing together."</data>
+  <data key="d5">"camaraderie, musical collaboration"&lt;SEP&gt;"collaboration, feature testing"&lt;SEP&gt;"collaboration, feedback"&lt;SEP&gt;"collaboration, friendship"&lt;SEP&gt;"collaboration, web development"&lt;SEP&gt;"coordination, musical roles"&lt;SEP&gt;"introduction, collaboration"&lt;SEP&gt;"invitation, collaboration"</data>
+  <data key="d6">chunk-f3281427475f6d47792b7a67f82bebb6&lt;SEP&gt;chunk-ea255d16ab80f05102d8be94e8583962&lt;SEP&gt;chunk-261da2e0337a92d1f7a8f0e4690d68db&lt;SEP&gt;chunk-21a62c8919d04ba7ddb851be8988bf61&lt;SEP&gt;chunk-6ca9fc6bc04569c8ecb550e6791adaa9&lt;SEP&gt;chunk-b6bd518bddc4a404366febca950f73c0&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3&lt;SEP&gt;chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;CENTRAL PERK&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua will meet at Central Perk on Thursday morning at 9am to present the demo website."</data>
+  <data key="d5">"meeting location, appointment"</data>
+  <data key="d6">chunk-261da2e0337a92d1f7a8f0e4690d68db</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;DEMO WEBSITE&quot;">
+  <data key="d3">10.0</data>
+  <data key="d4">"LiHua is the developer creating the demo website for Yuriko's studio."</data>
+  <data key="d5">"creation, web development"</data>
+  <data key="d6">chunk-261da2e0337a92d1f7a8f0e4690d68db</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;YURIKO'S STUDIO&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua is creating a demo website for Yuriko's Studio and will present it at their Thursday morning meeting."</data>
+  <data key="d5">"collaboration, web development"</data>
+  <data key="d6">chunk-261da2e0337a92d1f7a8f0e4690d68db</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;JENNIFERMOORE&quot;">
+  <data key="d3">17.0</data>
+  <data key="d4">"JenniferMoore is LiHua's fitness trainer who monitors progress, designs workout plans, and provides guidance on exercises like squats, lunges, deadlifts, and balance work."&lt;SEP&gt;"LiHua communicates with JenniferMoore to request and confirm the class schedule change."</data>
+  <data key="d5">"coaching relationship, fitness training"&lt;SEP&gt;"scheduling, coordination"</data>
+  <data key="d6">chunk-eff9f65e9b457052b40f3ec2eea27d3e&lt;SEP&gt;chunk-cf944ad3212ae840246d071571e81134</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;CLASS SWITCH&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua is the requester of the class switch event."</data>
+  <data key="d5">"schedule change, student action"</data>
+  <data key="d6">chunk-eff9f65e9b457052b40f3ec2eea27d3e</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;THURSDAY&quot;">
+  <data key="d3">13.0</data>
+  <data key="d4">"LiHua currently has a class scheduled on Thursday that they want to move."&lt;SEP&gt;"LiHua is scheduling the website presentation for Thursday at 3pm."</data>
+  <data key="d5">"original schedule, change request"&lt;SEP&gt;"scheduling, timing"</data>
+  <data key="d6">chunk-eff9f65e9b457052b40f3ec2eea27d3e&lt;SEP&gt;chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;FRIDAY&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua requests to move their class from Thursday to Friday."</data>
+  <data key="d5">"schedule change, preference"</data>
+  <data key="d6">chunk-eff9f65e9b457052b40f3ec2eea27d3e</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;10:00AM&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua proposes keeping the same 10:00am time slot for the Friday class."</data>
+  <data key="d5">"time preference, consistency"</data>
+  <data key="d6">chunk-eff9f65e9b457052b40f3ec2eea27d3e</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;THE STUDIO&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua tested the new feature on The Studio's homepage and provided suggestions for its promotion."</data>
+  <data key="d5">"testing, promotion advice"</data>
+  <data key="d6">chunk-21a62c8919d04ba7ddb851be8988bf61</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;HAILEYJOHNSON&quot;">
+  <data key="d3">58.0</data>
+  <data key="d4">"HaileyJohnson delivers fresh bread to LiHua and maintains a customer relationship through reminders and feedback exchange."&lt;SEP&gt;"HaileyJohnson gave honey oat bread to LiHua's door and they discuss baking and recipes, indicating a friendly exchange."&lt;SEP&gt;"HaileyJohnson is the baker and LiHua is their customer. HaileyJohnson delivered sourdough bread and milk as a welcome gift for LiHua becoming a new customer."&lt;SEP&gt;"LiHua is a customer who has a friendly and appreciative relationship with HaileyJohnson, requesting and receiving bread and milk deliveries."&lt;SEP&gt;"HaileyJohnson is delivering bread to LiHua and providing recommendations for future orders and toppings."&lt;SEP&gt;"LiHua is a customer of HaileyJohnson's delivery service, ordering bread and providing positive feedback."&lt;SEP&gt;"HaileyJohnson delivers fresh bread to LiHua, indicating a baker-customer relationship with a friendly rapport."</data>
+  <data key="d5">"baking, friendship, sharing"&lt;SEP&gt;"bread delivery, customer relationship, satisfaction"&lt;SEP&gt;"customer relationship, commerce"&lt;SEP&gt;"customer relationship, delivery, gratitude"&lt;SEP&gt;"customer relationship, food delivery"&lt;SEP&gt;"customer service, baking, delivery"&lt;SEP&gt;"delivery, recommendation"</data>
+  <data key="d6">chunk-7caeaad985c94ff88810184741a0a0d5&lt;SEP&gt;chunk-11b2c270955c458bffe80e66a22092ee&lt;SEP&gt;chunk-805ca6f481801215c5633883aa173572&lt;SEP&gt;chunk-22d421f1388c617f4162a944beee3e1b&lt;SEP&gt;chunk-d214b856bb85e5e18b66db7ab3e7bef4&lt;SEP&gt;chunk-d5c8e2166283b15416bd49784ccb8427&lt;SEP&gt;chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;CENTRAL PERK CAFÉ&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua is arranging to meet YurikoYamamoto at Central Perk café for the website review."</data>
+  <data key="d5">"meeting arrangement, location"</data>
+  <data key="d6">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;THURSDAY MEETING&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua is organizing and hosting the Thursday Meeting to present the final website."</data>
+  <data key="d5">"organization, presentation"</data>
+  <data key="d6">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;WEBSITE&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"LiHua is developing the website and preparing to present the final version for review."</data>
+  <data key="d5">"development, presentation"</data>
+  <data key="d6">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;FEEDBACK&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua is seeking feedback from YurikoYamamoto on the website development."</data>
+  <data key="d5">"request, collaboration"</data>
+  <data key="d6">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;YURIKO&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua recently became friends with Yuriko and thinks she would fit well in the jam session."</data>
+  <data key="d5">"friendship, invitation"</data>
+  <data key="d6">chunk-392ba4a5e9684bf5ecfb26dd88303d08</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;WEEKLY DELIVERY ARRANGEMENT&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua is the recipient of the weekly delivery arrangement for bread and milk."</data>
+  <data key="d5">"delivery service, customer"</data>
+  <data key="d6">chunk-d5c8e2166283b15416bd49784ccb8427</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;WOLFGANG&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua and Wolfgang already play music together in the Sunday jam sessions."</data>
+  <data key="d5">"musical partnership, collaboration"</data>
+  <data key="d6">chunk-ea255d16ab80f05102d8be94e8583962</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;SUNDAY NIGHT JAM SESSION&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"LiHua organizes and leads the Sunday night jam session."</data>
+  <data key="d5">"organization, leadership"</data>
+  <data key="d6">chunk-ea255d16ab80f05102d8be94e8583962</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;SUNDAY JAM SESSION&quot;">
+  <data key="d3">27.0</data>
+  <data key="d4">"LiHua initiated the idea to play 'Wonderwall' and is organizing the practice."&lt;SEP&gt;"LiHua is a key organizer and participant in the Sunday Jam Session, proposing songs and taking lead guitar on 'Wonderwall.'"</data>
+  <data key="d5">"organization, initiation"&lt;SEP&gt;"organization, participation"</data>
+  <data key="d6">chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;WONDERWALL&quot;">
+  <data key="d3">17.0</data>
+  <data key="d4">"LiHua initiates the idea to play Wonderwall at the Sunday jam."&lt;SEP&gt;"LiHua plans to take lead guitar on 'Wonderwall' at the jam session, highlighting their personal connection to the song's riff."</data>
+  <data key="d5">"leadership, musical preference"&lt;SEP&gt;"proposal, music selection"</data>
+  <data key="d6">chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;SUNDAY&quot;">
+  <data key="d3">22.0</data>
+  <data key="d4">"LiHua is excited about the Sunday jam session and mentions finishing work beforehand."&lt;SEP&gt;"LiHua looks forward to the Sunday jam session with the band."&lt;SEP&gt;"LiHua schedules the jam session for Sunday and looks forward to it."</data>
+  <data key="d5">"anticipation, scheduling"&lt;SEP&gt;"planning, anticipation"</data>
+  <data key="d6">chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-b6bd518bddc4a404366febca950f73c0</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;JAM SESSION&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"LiHua is the organizer of the jam session, setting the date, time, and venue."</data>
+  <data key="d5">"organization, planning"</data>
+  <data key="d6">chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;HEY JUDE&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua includes 'Hey Jude' in the song proposals for the jam session, indicating collaborative selection."</data>
+  <data key="d5">"collaboration, song suggestion"</data>
+  <data key="d6">chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;COME TOGETHER&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua suggests YurikoYamamoto take charge on 'Come Together,' showing coordination of roles."</data>
+  <data key="d5">"role assignment, coordination"</data>
+  <data key="d6">chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;RECIPE SHARING CONVERSATION&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua participates in and expresses interest in the recipe sharing conversation."</data>
+  <data key="d5">"interest, engagement"</data>
+  <data key="d6">chunk-22d421f1388c617f4162a944beee3e1b</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;CHAESONG-HWA&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"ChaeSong-hwa is inviting LiHua to the bonfire singing party, showing a friendly neighborly relationship."</data>
+  <data key="d5">"invitation, friendship"</data>
+  <data key="d6">chunk-56112200dedc5e6c5140f8c0e91d9734</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;BONFIRE SINGING PARTY&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua is attending the bonfire singing party and contributing music by bringing a guitar."</data>
+  <data key="d5">"participation, music"</data>
+  <data key="d6">chunk-56112200dedc5e6c5140f8c0e91d9734</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;ナギサ!!&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua discovered and wants to learn the song ナギサ!! for their jam session."</data>
+  <data key="d5">"discovery, learning"</data>
+  <data key="d6">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;RECORDING SESSIONS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua proposes starting to record their jam sessions for fun."</data>
+  <data key="d5">"proposal, documentation"</data>
+  <data key="d6">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;ORIGINAL SONG&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua dreams about eventually creating their own original song together."</data>
+  <data key="d5">"creativity, ambition"</data>
+  <data key="d6">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;NEXT SESSION&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua is looking forward to attending the Next Session and is eager to participate in the planned lower limb and balance exercises."</data>
+  <data key="d5">"participation, enthusiasm"</data>
+  <data key="d6">chunk-cf944ad3212ae840246d071571e81134</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;LOWER LIMB EXERCISES&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua agrees to and anticipates engaging in Lower Limb Exercises as part of their fitness progression."</data>
+  <data key="d5">"training engagement, goal alignment"</data>
+  <data key="d6">chunk-cf944ad3212ae840246d071571e81134</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;PDP CONCEPT SERIES&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua specifically recommends the PDP Concept series as a great all-rounder drum kit for Wolfgang."</data>
+  <data key="d5">"recommendation, product endorsement"</data>
+  <data key="d6">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;PLAYING LIVE&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua expresses excitement about Wolfgang playing live with his new drums."</data>
+  <data key="d5">"performance, encouragement"</data>
+  <data key="d6">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;ROSEMARY FOCACCIA&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua is interested in trying the rosemary focaccia and considering toppings for it."</data>
+  <data key="d5">"interest, consideration"</data>
+  <data key="d6">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;FRESH BREAD DELIVERY&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"LiHua is the recipient of the fresh bread delivery happening today."</data>
+  <data key="d5">"delivery, customer"</data>
+  <data key="d6">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;FRESH BREAD&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"LiHua receives and enjoys fresh bread deliveries regularly, considering it a highlight of their week."</data>
+  <data key="d5">"customer, product"</data>
+  <data key="d6">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;CHERRY TOMATOES&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"LiHua expresses interest in adding cherry tomatoes as a topping for the rosemary focaccia."</data>
+  <data key="d5">"interest, topping preference"</data>
+  <data key="d6">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</edge>
+<edge source="&quot;LIHUA&quot;" target="&quot;WEEKLY BREAD ORDER&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"LiHua participates in a weekly bread ordering system with deliveries and future planning."</data>
+  <data key="d5">"customer, recurring event"</data>
+  <data key="d6">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;LUNCH ON THE 8TH&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"WolfgangSchulz is participating in and looking forward to the lunch meeting on the 8th."</data>
+  <data key="d5">"social plan, participation"</data>
+  <data key="d6">chunk-5cf114eda1be7708431f8d24097bf07b</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;LOCAL FESTIVAL&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"WolfgangSchulz knows about the local festival and recommends it to LiHua as something fun to attend this weekend."</data>
+  <data key="d5">"recommendation, local knowledge"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;ART EXHIBITS&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"WolfgangSchulz mentions the art exhibits opening up as another activity to consider during their weekend exploration."</data>
+  <data key="d5">"recommendation, cultural interest"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;THIS WEEKEND&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"WolfgangSchulz is organizing plans for this weekend, including meeting LiHua and attending local events."</data>
+  <data key="d5">"planning, social coordination"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;FOOD STALLS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"WolfgangSchulz suggests checking out the food stalls early to avoid crowds, showing practical planning."</data>
+  <data key="d5">"practical advice, local knowledge"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;LIVE MUSIC&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"WolfgangSchulz mentions live music as part of the festival itinerary, showing awareness of the event's schedule."</data>
+  <data key="d5">"event planning, local knowledge"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;2 PM&quot;">
+  <data key="d3">1.0</data>
+  <data key="d4">"WolfgangSchulz proposes 2 PM as the meetup time to allow enough time for festival activities before crowds arrive."</data>
+  <data key="d5">"time management, planning"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;DOWNTOWN CAFÉ&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"WolfgangSchulz is organizing the lunch meeting at the downtown café."</data>
+  <data key="d5">"venue arrangement, social plans"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;LUNCH MEETING&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"WolfgangSchulz initiated and is participating in the lunch meeting event."</data>
+  <data key="d5">"event organization, social gathering"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;DOWNTOWN&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"WolfgangSchulz is meeting LiHua in downtown at the café."</data>
+  <data key="d5">"meeting location, social plans"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;COZY CAFÉ&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"WolfgangSchulz is organizing the lunch at the cozy café."</data>
+  <data key="d5">"venue arrangement, social plans"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;SOUP&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"WolfgangSchulz suggests soup as a food option for lunch."</data>
+  <data key="d5">"food preference, suggestion"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;SANDWICH&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"WolfgangSchulz suggests sandwich as another food option for lunch."</data>
+  <data key="d5">"food preference, suggestion"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;PHOTOGRAPHY WALK&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"WolfgangSchulz is a participant in the photography walk, agreeing to join and meet at the coordinated time."</data>
+  <data key="d5">"participation, agreement"</data>
+  <data key="d6">chunk-46bac3c02c73211e0916abd7e3d8775d</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;COOL SPOT&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"WolfgangSchulz agreed to visit the cool spot for the photography walk."</data>
+  <data key="d5">"agreement, exploration"</data>
+  <data key="d6">chunk-46bac3c02c73211e0916abd7e3d8775d</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;SUNSET&quot;">
+  <data key="d3">5.0</data>
+  <data key="d4">"WolfgangSchulz acknowledged the sunset deadline for the walk."</data>
+  <data key="d5">"acknowledgment, time constraint"</data>
+  <data key="d6">chunk-46bac3c02c73211e0916abd7e3d8775d</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;FITZONE&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"WolfgangSchulz regularly visits FitZone for exercise and recommends it to others."</data>
+  <data key="d5">"membership, recommendation"</data>
+  <data key="d6">chunk-eb1b2128606f39607cb4d1e6ede509f7</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;KICKBOXING CLASS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"WolfgangSchulz attended and enjoyed the kickboxing class at FitZone, recommending it to LiHua."</data>
+  <data key="d5">"class participation, recommendation"</data>
+  <data key="d6">chunk-eb1b2128606f39607cb4d1e6ede509f7</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;SUNDAY JAM SESSION&quot;">
+  <data key="d3">32.0</data>
+  <data key="d4">"WolfgangSchulz is actively contributing song suggestions and plans to focus on parts."&lt;SEP&gt;"WolfgangSchulz is excited to participate in the Sunday jam session and welcome a fresh vibe."&lt;SEP&gt;"WolfgangSchulz is an enthusiastic participant in the Sunday Jam Session, playing drums and contributing snacks."</data>
+  <data key="d5">"enthusiasm, music"&lt;SEP&gt;"participation, musical role"&lt;SEP&gt;"participation, suggestion"</data>
+  <data key="d6">chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-392ba4a5e9684bf5ecfb26dd88303d08&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;HEY JUDE&quot;">
+  <data key="d3">15.0</data>
+  <data key="d4">"WolfgangSchulz expresses strong interest in playing 'Hey Jude' again, indicating a favorite song for the session."&lt;SEP&gt;"WolfgangSchulz suggests including Hey Jude in the setlist."</data>
+  <data key="d5">"enthusiasm, classic choice"&lt;SEP&gt;"suggestion, collaboration"</data>
+  <data key="d6">chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;COME TOGETHER&quot;">
+  <data key="d3">13.0</data>
+  <data key="d4">"WolfgangSchulz proposes Come Together as a nice addition to the set."&lt;SEP&gt;"WolfgangSchulz supports the song choices including 'Come Together,' showing team alignment."</data>
+  <data key="d5">"suggestion, music selection"&lt;SEP&gt;"support, team alignment"</data>
+  <data key="d6">chunk-05c707482f5605d443905fc92175f094&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;SUNDAY&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"WolfgangSchulz confirms participation and plans to nail down parts before Sunday."</data>
+  <data key="d5">"commitment, preparation"</data>
+  <data key="d6">chunk-05c707482f5605d443905fc92175f094</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;YURIKOYAMAMOTO&quot;">
+  <data key="d3">38.0</data>
+  <data key="d4">"WolfgangSchulz and YurikoYamamoto discuss trying drums in person and look forward to the Sunday jam session together."&lt;SEP&gt;"WolfgangSchulz and YurikoYamamoto share excitement about the jam session and discuss bringing snacks and practicing."&lt;SEP&gt;"Yuriko and Wolfgang are both excited to play music together, with Wolfgang on drums and Yuriko on bass."&lt;SEP&gt;"YurikoYamamoto and WolfgangSchulz plan to play music together and discuss song choices."</data>
+  <data key="d5">"friendship, shared activity"&lt;SEP&gt;"musical collaboration, friendship"&lt;SEP&gt;"planning, musical discussion"&lt;SEP&gt;"shared enthusiasm, preparation"</data>
+  <data key="d6">chunk-b6bd518bddc4a404366febca950f73c0&lt;SEP&gt;chunk-f3281427475f6d47792b7a67f82bebb6&lt;SEP&gt;chunk-6df497bd5d3231d118c30b52255b02e3&lt;SEP&gt;chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;JAM SESSION&quot;">
+  <data key="d3">16.0</data>
+  <data key="d4">"Wolfgang will participate in the jam session playing drums."&lt;SEP&gt;"WolfgangSchulz looks forward to the upcoming jam session with friends on Sunday."</data>
+  <data key="d5">"anticipation, social music"&lt;SEP&gt;"participation, music"</data>
+  <data key="d6">chunk-f3281427475f6d47792b7a67f82bebb6&lt;SEP&gt;chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;WONDERWALL&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"WolfgangSchulz acknowledges 'Wonderwall' as part of the jam session lineup, expressing agreement with the choices."</data>
+  <data key="d5">"acknowledgment, setlist agreement"</data>
+  <data key="d6">chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;THE BEATLES&quot;">
+  <data key="d3">15.0</data>
+  <data key="d4">"WolfgangSchulz suggests playing Beatles songs during their jam sessions."&lt;SEP&gt;"WolfgangSchulz wants drums that sound good for The Beatles' music style and plans to play their songs at jam sessions."</data>
+  <data key="d5">"musical influence, repertoire"&lt;SEP&gt;"musical preference, suggestion"</data>
+  <data key="d6">chunk-b6bd518bddc4a404366febca950f73c0&lt;SEP&gt;chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;HERE COMES THE SUN&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"WolfgangSchulz recommends Here Comes the Sun as a song to play at their jam."</data>
+  <data key="d5">"recommendation, classic choice"</data>
+  <data key="d6">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;BASEMENT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"WolfgangSchulz suggests having their jam session as a mini-party in the basement."</data>
+  <data key="d5">"venue, planning"</data>
+  <data key="d6">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;PEARL&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"WolfgangSchulz is considering Pearl as a potential drum brand for his new purchase based on LiHua's recommendation."</data>
+  <data key="d5">"product consideration, brand recommendation"</data>
+  <data key="d6">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;YAMAHA&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"WolfgangSchulz is considering Yamaha as a potential drum brand for his new purchase based on LiHua's recommendation."</data>
+  <data key="d5">"product consideration, brand recommendation"</data>
+  <data key="d6">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;PDP&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"WolfgangSchulz has seen PDP drum sets and is interested in them for their affordability and range, with LiHua further recommending the PDP Concept series."</data>
+  <data key="d5">"product interest, brand evaluation"</data>
+  <data key="d6">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;SUNDAY JAM&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"WolfgangSchulz looks forward to playing his new drums at the weekly Sunday jam session with his friends."</data>
+  <data key="d5">"event participation, anticipation"</data>
+  <data key="d6">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;MUSIC STORE&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"WolfgangSchulz plans to visit a music store over the weekend to try out drum kits in person before purchasing."</data>
+  <data key="d5">"purchase process, product testing"</data>
+  <data key="d6">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;WEEKEND&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"WolfgangSchulz plans to visit a music store during the weekend to try drum kits."</data>
+  <data key="d5">"planning, shopping"</data>
+  <data key="d6">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;WOLFGANGSCHULZ&quot;" target="&quot;REHEARSALS&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"WolfgangSchulz limits rehearsals to the Sunday jam due to his busy schedule."</data>
+  <data key="d5">"schedule management, musical practice"</data>
+  <data key="d6">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;ADAMSMITH&quot;" target="&quot;MOVE-IN VISIT&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"AdamSmith is the host welcoming LiHua at the move-in event, offering guidance and assistance."</data>
+  <data key="d5">"hosting, guidance, hospitality"</data>
+  <data key="d6">chunk-a8cef1c1bfe2631a34a89b272635729e</data>
+</edge>
+<edge source="&quot;ADAMSMITH&quot;" target="&quot;THE HOUSE&quot;">
+  <data key="d3">17.0</data>
+  <data key="d4">"AdamSmith is hosting the visit at the house and will be present there to welcome LiHua."&lt;SEP&gt;"AdamSmith is responsible for handling maintenance in the house, indicating a property management role."</data>
+  <data key="d5">"hosting, location-based interaction"&lt;SEP&gt;"property management, maintenance responsibility"</data>
+  <data key="d6">chunk-a8cef1c1bfe2631a34a89b272635729e&lt;SEP&gt;chunk-3f8e892dc9f329c2cee69c99943d8e01</data>
+</edge>
+<edge source="&quot;ADAMSMITH&quot;" target="&quot;APARTMENT&quot;">
+  <data key="d3">13.0</data>
+  <data key="d4">"AdamSmith is responsible for addressing maintenance issues in the apartment, including arranging repairs for the broken water tab."&lt;SEP&gt;"AdamSmith is responsible for managing the apartment and coordinating repairs."</data>
+  <data key="d5">"property management, maintenance responsibility"&lt;SEP&gt;"property management, maintenance"</data>
+  <data key="d6">chunk-d3c725aafc6ec8ccdfa23550e3e8855f&lt;SEP&gt;chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</edge>
+<edge source="&quot;ADAMSMITH&quot;" target="&quot;WATER TAB REPAIR&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"AdamSmith arranges and coordinates the Water Tab Repair, taking responsibility for organizing the fix."</data>
+  <data key="d5">"coordination, responsibility"</data>
+  <data key="d6">chunk-d3c725aafc6ec8ccdfa23550e3e8855f</data>
+</edge>
+<edge source="&quot;ADAMSMITH&quot;" target="&quot;THE PLUMBER&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"AdamSmith is arranging for the plumber to visit and fix a water tap."</data>
+  <data key="d5">"service arrangement, scheduling"</data>
+  <data key="d6">chunk-9c8ecadc93d34075b0da1706d7d270a9</data>
+</edge>
+<edge source="&quot;ADAMSMITH&quot;" target="&quot;PLUMBER VISIT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"AdamSmith is coordinating and confirming the plumber visit with LiHua."</data>
+  <data key="d5">"coordination, scheduling"</data>
+  <data key="d6">chunk-9c8ecadc93d34075b0da1706d7d270a9</data>
+</edge>
+<edge source="&quot;ADAMSMITH&quot;" target="&quot;REPAIR SERVICE&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"AdamSmith will coordinate with the repair service to arrange the maintenance visit."</data>
+  <data key="d5">"coordination, service arrangement"</data>
+  <data key="d6">chunk-b39ef402a0690325c682e99e62f89e69</data>
+</edge>
+<edge source="&quot;ADAMSMITH&quot;" target="&quot;LIGHT FIXTURE REPAIR&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"AdamSmith is arranging and overseeing the professional repair of the broken light fixture."</data>
+  <data key="d5">"management, coordination, maintenance"</data>
+  <data key="d6">chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</edge>
+<edge source="&quot;ADAMSMITH&quot;" target="&quot;LIGHT FIXTURE BREAKAGE&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"AdamSmith responds to the breakage by arranging for professional repair."</data>
+  <data key="d5">"response, coordination"</data>
+  <data key="d6">chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</edge>
+<edge source="&quot;ADAMSMITH&quot;" target="&quot;MESSAGE EXCHANGE&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"AdamSmith participated in the message exchange to coordinate repair and provide instructions."</data>
+  <data key="d5">"communication, coordination"</data>
+  <data key="d6">chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</edge>
+<edge source="&quot;ADAMSMITH&quot;" target="&quot;WHATSAPP&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"AdamSmith receives maintenance requests via WhatsApp and offers direct call as an alternative."</data>
+  <data key="d5">"communication, platform usage"</data>
+  <data key="d6">chunk-3f8e892dc9f329c2cee69c99943d8e01</data>
+</edge>
+<edge source="&quot;APARTMENT&quot;" target="&quot;WATER TAB REPAIR&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The Water Tab Repair is targeted at fixing the water tab located in the apartment."</data>
+  <data key="d5">"location context, repair scope"</data>
+  <data key="d6">chunk-d3c725aafc6ec8ccdfa23550e3e8855f</data>
+</edge>
+<edge source="&quot;LOCAL FESTIVAL&quot;" target="&quot;ART EXHIBITS&quot;">
+  <data key="d3">4.0</data>
+  <data key="d4">"Both the festival and art exhibits are weekend events in downtown, offering complementary cultural and entertainment experiences in the same area."</data>
+  <data key="d5">"cultural events, weekend activities"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;LOCAL FESTIVAL&quot;" target="&quot;FOOD STALLS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Food Stalls are a key component of the local festival, providing culinary experiences for attendees."</data>
+  <data key="d5">"festival features, dining"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;LOCAL FESTIVAL&quot;" target="&quot;LIVE MUSIC&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Live Music is another key attraction at the local festival, scheduled for later in the day after food stalls are explored."</data>
+  <data key="d5">"festival entertainment, cultural experience"</data>
+  <data key="d6">chunk-d07e98afcccd0462f07dc66332064822</data>
+</edge>
+<edge source="&quot;COZY CAFÉ&quot;" target="&quot;SOUP&quot;">
+  <data key="d3">5.0</data>
+  <data key="d4">"The cozy café serves as the venue where soup might be ordered."</data>
+  <data key="d5">"venue, food service"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;COZY CAFÉ&quot;" target="&quot;SANDWICH&quot;">
+  <data key="d3">5.0</data>
+  <data key="d4">"The cozy café serves as the venue where a sandwich might be ordered."</data>
+  <data key="d5">"venue, food service"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;COZY CAFÉ&quot;" target="&quot;BURGER&quot;">
+  <data key="d3">5.0</data>
+  <data key="d4">"The cozy café serves as the venue where a burger might be ordered."</data>
+  <data key="d5">"venue, food service"</data>
+  <data key="d6">chunk-09b195a6696ac95febc767836c4353c4</data>
+</edge>
+<edge source="&quot;LIGHT FIXTURE BREAKAGE&quot;" target="&quot;MESSAGE EXCHANGE&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The breakage prompted the message exchange between LiHua and AdamSmith."</data>
+  <data key="d5">"causation, communication"</data>
+  <data key="d6">chunk-7c2d109d4400cb64b3a09a4c3051bd9d</data>
+</edge>
+<edge source="&quot;SUNSET&quot;" target="&quot;COOL SPOT&quot;">
+  <data key="d3">4.0</data>
+  <data key="d4">"The cool spot is to be explored before sunset, linking the location to the time constraint."</data>
+  <data key="d5">"temporal relation, location context"</data>
+  <data key="d6">chunk-46bac3c02c73211e0916abd7e3d8775d</data>
+</edge>
+<edge source="&quot;YURIKO YAMAMOTO&quot;" target="&quot;LI HUA&quot;">
+  <data key="d3">17.0</data>
+  <data key="d4">"Yuriko Yamamoto and Li Hua are coordinating a brainstorming session together, showing a collaborative professional relationship."&lt;SEP&gt;"Yuriko and Li Hua are collaborating on the demo website, with Yuriko providing feedback and ideas and Li Hua offering development support and brainstorming assistance."</data>
+  <data key="d5">"collaboration, planning"&lt;SEP&gt;"collaboration, web development"</data>
+  <data key="d6">chunk-8ad87bb5dedc5ee9a0daaf6f38056412&lt;SEP&gt;chunk-21de16fffd4dc0af32991bb42d761be5</data>
+</edge>
+<edge source="&quot;YURIKO YAMAMOTO&quot;" target="&quot;CENTRAL PERK&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Yuriko Yamamoto is arranging to meet at Central Perk for the brainstorming session."</data>
+  <data key="d5">"meeting location, coordination"</data>
+  <data key="d6">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</edge>
+<edge source="&quot;YURIKO YAMAMOTO&quot;" target="&quot;STUDIO HOMEPAGE&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Yuriko Yamamoto wants to discuss the studio homepage with Li Hua during their brainstorming session."</data>
+  <data key="d5">"project discussion, creative collaboration"</data>
+  <data key="d6">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</edge>
+<edge source="&quot;YURIKO YAMAMOTO&quot;" target="&quot;THURSDAY BRAINSTORMING SESSION&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"Yuriko Yamamoto is the organizer of the Thursday brainstorming session."</data>
+  <data key="d5">"organization, scheduling"</data>
+  <data key="d6">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</edge>
+<edge source="&quot;YURIKO YAMAMOTO&quot;" target="&quot;THURSDAY&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Yuriko Yamamoto is scheduling the meeting for Thursday."</data>
+  <data key="d5">"scheduling, planning"</data>
+  <data key="d6">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</edge>
+<edge source="&quot;YURIKO YAMAMOTO&quot;" target="&quot;9AM&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Yuriko Yamamoto is setting the time for the meeting at 9am."</data>
+  <data key="d5">"scheduling, time management"</data>
+  <data key="d6">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</edge>
+<edge source="&quot;YURIKO YAMAMOTO&quot;" target="&quot;STUDIO&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Yuriko Yamamoto works at the studio and wants the website to reflect the studio's gentle vibe and highlight its community outreach programs."</data>
+  <data key="d5">"employment, branding"</data>
+  <data key="d6">chunk-21de16fffd4dc0af32991bb42d761be5</data>
+</edge>
+<edge source="&quot;YURIKO YAMAMOTO&quot;" target="&quot;DEMO WEBSITE&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"Yuriko is a key stakeholder in the demo website project, providing direction on content such as community outreach programs, testimonials, and event photos."</data>
+  <data key="d5">"project ownership, content direction"</data>
+  <data key="d6">chunk-21de16fffd4dc0af32991bb42d761be5</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;CENTRAL PERK&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Li Hua plans to attend the brainstorming session at Central Perk."</data>
+  <data key="d5">"meeting location, attendance"</data>
+  <data key="d6">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;STUDIO HOMEPAGE&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Li Hua is preparing ideas for the studio homepage to share during the brainstorming session."</data>
+  <data key="d5">"creative contribution, project planning"</data>
+  <data key="d6">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;THURSDAY BRAINSTORMING SESSION&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"Li Hua is a participant in the Thursday brainstorming session."</data>
+  <data key="d5">"participation, collaboration"</data>
+  <data key="d6">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;THURSDAY&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Li Hua is attending the meeting on Thursday."</data>
+  <data key="d5">"attendance, scheduling"</data>
+  <data key="d6">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;9AM&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Li Hua is attending the meeting at 9am."</data>
+  <data key="d5">"attendance, scheduling"</data>
+  <data key="d6">chunk-8ad87bb5dedc5ee9a0daaf6f38056412</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;ADAM SMITH&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Adam Smith invites Li Hua to the community bake sale and they coordinate plans for attending together."</data>
+  <data key="d5">"community engagement, coordination"</data>
+  <data key="d6">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;COMMUNITY BAKE SALE&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Li Hua expresses interest in attending and helping with the community bake sale."</data>
+  <data key="d5">"participation, community involvement"</data>
+  <data key="d6">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;NEIGHBORS&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Li Hua also values connecting with the community and meeting neighbors through the bake sale event."</data>
+  <data key="d5">"community engagement, social interaction"</data>
+  <data key="d6">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;LOCAL COMMUNITY&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Li Hua expresses appreciation for connecting with the local community and sees value in community events like the bake sale."</data>
+  <data key="d5">"community connection, social belonging"</data>
+  <data key="d6">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;DEMO WEBSITE&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"Li Hua is the developer of the demo website and is helping build and refine its features and layout based on Yuriko's input."</data>
+  <data key="d5">"development, design"</data>
+  <data key="d6">chunk-21de16fffd4dc0af32991bb42d761be5</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;HAILEY JOHNSON&quot;">
+  <data key="d3">17.0</data>
+  <data key="d4">"Hailey Johnson and Li Hua met at a bake sale and established a customer-service provider relationship. Hailey offers delivery service and Li Hua placed an order for sourdough bread delivery on Tuesday."&lt;SEP&gt;"Hailey Johnson delivers fresh bread to Li Hua and maintains a friendly customer relationship through reminders and feedback exchange."</data>
+  <data key="d5">"business relationship, customer service"&lt;SEP&gt;"delivery service, customer relationship, bread supply"</data>
+  <data key="d6">chunk-11b2c270955c458bffe80e66a22092ee&lt;SEP&gt;chunk-312e618ed3181caa024039fe337e57d4</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;BAKE SALE&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Li Hua attended the bake sale where she met Hailey Johnson and learned about the delivery service."</data>
+  <data key="d5">"event attendance, discovery"</data>
+  <data key="d6">chunk-312e618ed3181caa024039fe337e57d4</data>
+</edge>
+<edge source="&quot;LI HUA&quot;" target="&quot;FRESH BREAD DELIVERY&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Li Hua is the recipient of the bread delivery service."</data>
+  <data key="d5">"customer, product recipient"</data>
+  <data key="d6">chunk-11b2c270955c458bffe80e66a22092ee</data>
+</edge>
+<edge source="&quot;THURSDAY&quot;" target="&quot;YURIKOYAMAMOTO&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"YurikoYamamoto is attending the Thursday meeting to provide feedback on the website."</data>
+  <data key="d5">"attendance, timing"</data>
+  <data key="d6">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</edge>
+<edge source="&quot;THURSDAY&quot;" target="&quot;CENTRAL PERK CAFÉ&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The meeting at Central Perk café is scheduled for Thursday at 3pm."</data>
+  <data key="d5">"location timing, scheduling"</data>
+  <data key="d6">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;DEMO WEBSITE&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The demo website is being created for Yuriko's studio to showcase therapy techniques and community outreach programs."</data>
+  <data key="d5">"purpose, ownership"</data>
+  <data key="d6">chunk-261da2e0337a92d1f7a8f0e4690d68db</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;THURSDAY MORNING MEETING&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Yuriko is attending the Thursday morning meeting to review the demo website with LiHua."</data>
+  <data key="d5">"attendance, collaboration"</data>
+  <data key="d6">chunk-261da2e0337a92d1f7a8f0e4690d68db</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;YURIKO'S STUDIO&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"Yuriko Yamamoto owns and operates the studio, and is developing therapy techniques and community outreach programs for it."</data>
+  <data key="d5">"ownership, development"</data>
+  <data key="d6">chunk-261da2e0337a92d1f7a8f0e4690d68db</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;THE STUDIO&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"YurikoYamamoto owns The Studio where the new scheduling feature is being implemented."</data>
+  <data key="d5">"ownership, business management"</data>
+  <data key="d6">chunk-21a62c8919d04ba7ddb851be8988bf61</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;AUTOMATICALLY SCHEDULE AVAILABLE TIME&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"YurikoYamamoto is eager to launch the Automatically Schedule Available Time feature and seek ways to market it."</data>
+  <data key="d5">"launch preparation, marketing interest"</data>
+  <data key="d6">chunk-21a62c8919d04ba7ddb851be8988bf61</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;CENTRAL PERK CAFÉ&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"YurikoYamamoto is attending the meeting at Central Perk café to provide feedback on the website."</data>
+  <data key="d5">"meeting attendance, location"</data>
+  <data key="d6">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;THURSDAY MEETING&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"YurikoYamamoto is attending the Thursday Meeting to provide feedback on the website."</data>
+  <data key="d5">"attendance, feedback"</data>
+  <data key="d6">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;WEBSITE&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"YurikoYamamoto will review and provide feedback on the final website."</data>
+  <data key="d5">"review, feedback"</data>
+  <data key="d6">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;FEEDBACK&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"YurikoYamamoto is providing feedback on LiHua's website work."</data>
+  <data key="d5">"provision, evaluation"</data>
+  <data key="d6">chunk-6ca9fc6bc04569c8ecb550e6791adaa9</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;WOLFGANG&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"YurikoYamamoto will join Wolfgang in the jam sessions, forming a musical group."</data>
+  <data key="d5">"musical collaboration, group activity"</data>
+  <data key="d6">chunk-ea255d16ab80f05102d8be94e8583962</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;SUNDAY NIGHT JAM SESSION&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"YurikoYamamoto is invited to participate in the Sunday night jam session as a bass player."</data>
+  <data key="d5">"participation, musical event"</data>
+  <data key="d6">chunk-ea255d16ab80f05102d8be94e8583962</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;JAM SESSION&quot;">
+  <data key="d3">16.0</data>
+  <data key="d4">"Yuriko will participate in the jam session playing bass."&lt;SEP&gt;"YurikoYamamoto participates in and anticipates the jam session with Wolfgang and LiHua."</data>
+  <data key="d5">"collaboration, musical friendship"&lt;SEP&gt;"participation, music"</data>
+  <data key="d6">chunk-f3281427475f6d47792b7a67f82bebb6&lt;SEP&gt;chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;SUNDAY JAM SESSION&quot;">
+  <data key="d3">16.0</data>
+  <data key="d4">"YurikoYamamoto is an excited participant in the Sunday Jam Session, planning to play guitar and lead on 'Come Together.'"</data>
+  <data key="d5">"participation, creative input"</data>
+  <data key="d6">chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;COME TOGETHER&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"YurikoYamamoto volunteers to lead on 'Come Together,' showing ownership and creative input for the performance."</data>
+  <data key="d5">"leadership, creative ownership"</data>
+  <data key="d6">chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;WONDERWALL&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"YurikoYamamoto agrees to the song lineup that includes 'Wonderwall,' indicating collaborative decision-making."</data>
+  <data key="d5">"agreement, collaboration"</data>
+  <data key="d6">chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;HEY JUDE&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"YurikoYamamoto expresses love for 'Hey Jude' and anticipation to play it, highlighting personal enthusiasm."</data>
+  <data key="d5">"enthusiasm, personal favorite"</data>
+  <data key="d6">chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;SUNDAY&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"YurikoYamamoto is excited about the upcoming Sunday jam session."</data>
+  <data key="d5">"excitement, anticipation"</data>
+  <data key="d6">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;BASS LINES&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"YurikoYamamoto has been practicing and finding inspiration from bass lines."</data>
+  <data key="d5">"practice, inspiration"</data>
+  <data key="d6">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</edge>
+<edge source="&quot;YURIKOYAMAMOTO&quot;" target="&quot;SNACKS&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"YurikoYamamoto proposes bringing snacks to make the session more enjoyable."</data>
+  <data key="d5">"suggestion, enhancement"</data>
+  <data key="d6">chunk-b6bd518bddc4a404366febca950f73c0</data>
+</edge>
+<edge source="&quot;JENNIFERMOORE&quot;" target="&quot;CLASS SWITCH&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"JenniferMoore is the facilitator who confirms and records the class switch."</data>
+  <data key="d5">"approval, coordination"</data>
+  <data key="d6">chunk-eff9f65e9b457052b40f3ec2eea27d3e</data>
+</edge>
+<edge source="&quot;JENNIFERMOORE&quot;" target="&quot;FRIDAY&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"JenniferMoore confirms and records the class on Friday at 10:00am."</data>
+  <data key="d5">"confirmation, scheduling"</data>
+  <data key="d6">chunk-eff9f65e9b457052b40f3ec2eea27d3e</data>
+</edge>
+<edge source="&quot;JENNIFERMOORE&quot;" target="&quot;10:00AM&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"JenniferMoore agrees to the 10:00am time slot and records it."</data>
+  <data key="d5">"approval, coordination"</data>
+  <data key="d6">chunk-eff9f65e9b457052b40f3ec2eea27d3e</data>
+</edge>
+<edge source="&quot;JENNIFERMOORE&quot;" target="&quot;NEXT SESSION&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"JenniferMoore is organizing and preparing the plan for the Next Session, incorporating specific exercises and balance work."</data>
+  <data key="d5">"session planning, coaching responsibility"</data>
+  <data key="d6">chunk-cf944ad3212ae840246d071571e81134</data>
+</edge>
+<edge source="&quot;JENNIFERMOORE&quot;" target="&quot;LOWER LIMB EXERCISES&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"JenniferMoore recommends and designs the Lower Limb Exercises program to improve LiHua's stability and performance."</data>
+  <data key="d5">"program design, training focus"</data>
+  <data key="d6">chunk-cf944ad3212ae840246d071571e81134</data>
+</edge>
+<edge source="&quot;ADAM SMITH&quot;" target="&quot;COMMUNITY BAKE SALE&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Adam Smith is organizing or promoting the community bake sale and encouraging others to attend."</data>
+  <data key="d5">"organization, outreach"</data>
+  <data key="d6">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</edge>
+<edge source="&quot;ADAM SMITH&quot;" target="&quot;NEIGHBORS&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Adam Smith looks forward to meeting neighbors at the community bake sale, highlighting the social networking aspect of the event."</data>
+  <data key="d5">"social connection, community building"</data>
+  <data key="d6">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</edge>
+<edge source="&quot;ADAM SMITH&quot;" target="&quot;LOCAL COMMUNITY&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Adam Smith values connecting with the local community through events like the bake sale, showing his community involvement."</data>
+  <data key="d5">"community involvement, social bonds"</data>
+  <data key="d6">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</edge>
+<edge source="&quot;COMMUNITY BAKE SALE&quot;" target="&quot;LOCAL CHARITY&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The community bake sale is being held to raise support and funds for the local charity."</data>
+  <data key="d5">"fundraising, charitable support"</data>
+  <data key="d6">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</edge>
+<edge source="&quot;COMMUNITY BAKE SALE&quot;" target="&quot;SUNDAY&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The community bake sale is scheduled to take place on Sunday, establishing the timing of the event."</data>
+  <data key="d5">"temporal scheduling, event planning"</data>
+  <data key="d6">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</edge>
+<edge source="&quot;COMMUNITY BAKE SALE&quot;" target="&quot;BAKED GOODIES&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The community bake sale involves baked goodies that attendees like Li Hua can enjoy, representing a key feature of the event."</data>
+  <data key="d5">"food, event activities"</data>
+  <data key="d6">chunk-2961eabe3a6f5065d584eee3d9543174</data>
+</edge>
+<edge source="&quot;HAILEY JOHNSON&quot;" target="&quot;BAKE SALE&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Hailey Johnson attended the bake sale where she met Li Hua and promoted her fresh milk and bread delivery service."</data>
+  <data key="d5">"event attendance, networking"</data>
+  <data key="d6">chunk-312e618ed3181caa024039fe337e57d4</data>
+</edge>
+<edge source="&quot;HAILEY JOHNSON&quot;" target="&quot;123 SUNNY STREET&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Hailey Johnson will deliver fresh sourdough bread to 123 Sunny Street on Tuesday as part of the delivery service agreement with Li Hua."</data>
+  <data key="d5">"delivery location, service provision"</data>
+  <data key="d6">chunk-312e618ed3181caa024039fe337e57d4</data>
+</edge>
+<edge source="&quot;HAILEY JOHNSON&quot;" target="&quot;FRESH BREAD DELIVERY&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Hailey Johnson is the provider organizing and conducting the bread delivery service."</data>
+  <data key="d5">"service provider, delivery arrangement"</data>
+  <data key="d6">chunk-11b2c270955c458bffe80e66a22092ee</data>
+</edge>
+<edge source="&quot;HAILEYJOHNSON&quot;" target="&quot;THE BAKERY&quot;">
+  <data key="d3">10.0</data>
+  <data key="d4">"HaileyJohnson owns and operates the bakery, baking fresh bread items there starting at 4 AM."</data>
+  <data key="d5">"ownership, business operation, baking"</data>
+  <data key="d6">chunk-805ca6f481801215c5633883aa173572</data>
+</edge>
+<edge source="&quot;HAILEYJOHNSON&quot;" target="&quot;SOURDOUGH LOAF&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"HaileyJohnson prepared and delivered the sourdough loaf to LiHua's doorstep as a welcome gift."</data>
+  <data key="d5">"product creation, delivery"</data>
+  <data key="d6">chunk-805ca6f481801215c5633883aa173572</data>
+</edge>
+<edge source="&quot;HAILEYJOHNSON&quot;" target="&quot;HONEY OAT BREAD&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"HaileyJohnson recommends the honey oat bread to LiHua as a sweet option for future orders."</data>
+  <data key="d5">"recommendation, baking"</data>
+  <data key="d6">chunk-805ca6f481801215c5633883aa173572</data>
+</edge>
+<edge source="&quot;HAILEYJOHNSON&quot;" target="&quot;ROSEMARY FOCACCIA&quot;">
+  <data key="d3">15.0</data>
+  <data key="d4">"HaileyJohnson recommends the rosemary focaccia to LiHua as a delicious option to try."&lt;SEP&gt;"HaileyJohnson recommends the rosemary focaccia to LiHua as an adventurous must-try item."</data>
+  <data key="d5">"recommendation, baking"&lt;SEP&gt;"recommendation, food suggestion"</data>
+  <data key="d6">chunk-85d63851a32c2c74ffed7b74d99ce939&lt;SEP&gt;chunk-805ca6f481801215c5633883aa173572</data>
+</edge>
+<edge source="&quot;HAILEYJOHNSON&quot;" target="&quot;WEEKLY DELIVERY ARRANGEMENT&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"HaileyJohnson is the provider organizing and committing to the weekly bread and milk deliveries."</data>
+  <data key="d5">"delivery service, provider"</data>
+  <data key="d6">chunk-d5c8e2166283b15416bd49784ccb8427</data>
+</edge>
+<edge source="&quot;HAILEYJOHNSON&quot;" target="&quot;HONEY OAT BREAD DELIVERY&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"HaileyJohnson is the initiator of the honey oat bread delivery event."</data>
+  <data key="d5">"gifting, kindness"</data>
+  <data key="d6">chunk-22d421f1388c617f4162a944beee3e1b</data>
+</edge>
+<edge source="&quot;HAILEYJOHNSON&quot;" target="&quot;RECIPE SHARING CONVERSATION&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"HaileyJohnson offers new recipes and engages in the conversation about baking."</data>
+  <data key="d5">"sharing, invitation"</data>
+  <data key="d6">chunk-22d421f1388c617f4162a944beee3e1b</data>
+</edge>
+<edge source="&quot;HAILEYJOHNSON&quot;" target="&quot;FRESH BREAD&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"HaileyJohnson is delivering fresh bread to LiHua and managing the delivery process."</data>
+  <data key="d5">"delivery, product"</data>
+  <data key="d6">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</edge>
+<edge source="&quot;HAILEYJOHNSON&quot;" target="&quot;OLIVES&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"HaileyJohnson recommends olives as a topping option for the rosemary focaccia."</data>
+  <data key="d5">"recommendation, food suggestion"</data>
+  <data key="d6">chunk-85d63851a32c2c74ffed7b74d99ce939</data>
+</edge>
+<edge source="&quot;HAILEYJOHNSON&quot;" target="&quot;SHOP&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"HaileyJohnson runs the shop where baking and order management take place."</data>
+  <data key="d5">"business operation, ownership"</data>
+  <data key="d6">chunk-7caeaad985c94ff88810184741a0a0d5</data>
+</edge>
+<edge source="&quot;YURIKO&quot;" target="&quot;SUNDAY JAM SESSION&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Yuriko is being invited to join the Sunday jam session, which she may attend."</data>
+  <data key="d5">"invitation, music"</data>
+  <data key="d6">chunk-392ba4a5e9684bf5ecfb26dd88303d08</data>
+</edge>
+<edge source="&quot;SUNDAY JAM SESSION&quot;" target="&quot;WONDERWALL&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"'Wonderwall' is one of the three main songs planned for the Sunday Jam Session, forming a core part of the setlist."</data>
+  <data key="d5">"setlist inclusion, event component"</data>
+  <data key="d6">chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;SUNDAY JAM SESSION&quot;" target="&quot;HEY JUDE&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"'Hey Jude' is a classic song selected for the Sunday Jam Session, appealing to multiple participants."</data>
+  <data key="d5">"setlist inclusion, shared favorite"</data>
+  <data key="d6">chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;SUNDAY JAM SESSION&quot;" target="&quot;COME TOGETHER&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"'Come Together' is chosen for the Sunday Jam Session, with YurikoYamamoto taking a lead role."</data>
+  <data key="d5">"setlist inclusion, leadership assignment"</data>
+  <data key="d6">chunk-6df497bd5d3231d118c30b52255b02e3</data>
+</edge>
+<edge source="&quot;WEEKLY DELIVERY ARRANGEMENT&quot;" target="&quot;MONDAYS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The weekly delivery arrangement includes Mondays as one of the scheduled delivery days."</data>
+  <data key="d5">"schedule, recurring event"</data>
+  <data key="d6">chunk-d5c8e2166283b15416bd49784ccb8427</data>
+</edge>
+<edge source="&quot;WEEKLY DELIVERY ARRANGEMENT&quot;" target="&quot;FRIDAYS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The weekly delivery arrangement includes Fridays as one of the scheduled delivery days."</data>
+  <data key="d5">"schedule, recurring event"</data>
+  <data key="d6">chunk-d5c8e2166283b15416bd49784ccb8427</data>
+</edge>
+<edge source="&quot;MONDAYS&quot;" target="&quot;FRIDAYS&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Mondays and Fridays are both delivery days in the biweekly schedule arranged between LiHua and HaileyJohnson."</data>
+  <data key="d5">"shared schedule, recurring routine"</data>
+  <data key="d6">chunk-d5c8e2166283b15416bd49784ccb8427</data>
+</edge>
+<edge source="&quot;WOLFGANG&quot;" target="&quot;SUNDAY NIGHT JAM SESSION&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Wolfgang is an existing participant in the Sunday night jam session."</data>
+  <data key="d5">"participation, musical event"</data>
+  <data key="d6">chunk-ea255d16ab80f05102d8be94e8583962</data>
+</edge>
+<edge source="&quot;WONDERWALL&quot;" target="&quot;HEY JUDE&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Both songs are selected together for the same jam session setlist."</data>
+  <data key="d5">"co-selection, setlist composition"</data>
+  <data key="d6">chunk-05c707482f5605d443905fc92175f094</data>
+</edge>
+<edge source="&quot;WONDERWALL&quot;" target="&quot;COME TOGETHER&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Both songs are chosen by the group to be performed together at the jam."</data>
+  <data key="d5">"co-selection, setlist composition"</data>
+  <data key="d6">chunk-05c707482f5605d443905fc92175f094</data>
+</edge>
+<edge source="&quot;HEY JUDE&quot;" target="&quot;COME TOGETHER&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Both songs are additions proposed for the same Sunday jam session."</data>
+  <data key="d5">"co-selection, setlist composition"</data>
+  <data key="d6">chunk-05c707482f5605d443905fc92175f094</data>
+</edge>
+<edge source="&quot;JAM SESSION&quot;" target="&quot;BASEMENT&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The jam session is scheduled to take place at LiHua's basement on Sunday evening."</data>
+  <data key="d5">"venue, event planning"</data>
+  <data key="d6">chunk-f3281427475f6d47792b7a67f82bebb6</data>
+</edge>
+<edge source="&quot;JAM SESSION&quot;" target="&quot;SUNDAY JAM&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The Sunday jam is a specific recurring jam session that the group looks forward to each week."</data>
+  <data key="d5">"recurring event, musical tradition"</data>
+  <data key="d6">chunk-b9a8500da7050d8775bda8dcde8ca5b2</data>
+</edge>
+<edge source="&quot;HONEY OAT BREAD DELIVERY&quot;" target="&quot;RECIPE SHARING CONVERSATION&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The delivery event leads to an extended conversation about baking and recipes."</data>
+  <data key="d5">"causation, dialogue"</data>
+  <data key="d6">chunk-22d421f1388c617f4162a944beee3e1b</data>
+</edge>
+<edge source="&quot;CHAESONG-HWA&quot;" target="&quot;BONFIRE SINGING PARTY&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"ChaeSong-hwa is the host and organizer of the bonfire singing party."</data>
+  <data key="d5">"hosting, organization"</data>
+  <data key="d6">chunk-56112200dedc5e6c5140f8c0e91d9734</data>
+</edge>
+<edge source="&quot;FRESH BREAD DELIVERY&quot;" target="&quot;2026-03-23 08:00&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The delivery event is scheduled and confirmed for this specific timestamp."</data>
+  <data key="d5">"scheduling, timing"</data>
+  <data key="d6">chunk-11b2c270955c458bffe80e66a22092ee</data>
+</edge>
+<edge source="&quot;SHOP&quot;" target="&quot;MILK AND BREAD DELIVERY SERVICE&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The shop serves as the operational base for the milk and bread delivery service."</data>
+  <data key="d5">"business location, service hub"</data>
+  <data key="d6">chunk-7caeaad985c94ff88810184741a0a0d5</data>
+</edge>
+</graph></graphml>

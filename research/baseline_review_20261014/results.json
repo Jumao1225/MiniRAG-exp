@@ -1,0 +1,270 @@
+{
+  "date": "2026-10-14",
+  "scope": "Read-only inspection; no model calls or baseline changes",
+  "inputs": {
+    "logs/Default_output.csv": {
+      "sha256": "371915623ef7846205ac1dc879af9542bc516dbc7b0d65137ac6f805703ae0ee",
+      "bytes": 546297
+    },
+    "logs/Default_output.semantic.jsonl": {
+      "sha256": "c9fda271d9e5de40a0244d68f26a689deb23925ab405680e455118750678b919",
+      "bytes": 250168
+    },
+    "logs/Default_output.semantic.summary.json": {
+      "sha256": "3a77f5c9afb2c562ffef4ee4cd189f4af56b920e31e41f0d069d5298349294ae",
+      "bytes": 227
+    },
+    "LiHua-World-bge-m3/graph_chunk_entity_relation.graphml": {
+      "sha256": "eb69de3d7ce491eed42318e1f62ed164276c2f46af92d96b85eeaa8666401c53",
+      "bytes": 2833994
+    },
+    "LiHua-World-bge-m3/kv_store_text_chunks.json": {
+      "sha256": "e072133a6997165c652c150936b0ab728a04396f6c519a2b1569844f3b370996",
+      "bytes": 1110100
+    },
+    "LiHua-World-bge-m3/vdb_entities_name.json": {
+      "sha256": "3fa29b01dda7ace9e60668bd37fcd726f4186496c628d1365332de70f0556996",
+      "bytes": 12045033
+    },
+    "LiHua-World-bge-m3/vdb_relationships.json": {
+      "sha256": "fd1e0458758673a1cdafd6ee6ac83ec36a3d628932b2fba4057b521b3c717a23",
+      "bytes": 19276251
+    }
+  },
+  "qa": {
+    "rows": 637,
+    "source_order_matches": true,
+    "missing_judgments": [],
+    "types": {
+      "Multi": {
+        "counts": {
+          "-1": 28,
+          "1": 38
+        },
+        "rows": 66,
+        "correct_rate": 0.5757575757575758
+      },
+      "Single": {
+        "counts": {
+          "1": 394,
+          "-1": 86,
+          "0": 26
+        },
+        "rows": 506,
+        "correct_rate": 0.7786561264822134
+      },
+      "Null": {
+        "counts": {
+          "1": 45,
+          "-1": 19,
+          "0": 1
+        },
+        "rows": 65,
+        "correct_rate": 0.6923076923076923
+      }
+    },
+    "semantic_summary": {
+      "rows": 637,
+      "judge_model": "agnes-2.5-flash",
+      "rubric": "correct=1, irrelevant/unanswerable=0, incorrect=-1",
+      "counts": {
+        "-1": 133,
+        "0": 27,
+        "1": 477
+      },
+      "correct_rate": 0.7488226059654631
+    },
+    "error_rows": 0
+  },
+  "graph": {
+    "nodes": 2241,
+    "edges": 3436,
+    "chunks": 516,
+    "source_references_outside_chunk_store": [],
+    "unreferenced_chunks": [],
+    "entity_vectors": 2155,
+    "relation_vectors": 3436,
+    "unvectorized_nodes": [
+      "\"20260118_12:00\"",
+      "\"8 AM\"",
+      "\"ALL ENTITIES\"",
+      "\"ALL PARTICIPANTS\"",
+      "\"ALL PERSONS\"",
+      "\"ANNUAL EVENT\"",
+      "\"AUTOMATIC SCHEDULING FEATURE\"",
+      "\"BAKING CLASS\"",
+      "\"BALANCED DIET\"",
+      "\"BEATLES SONGS\"",
+      "\"COMMUNITY GARDEN CLEANUP EVENT\"",
+      "\"COMMUNITY GARDEN CLEANUP\"",
+      "\"CONTRACT RENEWAL\"",
+      "\"CONTRACTOR\"",
+      "\"CREATIVITY\"",
+      "\"DANCING QUEEN\"",
+      "\"DIM SUM\"",
+      "\"DINNER GATHERING\"",
+      "\"DUA LIPA\"",
+      "\"ED SHEERAN\"",
+      "\"ENDURANCE BUILDING\"",
+      "\"ENERGY LEVELS\"",
+      "\"FACING FEARS\"",
+      "\"FITNESS BAG\"",
+      "\"FITNESS GAME\"",
+      "\"FITNESS PLAN\"",
+      "\"FOCUS\"",
+      "\"FUTURE GENERATIONS\"",
+      "\"FUTURE SESSIONS\"",
+      "\"GARDENING TOOLS\"",
+      "\"GOALS\"",
+      "\"GROUP MEMBERS\"",
+      "\"GYM ACTIVITIES\"",
+      "\"HEALTH AND WELLNESS\"",
+      "\"HERB SECTION\"",
+      "\"INSTALLATION REQUEST\"",
+      "\"JÜRGEN KLOPP\"",
+      "\"KICK-AROUND\"",
+      "\"LAND DISPUTES\"",
+      "\"LIVERPOOL VS. MANCHESTER MATCH\"",
+      "\"LIVERPOOL VS. MANCHESTER\"",
+      "\"MANCHESTER\"",
+      "\"MARATHONS\"",
+      "\"MEMBERSHIP FEEDBACK ACTIVITY\"",
+      "\"NEXT TUESDAY\"",
+      "\"NEXT WEDNESDAY AT 6 PM\"",
+      "\"NUTRITION TALK\"",
+      "\"OTHER PLAYERS\"",
+      "\"PHOTO ADVENTURE\"",
+      "\"PRODUCTIVITY\"",
+      "\"REDEMPTION ARCS\"",
+      "\"SATURDAY SOCCER WEEKEND\"",
+      "\"SIMULATION TRAINING\"",
+      "\"SINGING\"",
+      "\"SIR ALEX FERGUSON\"",
+      "\"SLEEP ROUTINE\"",
+      "\"SPECIAL GUEST SPEAKER\"",
+      "\"SPEED\"",
+      "\"STRENGTH\"",
+      "\"SURGERY\"",
+      "\"THE BENCHES\"",
+      "\"THE COMMUNITY GATHERING\"",
+      "\"THE OBSERVATION DECK\"",
+      "\"THE OLD TOWN SQUARE\"",
+      "\"THE PARK BY THE RIVER\"",
+      "\"THE PARK NEAR THE PITCH\"",
+      "\"THE WHITE LOTUS\"",
+      "\"THIS SATURDAY\"",
+      "\"TIME-BLOCKING\"",
+      "\"VOTING\"",
+      "\"WATCH PARTY\"",
+      "\"WATER CUP\"",
+      "\"WEEKEND HIKE\"",
+      "\"WOLHUA\"",
+      "AIR-CONDITIONER INSTALLATION",
+      "BAKED SALMON WITH SWEET POTATOES AND BROCCOLI",
+      "BROCCOLI FLORETS",
+      "CONTRACTOR",
+      "LEMON JUICE",
+      "NUTRITION AND FITNESS DISCUSSION",
+      "OLIVE OIL",
+      "SALMON FILLETS",
+      "SOCCER",
+      "SWEET POTATOES",
+      "THE LIGHTHOUSE CAFE",
+      "TUESDAY"
+    ],
+    "unvectorized_node_types": {
+      "\"EVENT\"": 31,
+      "\"UNKNOWN\"": 26,
+      "\"CONCEPT\"": 9,
+      "\"PERSON\"": 4,
+      "\"ORGANIZATION\"": 4,
+      "\"LOCATION\"": 4,
+      "\"OBJECT\"": 1,
+      "EVENT": 2,
+      "ORGANIZATION": 5
+    },
+    "node_description_source_count_mismatch": 183,
+    "edge_description_source_count_mismatch": 179
+  },
+  "case_checks": [
+    {
+      "query_index": 0,
+      "question": "Did Adam Smith send a message to Li Hua about the upcoming building maintenance schedule before the administrators announced a temporary change in the construction schedule due to weather conditions?",
+      "gold": "Yes",
+      "candidate": "## AnswerBased on the available data, there is no evidence that administrators announced a temporary change in the construction schedule due to weather conditions. The messages between Adam Smith and Li Hua reference several maintenance-related topics (power outages, building maintenance schedules, basement checks after rainstorms), but none include an administrator-announced weather-related schedule change.Therefore, it cannot be confirmed that Adam Smith sent a message about the upcoming building maintenance schedule *before* such an announcement — because no such announcement appears in the provided data.### Relevant Messages Found| Date | Content ||------|---------|| **2026-01-21** | AdamSmith notifies Li Hua of upcoming maintenance work in the building and asks about preferred times to avoid. Li Hua prefers afternoons. || **2026-03-07** | AdamSmith gives a heads-up about a power outage on **March 8th** from 2pm–3pm for maintenance. || **2026-03-08** | AdamSmith sends a follow-up reminder about the same power outage. || **2026-07-07 & 2026-09-07** | Li Hua checks with AdamSmith about the basement after rainstorms; Adam confirms everything is fine with no leakage. |While Adam did inform Li Hua about the maintenance/power outage schedule, the records do not contain any prior or subsequent announcement from administrators about a weather-related change to that schedule.",
+      "judge": {
+        "id": "1f3fc3177b5bdb4f79867b4fecfa574c298f8bfef0ff3f4ba73cf89d188b0458",
+        "question": "Did Adam Smith send a message to Li Hua about the upcoming building maintenance schedule before the administrators announced a temporary change in the construction schedule due to weather conditions?",
+        "score": -1,
+        "reason": "The gold answer is 'Yes', but the candidate answer concludes that no such administrator-announced weather-related schedule change exists, contradicting the gold answer.",
+        "judge_model": "agnes-2.5-flash"
+      }
+    },
+    {
+      "query_index": 2,
+      "question": "Did Li Hua agree to go out for dinner after Wolfgang first asked him if he wanted to go out for dinner?",
+      "gold": "Yes",
+      "candidate": "# Li Hua's Response to Wolfgang's Initial Dinner Invitation**No, Li Hua did not agree** to WolfgangSchulz's first dinner invitation.In the earliest exchange (Source 14, dated 2026-01-23), WolfgangSchulz asked:> *\"Hey! How about grabbing some dinner tonight? I know a nice place we could check out!\"*LiHua declined, responding:> *\"Hey! Thanks for the invite, but I've been super busy lately. Let's plan for another day?\"*Instead of the dinner, they ended up planning a low-key weekend hangout — either catching a movie or chilling at a cafe. LiHua only agreed to a dinner date later, such as the Thai food dinner on 2026-07-02 (Source 1) and the promotion celebration at Venedia Grancaffe on 2026-04-30 (Source 4), both of which she enthusiastically accepted.",
+      "judge": {
+        "id": "fd4119f25e799f68bb4309463556866e4b84f9e12495daa09686229773cf2c83",
+        "question": "Did Li Hua agree to go out for dinner after Wolfgang first asked him if he wanted to go out for dinner?",
+        "score": -1,
+        "reason": "The candidate answer states 'No,' directly contradicting the gold answer 'Yes.'",
+        "judge_model": "agnes-2.5-flash"
+      }
+    },
+    {
+      "query_index": 32,
+      "question": "Who introduced the bread delivery service and recommend Alice for the delivery?",
+      "gold": "HaileyJohnson",
+      "candidate": "# The Bread Delivery Service & Alice**Hailey Johnson** both introduced the doorstep milk and bread delivery service and brought on **Alice** as the clerk responsible for deliveries.From the conversations, we can see two key moments:1. **Introducing the service (Source 6, 2026-03-14):** Hailey met LiHua at a bake sale and pitched her fresh milk and bread delivery service, offering to deliver right to the doorstep on a flexible schedule. LiHua signed up, and Hailey arranged a Tuesday delivery to 123 Sunny Street.2. **Hiring Alice (Source 0, 2026-03-29):** As business grew, Hailey hired Alice as a new clerk to handle the doorstep deliveries. She personally recommended Alice to LiHua, describing her as \"super friendly\" and noting that Alice would take care of orders on Mondays and Fridays at 8 AM. Hailey expressed confidence that LiHua would \"really like her.\"Since then, Alice has been consistently handling the deliveries, regularly messaging LiHua to confirm that fresh bread has been dropped off (e.g., Sources 8, 9, 11, 14, 15). Hailey continues to coordinate the service and keep LiHua informed about new products and special offers.",
+      "judge": {
+        "id": "460342adc2c1d2c65aefb946247ad8b8c92f3963c759e43cd3e23ffc14c4d12c",
+        "question": "Who introduced the bread delivery service and recommend Alice for the delivery?",
+        "score": 1,
+        "reason": "Candidate correctly identifies Hailey Johnson as the person who introduced the bread delivery service and recommended Alice, matching the gold answer HaileyJohnson.",
+        "judge_model": "agnes-2.5-flash"
+      }
+    },
+    {
+      "query_index": 115,
+      "question": "What is the address where Li Hua wants the bread delivery to be made?",
+      "gold": "123 Sunny Street",
+      "candidate": "## Delivery AddressLi Hua's delivery address is **123 Sunny Street**. This was confirmed in a conversation with Hailey Johnson when Li Hua arranged for a trial sourdough bread delivery.",
+      "judge": {
+        "id": "7d351d6aa8963a137316ca11b5117d1bb255a063b87519fbd1c428edd28422ae",
+        "question": "What is the address where Li Hua wants the bread delivery to be made?",
+        "score": 1,
+        "reason": "The candidate answer correctly identifies the delivery address as '123 Sunny Street', matching the gold answer.",
+        "judge_model": "agnes-2.5-flash"
+      }
+    },
+    {
+      "query_index": 119,
+      "question": "What does Li Hua suggest to Hailey regarding the frequency of bread delivery?",
+      "gold": "Twice a week on Mondays and Fridays at 8am",
+      "candidate": "## Li Hua's Suggestion on Delivery FrequencyIn their conversation on **2026-03-18**, Li Hua reached out to Hailey and enthusiastically praised her bread and milk, then made a specific request regarding how often deliveries could occur:> *\"Do you think you could send me some bread twice a week, like Mondays at 8am and Fridays at 8am? That would be awesome!\"*Li Hua suggested being delivered bread **twice a week**, specifically on **Mondays and Fridays at 8am**. Hailey happily agreed to the arrangement, confirming that fresh bread and milk would be waiting for Li Hua on both days. This established the regular delivery schedule that Alice later carried out as part of the service.",
+      "judge": {
+        "id": "867e19e3dce360331a130e3624b9f4a8288093f2fe2ecd1d0a3a3563ca47b27f",
+        "question": "What does Li Hua suggest to Hailey regarding the frequency of bread delivery?",
+        "score": 1,
+        "reason": "The candidate answer correctly states that Li Hua suggests bread delivery twice a week on Mondays and Fridays at 8am, matching the gold answer.",
+        "judge_model": "agnes-2.5-flash"
+      }
+    },
+    {
+      "query_index": 297,
+      "question": "What does EmilyBurnett think is the main motive for the \"Man in Black\"?",
+      "gold": "To find deeper meaning and fulfillment in Westworld\t20260916_16:00",
+      "candidate": "According to EmilyBurnett, the **Man in Black's** main motive is **to find deeper meaning and fulfillment** in the world of Westworld. She described him as someone who is **\"searching for truth and experiences that push boundaries,\"** but noted that his actions are also **\"tied to his own past and guilt.\"** She characterized him as \"a character lost in his own journey.\"",
+      "judge": {
+        "id": "8399a738bca411d5959c50dea430a2f0ea2a46c667158596589a9a3ead2a91d7",
+        "question": "What does EmilyBurnett think is the main motive for the \"Man in Black\"?",
+        "score": 1,
+        "reason": "The candidate answer correctly identifies that EmilyBurnett thinks the Man in Black's main motive is to find deeper meaning and fulfillment in Westworld, matching the gold answer.",
+        "judge_model": "agnes-2.5-flash"
+      }
+    }
+  ],
+  "inputs_stable_during_read": true
+}

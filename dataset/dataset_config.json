@@ -1,0 +1,21 @@
+{
+  "path_base": "repository_root",
+  "datasets": {
+    "LiHua-World": {
+      "datapath": "dataset/LiHua-World/data/LiHua-World/",
+      "querypath": "dataset/LiHua-World/qa/query_set.csv",
+      "smoke_querypath": "dataset/LiHua-World/qa/smoke_10.csv",
+      "evidence_querypath": "dataset/LiHua-World/qa/prepared_queries.json",
+      "workingdir": "rag_storage/LiHua-World",
+      "outputpath": "logs/LiHua-World_output.csv"
+    },
+    "MultiHop-RAG": {
+      "datapath": "dataset/MultiHop-RAG/data/",
+      "querypath": "dataset/MultiHop-RAG/qa/query_set.csv",
+      "smoke_querypath": "dataset/MultiHop-RAG/qa/smoke_10.csv",
+      "evidence_querypath": "dataset/MultiHop-RAG/qa/prepared_queries.json",
+      "workingdir": "rag_storage/MultiHop-RAG",
+      "outputpath": "logs/MultiHop-RAG_output.csv"
+    }
+  }
+}

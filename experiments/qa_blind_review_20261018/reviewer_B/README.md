@@ -1,0 +1,4 @@
+Exact source content cache: read.ps1 reconstructs a dictionary from actual_sources of saved reviewed cases. It prints unchanged exact-string matches as prior case/source IDs and prints every new source in full. Reference-only text is never added to actual-source cache. All cases reviewed in index order; reread truncated source ranges separately.
+From later reviews, parent-authorized claim-driven inspection searches the whole actual Context for relevant claims, event alternatives, negations and list completeness, reads full matching passages and all answers/references. Exact previously-read text mappings remain available.
+
+Completion check: index.complete=true; all 130 expected case IDs have exactly one assessment, with no missing/extra/duplicate case IDs. Required fields, filenames and actual source-ID membership validated. Judgments remain independent; reference ambiguities are preserved per case.

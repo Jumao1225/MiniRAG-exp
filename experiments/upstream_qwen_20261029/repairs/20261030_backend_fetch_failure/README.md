@@ -1,0 +1,149 @@
+## Material Passport
+
+- Task: fresh upstream MiniRAG reproduction with the user's local Qwen and the paper's MiniLM.
+- Status: prepared; current execution state is recorded in status.json.
+- Source: https://github.com/HKUDS/MiniRAG.git
+- Commit: e204d239421f45004852953679927fdf6733f236
+- Data: 442 original LiHua-World documents and 637 questions.
+- Output: index/, answers.csv, judgments.jsonl, acc.json.
+
+The repo/ checkout is a newly downloaded official repository. No tracked upstream
+source files are edited. The runner verifies all tracked file hashes before and
+between stages against source_sha256.json. It runs the original Step_0_index.py
+and Step_1_QA.py through runpy with their original prompts, insertion, retrieval,
+storage, and QA loop. Historical experiment indexes are not reused.
+
+adapter.py makes the model transport substitutions required by this request:
+the index script's GPT-4o-mini callable and the QA script's HF callable connect
+to the existing Qwen2.5-3B-Instruct FP16 GGUF API on node. The adapter reads only
+Qwen credentials from the parent .env; no credentials are copied into artifacts.
+The upstream hf_embed implementation executes directly, with locally cached
+all-MiniLM-L6-v2 weights on CPU, including its original unmasked mean pooling.
+Model/tokenizer objects are reused to avoid repeated disk loading. Client API
+concurrency is 8; algorithm concurrency defaults remain unchanged.
+
+QA retains a 512-token output cap. Index requests omit the output cap, as the
+original GPT index wrapper does; LM Studio's configured default still applies.
+Qwen sampling is temperature=0.7, top_p=0.8, top_k=20, repeat_penalty=1.05.
+All requests, responses, finish_reason, and token usage are captured in
+logs/llm_requests.jsonl, without authorization headers. Python uses UTF-8 mode.
+
+The original cumulative re-extraction of processed documents is preserved.
+This can be substantially slower than the previously repaired local version.
+No automatic restart or index repair is performed. pipeline.lock prevents a
+second launch, and status.json contains parent and current child PIDs.
+The runner updates status every 10 seconds while the child lives; log silence
+alone does not terminate the process. A failed stage prevents later stages.
+
+Run from D:/Assey/MiniRAG:
+
+    D:/Anaconda3/envs/minirag/python.exe -X utf8 -u experiments/upstream_qwen_20261029/run.py
+
+The sequence is original indexing → coverage check → original QA → separate
+Qwen automatic judging → source-integrity verification. acc.json is written
+only after all 637 ordered question/gold pairs have nonempty, non-Error answers
+and valid scores. Automatic judgments use the historical local rubric and
+are explicitly labeled Qwen same-model judging. Prior diagnosis found clear
+judging mistakes, so this score is provisional and is not independent accuracy.
+
+This is a pristine upstream-code run with explicit model adapters, not a claim
+of exact paper equivalence: the original index provider is substituted, the
+backend is GGUF/API rather than HF, repository retrieval defaults differ from
+the paper's stated budget, and the original independent scoring is unmatched.
+No promise is made that this run will attain the paper's 48.75%.
+
+## Supervision and verification
+
+The user has subsequently authorized fault diagnosis, code repairs and safe
+continuation until the full reproduction metrics are obtained. Any repair must
+preserve the failed artifacts and original source, record its diff and reason,
+and distinguish repaired execution from the pristine baseline. Do not edit
+source already loaded by a live process. Do not change settings based on test
+scores or introduce another model/provider. The qwen-minilm heartbeat checks
+this run every 30 minutes and reports meaningful changes or required action.
+
+Run healthcheck.py for true process identity/liveness, request/finish-reason
+counts, document checkpoint coverage and source/adapter drift. Its receipts
+are healthcheck.json and logs/healthcheck_history.jsonl. A processed status can
+precede the full-doc store save while extraction runs; this alone is not a fault.
+
+After all stages finish, run verify_results.py in an independent process. It
+checks document and chunk coverage, all four 384-dimensional vector stores,
+question/gold order, unique ordered judgment identities, source/data hashes and
+ACC/ERR/unanswerable arithmetic. verification.json remains verified=false until
+the required complete artifacts exist. This checks completeness and arithmetic;
+it does not validate the Qwen judge's answer-quality decisions.
+
+## Recovery on 2026-10-29
+
+At about 10:57 both original processes disappeared without a Python traceback.
+The root cause is unconfirmed; no matching Python application crash was found.
+Before recovery, the entire index, logs, old launcher and status were copied to
+repairs/20261029_abrupt_exit/. The 20 persisted full documents, their chunks,
+chunk vectors and all graph source references were cross-checked. The one
+premature status entry for document 21 was removed so upstream will enqueue it
+again. The graph and vector files were retained byte-for-byte.
+
+resume_data/ contains the remaining 422 documents in the original traversal
+order. The external runner selects this directory through resume.json; the
+original Step_0 still processes each remaining document and re-extracts all
+processed chunks as before. No upstream source was changed. The launcher patch
+and its registered hash are in repairs/. This is a checkpoint continuation,
+with stochastic requests for the interrupted round repeated.
+
+Windows on-demand scheduled task MiniRAG-Upstream-Qwen-20261029 now launches
+launch_task.py through pythonw.exe, avoiding a visible console and reducing
+dependence on the initial terminal process. It has no recurring trigger, ignores
+duplicate starts, and has no automatic time limit. The separate heartbeat handles
+supervision. Check the real PID and scheduled-task state before any restart.
+
+## Network recovery on 2026-10-29 at 18:14
+
+The resumed index exited at 14:25 with APIConnectionError after the SDK exhausted
+its two immediate retries. At recovery time /v1/models again returned 200.
+repairs/20261029_network_failure/ contains the untouched failure artifacts,
+the adapter diff and retry validation receipt. All 58 saved documents, 59 chunks,
+chunk vectors and graph source references were cross-checked. Only the premature
+status entry for document 59 was rolled back. resume_data_network/ holds the
+remaining 384 documents in original traversal order; graph/vector files were
+retained unchanged. Upstream tracked files remain unmodified.
+
+The external transport adapter now retries connection/time-out errors, HTTP 429
+and HTTP 5xx with exponential backoff capped at 60 seconds, while permanent
+errors such as HTTP 400 still propagate. It waits through service outages rather
+than failing the whole extraction batch. Request-generation parameters and the
+original algorithms remain unchanged. Retries are logged without credentials to
+logs/transport_events.jsonl. Simulated connection failure + HTTP 503 recovery,
+HTTP 400 propagation, and generation-parameter preservation passed validation.
+An unavailable service can therefore leave a live task waiting; inspect retry
+events and service reachability before treating a quiet log as a deadlock.
+
+## Context-overflow recovery on 2026-10-30 at 05:19
+
+The index exited with HTTP 400 "Context size has been exceeded" during gleaning.
+The backend still reported context_length=32768 and parallel=4. Successful
+responses alone do not establish the failed request's precise token requirement;
+its payload was not recorded before this repair. No claim is made that input
+length or output length alone caused the failure.
+
+The failure artifacts and adapter diff are saved in
+repairs/20261030_context_failure/. All 100 persisted documents, 105 chunks,
+chunk vectors and graph references were validated. Only the premature status
+entry for document 101 was removed. resume_data_context/ contains the remaining
+342 source files in original order. Upstream tracked source remains unchanged.
+
+Only when an INDEX request actually returns that context-overflow error, the
+transport now retries exactly the same messages with max_tokens=4096, then halves
+the output budget on repeated overflow, stopping below 64. Input text/history is
+never deleted. Other HTTP 400 errors still propagate. QA and judging budgets
+remain unchanged. This is a documented decoding adaptation for failed requests,
+not a pristine-backend reproduction or score-driven tuning. Earlier completed
+responses are retained. New context recovery events record the full local
+messages and budgets in logs/context_recovery.jsonl; successful response records
+also include request_max_tokens and finish_reason. Any length-limited index
+responses must be disclosed in the final report.
+
+Offline fault-injection validation covered unchanged messages, decreasing
+budgets, preservation of QA's 512 budget, propagation of unrelated HTTP 400,
+and a bounded exit when even the smallest output budget cannot fit. Future
+supervision must examine actual recovery events before calling this issue fixed.

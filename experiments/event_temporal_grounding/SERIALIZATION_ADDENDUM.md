@@ -1,0 +1,9 @@
+# Serialization-only addendum, before any outcome review
+
+2026-10-19. Initial generation revealed that some Structured responses contain an explicit final-answer section but ignore the requested JSON envelope. No new answer-quality evaluations have been sent. This amendment does not change inference prompts, sources, generation parameters or factual content.
+
+Preserve the strict JSON outputs and counts. For the primary semantic comparison, permit a deterministic verbatim suffix extraction after an explicit Markdown/line title from this fixed list: Final Answer, Answer, Revised Answer, Conclusion, Calculation, Total Duration. These titles are generic and contain no question-specific event or fact. Choose the last matching title and retain its suffix unchanged, including the title. Reject an empty suffix or a suffix containing a subsequent event-table/claim-check section. Store original byte/character offsets, original response SHA256, extractor version and status. If no marker is present, retain invalid/missing status. Never synthesize, correct, shorten within or rephrase facts.
+
+Verification receives this extracted answer as its draft, exactly as it receives final_answer from JSON in other cases. No event table is substituted as a user-facing answer. Apply the same extraction policy to non-JSON final outputs of all schema-requiring arms (Structured, Verification, Combined). Original already returns a natural-language user-facing answer under its exact original template.
+
+Report both strict JSON compliance and semantic-output coverage, plus strict-format sensitivity (a recovered output is invalid in the strict format analysis). Interpretation must not claim that schema recovery improves reasoning. All model receipts remain immutable. This is an observed-format engineering amendment, not a prospectively pristine registration; disclose it. No Gold, reference answer, old score or manually corrected fact is used in extraction.

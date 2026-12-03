@@ -1,0 +1,837 @@
+{
+  "scope": "Local implementation, partial frozen index, controlled AST probes; no end-to-end model evaluation",
+  "python_hash_seed": "1",
+  "code_sha256": {
+    "minirag/operate.py": "5eafd15a3a0819ee74d5e73a4d97f8fb916dabe9434b429b7f46839739cff53d",
+    "minirag/utils.py": "6f40a6fbebca6acd6e80109e09e5304f547a99ea4c9699841b91623cb7d7cffd",
+    "minirag/kg/networkx_impl.py": "159f0be02b50652794daad91d1b5d25471b78dbf1d567b156d7cb094bb7c1a2d"
+  },
+  "snapshot_audit": {
+    "hashes": {
+      "graph_chunk_entity_relation.graphml": "a73952676b93d950350627d18ba5f59e90853f6fab6bb63afec0e4690075710d",
+      "kv_store_text_chunks.json": "8f9f4baee7139bc91cd8ffde61df3cfb4c15e4e9eaca1af3795b07fbce6963f1",
+      "kv_store_full_docs.json": "4ec104d7ebc6d71cd0273283273155895baae26a375bd100374eec06366534de"
+    },
+    "documents": 59,
+    "chunks": 60,
+    "nodes": {
+      "total": 189,
+      "multi_source": 39,
+      "description_source_count_mismatch": 12,
+      "equal_count_over_five": 5,
+      "multiple_chat_timestamps": 39,
+      "missing_source_references": 0
+    },
+    "edges": {
+      "total": 241,
+      "multi_source": 29,
+      "description_source_count_mismatch": 5,
+      "equal_count_over_five": 3,
+      "multiple_chat_timestamps": 29,
+      "missing_source_references": 0
+    },
+    "examples": [
+      {
+        "entity": "\"BREAD DELIVERY\"",
+        "descriptions": [
+          "\"A bread delivery event occurred on 2026-04-29 at 08:01, prompting Alice to contact the recipient to pick up the order.\"",
+          "\"A bread delivery event where baked goods from Hailey's Bakery have been delivered and need to be picked up.\"",
+          "\"A bread delivery event where bread has been delivered and needs to be picked up by the recipient.\"",
+          "\"The bread delivery is an event where bread has been delivered by Alice from Hailey's bakery, requiring the recipient to pick it up.\"",
+          "\"The bread delivery is the event where Hailey's bakery has delivered bread to a customer, who is being notified to pick it up soon.\"",
+          "\"The Bread Delivery refers to the event where bread from Hailey's bakery was delivered and is awaiting pickup by the customer.\"",
+          "\"The bread delivery is the event being communicated about, where bread from Hailey's bakery has been delivered and needs to be picked up.\"",
+          "\"The delivery of bread from Hailey's bakery, with a request for immediate pickup.\"",
+          "\"The bread delivery is an event where bread prepared by Hailey's bakery has been delivered and requires the recipient to pick it up promptly.\"",
+          "\"The delivery of bread from Hailey's bakery, which is the central action described in the message.\"",
+          "\"A bread delivery event where bread has been delivered to someone and needs to be picked up.\"",
+          "\"The event of bread being delivered from Hailey's bakery to the customer, as referenced in Alice's message.\"",
+          "\"A bread delivery event occurred, with items ready for pickup at Hailey's Bakery.\"",
+          "\"A bread delivery event where bread prepared by Hailey's Bakery has been delivered and requires pickup.\"",
+          "\"Bread Delivery is the event where Alice notifies the customer that their bread order has been delivered and needs to be picked up.\"",
+          "\"A bread delivery event where Alice informs the recipient that their bread has arrived and needs to be picked up promptly.\""
+        ],
+        "source_ids": [
+          "chunk-e3f927937e7eeeda30e1cc187743da89",
+          "chunk-5236b78b5d4233e67f96fd08819486b5",
+          "chunk-b73e3ba6c4ff76878f47a5c79831bc0f",
+          "chunk-75662529e92b2bed1b7485662aa32119",
+          "chunk-6e89a18ec61ba6fd3364c28c60f6389b",
+          "chunk-8d341bebbc7e67d614ed36d23d1f2c1e",
+          "chunk-0024c41ea7633b462eff70df59652e6d",
+          "chunk-f57298202266dbfe577b789cecb111a4",
+          "chunk-2582e00e2907b8cb026afc2ef380841d",
+          "chunk-9a012da75271c3151dab8645d86b0a44",
+          "chunk-6d9d67c16e209b1694313d0e0b50ee18",
+          "chunk-bedf0587378f22c62f7273b9f792c6db",
+          "chunk-5b35207ea3e4e2952977002e4bc76a2b"
+        ],
+        "timestamps": [
+          "20260408_08:38",
+          "20260412_08:11",
+          "20260415_08:08",
+          "20260419_08:13",
+          "20260422_08:21",
+          "20260426_08:04",
+          "20260429_08:01",
+          "20260502_08:14",
+          "20260509_08:28",
+          "20260510_08:40",
+          "20260517_08:01",
+          "20260523_08:30",
+          "20260531_08:01"
+        ]
+      },
+      {
+        "entity": "\"ALICE\"",
+        "descriptions": [
+          "\"Alice is a new clerk hired by HaileyJohnson to handle doorstep delivery of milk and bread orders, working Mondays and Fridays at 8am.\"",
+          "\"Alice is a person associated with Hailey's bakery who has delivered bread and is notifying the recipient to pick it up.\"",
+          "\"Alice is a person associated with Hailey's bakery who is notifying someone about a bread delivery that needs to be picked up.\"",
+          "\"Alice is a person who works at or owns Hailey's bakery and is communicating about a bread delivery.\"",
+          "\"Alice is a person who works at Hailey's bakery and is delivering bread to a customer.\"",
+          "\"Alice is a person who works at Hailey's bakery and is delivering a message about bread pickup.\"",
+          "\"Alice is a person from Hailey's bakery who is communicating about a bread delivery.\"",
+          "\"Alice is the sender of a delivery notification message, stating she is from Hailey's bakery and informing the recipient about a bread delivery pickup.\"",
+          "\"Alice is the sender of the message, identifying herself as someone from Hailey's bakery, notifying the recipient about a bread delivery that needs to be picked up.\"",
+          "\"Alice is the speaker who delivers a message about bread pickup from Hailey's bakery.\"",
+          "\"Alice is a person associated with Hailey's bakery who is contacting someone about a bread delivery.\"",
+          "\"Alice is a person who works at or is associated with Hailey's bakery and is notifying about a bread delivery.\"",
+          "\"Alice works at Hailey's bakery and is contacting someone about a bread delivery that needs to be picked up.\"",
+          "\"Alice is a person who works at or owns Hailey's bakery and is responsible for delivering bread.\"",
+          "\"Alice is the sender of the message, informing about a bread delivery from Hailey's Bakery and requesting prompt pickup.\"",
+          "\"Alice is a representative of Hailey's bakery who is notifying the recipient about a bread delivery.\"",
+          "\"Alice is a person associated with Hailey's bakery, delivering a message about bread pickup.\"",
+          "\"Alice is the person delivering bread from Hailey's bakery, contacting someone to pick up their order.\"",
+          "\"Alice is a person who works at Hailey's bakery and is responsible for delivering bread.\"",
+          "\"Alice is a person associated with Hailey's bakery who is delivering bread and contacting a recipient about pickup.\"",
+          "\"Alice is from Hailey's bakery and is contacting someone about bread delivery pickup.\""
+        ],
+        "source_ids": [
+          "chunk-e3f927937e7eeeda30e1cc187743da89",
+          "chunk-7caeaad985c94ff88810184741a0a0d5",
+          "chunk-5236b78b5d4233e67f96fd08819486b5",
+          "chunk-6bf75038aea107a7e98bfc7fce2d59c2",
+          "chunk-75662529e92b2bed1b7485662aa32119",
+          "chunk-b73e3ba6c4ff76878f47a5c79831bc0f",
+          "chunk-6e89a18ec61ba6fd3364c28c60f6389b",
+          "chunk-8d341bebbc7e67d614ed36d23d1f2c1e",
+          "chunk-a38e05cee5facfe29c9b1a112bad61fe",
+          "chunk-f57298202266dbfe577b789cecb111a4",
+          "chunk-0024c41ea7633b462eff70df59652e6d",
+          "chunk-2582e00e2907b8cb026afc2ef380841d",
+          "chunk-9a012da75271c3151dab8645d86b0a44",
+          "chunk-3476b8517e68b8bc20a4d3ef7043bbff",
+          "chunk-755b6b0962066b125031e8e968699dbf",
+          "chunk-6d9d67c16e209b1694313d0e0b50ee18",
+          "chunk-bedf0587378f22c62f7273b9f792c6db",
+          "chunk-5b35207ea3e4e2952977002e4bc76a2b"
+        ],
+        "timestamps": [
+          "20260329_13:00",
+          "20260408_08:38",
+          "20260412_08:11",
+          "20260415_08:08",
+          "20260419_08:13",
+          "20260422_08:21",
+          "20260426_08:04",
+          "20260429_08:01",
+          "20260502_08:14",
+          "20260503_08:29",
+          "20260509_08:28",
+          "20260510_08:40",
+          "20260516_08:14",
+          "20260517_08:01",
+          "20260523_08:30",
+          "20260524_08:13",
+          "20260529_08:30",
+          "20260531_08:01"
+        ]
+      },
+      {
+        "entity": "\"LIHUA\"",
+        "descriptions": [
+          "\"LiHua found a cool spot for photography and invited WolfgangSchulz to join for a photography walk, proposing to meet around 3 PM before sunset.\"",
+          "\"LiHua has arrived in a city and is planning to meet WolfgangSchulz for lunch on the 8th.\"",
+          "\"LiHua is a person coordinating a move-in visit with AdamSmith, communicating about timing and expressing excitement about seeing the place.\"",
+          "\"LiHua is a person who has recently moved into a property and is communicating with AdamSmith to ask about the Wi-Fi password and house rules.\"",
+          "\"LiHua is a person who reports a broken water tab in the apartment and communicates with AdamSmith regarding repair arrangements.\"",
+          "\"LiHua is coordinating with AdamSmith to confirm a plumber visit for tomorrow at 10 AM to fix a water tap.\"",
+          "\"LiHua is a new resident of the city who recently moved there and is enthusiastic about exploring the area and attending events this weekend.\"",
+          "\"LiHua is requesting a repair for a squeaking door hinge and is flexible about scheduling.\"",
+          "\"LiHua is confirming plans to meet WolfgangSchulz for lunch at a downtown café and is looking forward to it.\"",
+          "\"LiHua is a tenant or resident who accidentally broke a light fixture in the apartment and reached out to AdamSmith for guidance on how to handle the situation.\"",
+          "\"LiHua is a new resident of the city seeking photography location recommendations from a friend.\"",
+          "\"LiHua is someone who recently moved into a house, expresses gratitude for a door hinge repair, and plans to explore the city this weekend.\"",
+          "\"LiHua is a resident or new tenant who is inquiring about the process for reporting maintenance issues in the house.\"",
+          "\"LiHua is looking for gyms or fitness centers to stay active and is open to trying new workout classes like kickboxing.\"",
+          "\"LiHua is a tenant who recently moved to a new city, exploring local cafés, art galleries, and getting to know the area. They expressed appreciation to their landlord for help with a light fixture issue.\"",
+          "\"LiHua is a web developer creating a demo website for Yuriko's studio and will present it at a meeting on Thursday morning.\"",
+          "\"LiHua is a student requesting to switch their class schedule from Thursday to Friday at 10:00am.\"",
+          "\"LiHua is someone who tested the new 'Automatically schedule available time' feature on YurikoYamamoto's studio's homepage and provides advice on promotion and finalization.\"",
+          "\"LiHua is a new customer who received sourdough bread and milk as a welcome gift. They express appreciation for the bread and show interest in trying more items and learning about the baking process.\"",
+          "\"LiHua is a person developing a website and arranging a meeting with YurikoYamamoto to present the final version for feedback.\"",
+          "\"LiHua is someone who recently made a new friend named Yuriko and is organizing a Sunday jam session.\"",
+          "\"LiHua is the person initiating the idea to invite Yuriko to join a Sunday jam session and is actively reaching out to her.\"",
+          "\"LiHua is a customer who praises Hailey's bread and milk and requests regular biweekly deliveries on Mondays and Fridays at 8am.\"",
+          "\"LiHua is organizing music jam sessions every Sunday night and inviting YurikoYamamoto to join.\"",
+          "\"LiHua is a person who suggests playing 'Wonderwall' on Sunday and collaborates with WolfgangSchulz to plan a jam session.\"",
+          "\"LiHua is the social connector who introduced Wolfgang and Yuriko, and is organizing a jam session with them for Sunday evening.\"",
+          "\"LiHua is organizing and participating in a jam session on Sunday, suggesting songs and offering to play lead guitar on 'Wonderwall.'\"",
+          "\"LiHua is a person who receives honey oat bread from HaileyJohnson and expresses interest in new recipes.\"",
+          "\"LiHua is a neighbor who will attend the bonfire singing party and bring a guitar.\"",
+          "\"LiHua is a customer who receives bread deliveries from HaileyJohnson and expresses appreciation and anticipation for the products.\"",
+          "\"LiHua is a band member who is excited about playing music and organizing jam sessions with friends.\"",
+          "\"LiHua is a trainee who has been making good progress this month and is open to incorporating lower limb exercises and balance work into their routine.\"",
+          "\"LiHua is a fellow musician who recommends drum brands like Pearl, Yamaha, and PDP, and suggests specific models like the PDP Concept series for Wolfgang.\"",
+          "\"LiHua is a customer who receives bread deliveries and is interested in trying new bread varieties with different toppings.\"",
+          "\"LiHua responds positively to AdamSmith's reminder and commits to following recycling rules, showing community engagement.\"",
+          "\"LiHua is a participant in an upcoming jam session, expressing excitement about creating music with others and is eager to hear everyone's parts come together.\"",
+          "\"LiHua is a customer of HaileyJohnson's delivery service, eager to receive bread and provide feedback.\"",
+          "\"LiHua is a satisfied customer who regularly orders fresh bread from HaileyJohnson and eagerly anticipates deliveries.\""
+        ],
+        "source_ids": [
+          "chunk-eb1b2128606f39607cb4d1e6ede509f7",
+          "chunk-7caeaad985c94ff88810184741a0a0d5",
+          "chunk-5cf114eda1be7708431f8d24097bf07b",
+          "chunk-dd7c9264c63728f452d1326d5ec13646",
+          "chunk-eff9f65e9b457052b40f3ec2eea27d3e",
+          "chunk-22d421f1388c617f4162a944beee3e1b",
+          "chunk-d214b856bb85e5e18b66db7ab3e7bef4",
+          "chunk-b6bd518bddc4a404366febca950f73c0",
+          "chunk-a8cef1c1bfe2631a34a89b272635729e",
+          "chunk-05c707482f5605d443905fc92175f094",
+          "chunk-3f8e892dc9f329c2cee69c99943d8e01",
+          "chunk-805ca6f481801215c5633883aa173572",
+          "chunk-6ca9fc6bc04569c8ecb550e6791adaa9",
+          "chunk-d07e98afcccd0462f07dc66332064822",
+          "chunk-d5c8e2166283b15416bd49784ccb8427",
+          "chunk-09b195a6696ac95febc767836c4353c4",
+          "chunk-f3842fb52857ca78bcf3b33bb2f7db83",
+          "chunk-d3c725aafc6ec8ccdfa23550e3e8855f",
+          "chunk-ea255d16ab80f05102d8be94e8583962",
+          "chunk-f5a695a1728a00d555bf94a6f5d95bc8",
+          "chunk-261da2e0337a92d1f7a8f0e4690d68db",
+          "chunk-46bac3c02c73211e0916abd7e3d8775d",
+          "chunk-56112200dedc5e6c5140f8c0e91d9734",
+          "chunk-cf944ad3212ae840246d071571e81134",
+          "chunk-7c2d109d4400cb64b3a09a4c3051bd9d",
+          "chunk-9c8ecadc93d34075b0da1706d7d270a9",
+          "chunk-4a2229d7fb56a2e978136ad180f38adf",
+          "chunk-f3281427475f6d47792b7a67f82bebb6",
+          "chunk-8d47395f5c04a5afbdc957e73d4fc1ba",
+          "chunk-b39ef402a0690325c682e99e62f89e69",
+          "chunk-6121cfdaabcdbd4c63dcc7ace5496969",
+          "chunk-11b2c270955c458bffe80e66a22092ee",
+          "chunk-392ba4a5e9684bf5ecfb26dd88303d08",
+          "chunk-21a62c8919d04ba7ddb851be8988bf61",
+          "chunk-6df497bd5d3231d118c30b52255b02e3",
+          "chunk-85d63851a32c2c74ffed7b74d99ce939",
+          "chunk-b9a8500da7050d8775bda8dcde8ca5b2"
+        ],
+        "timestamps": [
+          "20260105_11:00",
+          "20260105_14:00",
+          "20260106_09:00",
+          "20260106_13:00",
+          "20260106_15:00",
+          "20260106_20:00",
+          "20260107_15:00",
+          "20260108_11:00",
+          "20260108_19:00",
+          "20260109_10:00",
+          "20260109_16:00",
+          "20260110_14:00",
+          "20260110_21:00",
+          "20260111_08:00",
+          "20260111_17:00",
+          "20260309_10:00",
+          "20260309_12:00",
+          "20260311_14:30",
+          "20260317_08:00",
+          "20260317_15:30",
+          "20260318_14:27",
+          "20260318_15:00",
+          "20260318_15:10",
+          "20260318_15:30",
+          "20260319_16:00",
+          "20260319_19:00",
+          "20260320_08:00",
+          "20260320_18:00",
+          "20260323_08:00",
+          "20260324_12:00",
+          "20260325_19:00",
+          "20260326_16:00",
+          "20260327_08:00",
+          "20260328_15:00",
+          "20260329_10:00",
+          "20260329_13:00",
+          "20260330_08:00"
+        ]
+      },
+      {
+        "entity": "\"WOLFGANGSCHULZ\"",
+        "descriptions": [
+          "\"Wolfgang Schulz used to play drums in college and has recently started playing again; he is enthusiastic about joining jam sessions with LiHua and Yuriko.\"",
+          "\"WolfgangSchulz accepted LiHua's invitation for a photography walk, agreeing to meet at 3 PM.\"",
+          "\"WolfgangSchulz is a friend offering photography spot recommendations to LiHua, including parks, squares, and observation decks.\"",
+          "\"WolfgangSchulz is a local resident who knows the area well, makes plans for the weekend, and offers to show LiHua around.\"",
+          "\"WolfgangSchulz is looking forward to catching up with LiHua and will find a nice spot for their lunch meeting on the 8th.\"",
+          "\"WolfgangSchulz is arranging a lunch meeting with LiHua at a café downtown, expressing excitement about catching up.\"",
+          "\"WolfgangSchulz is someone who codes for a living and visits FitZone to clear his head; he recommended the gym to LiHua and enjoys kickboxing classes there.\"",
+          "\"WolfgangSchulz is a participant in the jam session who enthusiastically agrees to welcome Yuriko and is eager to have fresh energy.\"",
+          "\"WolfgangSchulz is participating in the conversation about inviting Yuriko to join a Sunday jam session and is enthusiastic about it.\"",
+          "\"WolfgangSchulz is a person who agrees to play 'Wonderwall' and suggests adding 'Hey Jude' and 'Come Together' to the setlist.\"",
+          "\"WolfgangSchulz is excited about the jam session, agrees to play drums, and plans to bring snacks and drumsticks.\"",
+          "\"WolfgangSchulz is a band member who prefers Beatles songs and can only practice on Sundays.\"",
+          "\"WolfgangSchulz is a drummer looking to purchase new drums that are versatile for both rock and softer music, affordable, and plans to test them at a music store and play at the weekly Sunday jam.\"",
+          "\"WolfgangSchulz is preparing for a jam session, promising to bring snacks, and is excited about playing Beatles songs with his friends.\""
+        ],
+        "source_ids": [
+          "chunk-eb1b2128606f39607cb4d1e6ede509f7",
+          "chunk-05c707482f5605d443905fc92175f094",
+          "chunk-b9a8500da7050d8775bda8dcde8ca5b2",
+          "chunk-5cf114eda1be7708431f8d24097bf07b",
+          "chunk-46bac3c02c73211e0916abd7e3d8775d",
+          "chunk-392ba4a5e9684bf5ecfb26dd88303d08",
+          "chunk-b6bd518bddc4a404366febca950f73c0",
+          "chunk-d07e98afcccd0462f07dc66332064822",
+          "chunk-6df497bd5d3231d118c30b52255b02e3",
+          "chunk-09b195a6696ac95febc767836c4353c4",
+          "chunk-f3842fb52857ca78bcf3b33bb2f7db83",
+          "chunk-8d47395f5c04a5afbdc957e73d4fc1ba",
+          "chunk-f3281427475f6d47792b7a67f82bebb6"
+        ],
+        "timestamps": [
+          "20260105_11:00",
+          "20260106_20:00",
+          "20260108_11:00",
+          "20260109_10:00",
+          "20260110_14:00",
+          "20260111_08:00",
+          "20260318_14:27",
+          "20260318_15:30",
+          "20260319_16:00",
+          "20260319_19:00",
+          "20260324_12:00",
+          "20260326_16:00",
+          "20260329_10:00"
+        ]
+      }
+    ],
+    "fully_covered_answerable_queries": 29,
+    "covered_query_types": {
+      "Multi": 3,
+      "Single": 26
+    },
+    "covered_queries": [
+      {
+        "id": "32",
+        "question": "Who introduced the bread delivery service and recommend Alice for the delivery?",
+        "answer": "HaileyJohnson",
+        "evidence": "20260318_15:00<and>20260329_13:00",
+        "type": "Multi"
+      },
+      {
+        "id": "33",
+        "question": "What is the opportunity that makes Wolfgang and Yuriko acquaitances?",
+        "answer": "LiHua introduce them to each other by saying that they can play music together every Sunday",
+        "evidence": "20260318_15:10<and>20260319_16:00",
+        "type": "Multi"
+      },
+      {
+        "id": "34",
+        "question": "What was the content of the first-ever delivery from Hailey to LiHua and what was LiHua's opinion about it?",
+        "answer": "a fresh sourdough loaf and a bottle of milk and LiHua praises Hailey's bread and milk",
+        "evidence": "20260317_08:00<and>20260318_15:00",
+        "type": "Multi"
+      },
+      {
+        "id": "62",
+        "question": "What time does Li Hua check in with Adam about moving in?",
+        "answer": "5:30 PM",
+        "evidence": "20260105_14:00",
+        "type": "Single"
+      },
+      {
+        "id": "63",
+        "question": "When was the first time Li Hua had dinner with Wolfgang this year?",
+        "answer": "20260108",
+        "evidence": "20260108_11:00",
+        "type": "Single"
+      },
+      {
+        "id": "64",
+        "question": "Where was the first time Li Hua had dinner with Wolfgang this year?",
+        "answer": "the cozy café downtown",
+        "evidence": "20260108_11:00",
+        "type": "Single"
+      },
+      {
+        "id": "65",
+        "question": "What time is Li Hua's lunch with Wolfgang Schulz at the cozy café downtown?",
+        "answer": "20260108",
+        "evidence": "20260108_11:00",
+        "type": "Single"
+      },
+      {
+        "id": "66",
+        "question": "What is the Wi-Fi password at Li Hua's house?",
+        "answer": "Family123",
+        "evidence": "20260106_09:00",
+        "type": "Single"
+      },
+      {
+        "id": "67",
+        "question": "What does Adam say about having friends over?",
+        "answer": "having friends over occasionally is fine",
+        "evidence": "20260106_09:00",
+        "type": "Single"
+      },
+      {
+        "id": "68",
+        "question": "What house rule does Adam mention?",
+        "answer": "keep noise to a minimum during late hours",
+        "evidence": "20260106_09:00",
+        "type": "Single"
+      },
+      {
+        "id": "69",
+        "question": "What does Li Hua report to Adam on January 6th?",
+        "answer": "the water tab in the apartment is broken",
+        "evidence": "20260106_13:00",
+        "type": "Single"
+      },
+      {
+        "id": "70",
+        "question": "When does Adam confirm the plumber will arrive?",
+        "answer": "tomorrow at 10 AM",
+        "evidence": "20260106_15:00",
+        "type": "Single"
+      },
+      {
+        "id": "71",
+        "question": "What does Li Hua ask Adam about the door hinge?",
+        "answer": "a small repair",
+        "evidence": "20260107_15:00",
+        "type": "Single"
+      },
+      {
+        "id": "72",
+        "question": "What is the name of the gym that Wolfgang recommended LiHua to go to?",
+        "answer": "FitZone",
+        "evidence": "20260111_08:00",
+        "type": "Single"
+      },
+      {
+        "id": "79",
+        "question": "Li Hua accidentally broke a light fixture once. What did Adam say about the light fixture?",
+        "answer": "I'll arrange for a professional to take a look",
+        "evidence": "20260108_19:00",
+        "type": "Single"
+      },
+      {
+        "id": "111",
+        "question": "What suggestions does Li Hua give for promoting the new scheduling feature?",
+        "answer": "Showcase it on social media platforms and include a short tutorial and send out a newsletter to clients",
+        "evidence": "20260311_14:30",
+        "type": "Single"
+      },
+      {
+        "id": "112",
+        "question": "Who invites Li Hua to join the community bake sale?",
+        "answer": "Adam Smith",
+        "evidence": "20260312_12:30",
+        "type": "Single"
+      },
+      {
+        "id": "113",
+        "question": "What day and time is the community bake sale taking place?",
+        "answer": "Sunday at 3 PM",
+        "evidence": "20260312_12:30",
+        "type": "Single"
+      },
+      {
+        "id": "114",
+        "question": "When does Li Hua request a delivery from Hailey Johnson?",
+        "answer": "Tuesday",
+        "evidence": "20260314_17:00",
+        "type": "Single"
+      },
+      {
+        "id": "115",
+        "question": "What is the address where Li Hua wants the bread delivery to be made?",
+        "answer": "123 Sunny Street",
+        "evidence": "20260314_17:00",
+        "type": "Single"
+      },
+      {
+        "id": "116",
+        "question": "What service does Hailey Johnson offer to Li Hua?",
+        "answer": "Doorstep delivery service for fresh milk and bread",
+        "evidence": "20260314_17:00",
+        "type": "Single"
+      },
+      {
+        "id": "117",
+        "question": "What time does Hailey Johnson start baking?",
+        "answer": "4 AM",
+        "evidence": "20260317_08:00",
+        "type": "Single"
+      },
+      {
+        "id": "118",
+        "question": "Where does Li Hua plan to meet Yuriko Yamamoto to show the final website?",
+        "answer": "Central Perk café",
+        "evidence": "20260317_15:30",
+        "type": "Single"
+      },
+      {
+        "id": "119",
+        "question": "What does Li Hua suggest to Hailey regarding the frequency of bread delivery?",
+        "answer": "Twice a week on Mondays and Fridays at 8am",
+        "evidence": "20260318_15:00",
+        "type": "Single"
+      },
+      {
+        "id": "120",
+        "question": "What does Li Hua agree to bring to the bonfire singing party hosted by Chae Song-hwa?",
+        "answer": "Li Hua will bring his guitar",
+        "evidence": "20260320_18:00",
+        "type": "Single"
+      },
+      {
+        "id": "121",
+        "question": "What is the focus of Li Hua's next month's fitness plan according to Jennifer?",
+        "answer": "Strengthening lower limbs",
+        "evidence": "20260325_19:00",
+        "type": "Single"
+      },
+      {
+        "id": "122",
+        "question": "What is the building's policy that Adam reminds Li Hua about?",
+        "answer": "Recycling policy",
+        "evidence": "20260328_15:00",
+        "type": "Single"
+      },
+      {
+        "id": "123",
+        "question": "What is the topic of the online tutorial Yuriko shares with the group?",
+        "answer": "Advanced drum techniques",
+        "evidence": "20260329_10:00",
+        "type": "Single"
+      },
+      {
+        "id": "124",
+        "question": "What is Wolfgang looking for in his new drums?",
+        "answer": "Something versatile that sounds good for both rock and softer tunes like The Beatles",
+        "evidence": "20260326_16:00",
+        "type": "Single"
+      }
+    ]
+  },
+  "controlled_probes": {
+    "independent_provenance_lists": {
+      "merged_description_order": [
+        "event0 location0 detail0",
+        "event1 location1 detail1",
+        "event10 location10 detail10",
+        "event11 location11 detail11",
+        "event2 location2 detail2",
+        "event3 location3 detail3",
+        "event4 location4 detail4",
+        "event5 location5 detail5",
+        "event6 location6 detail6",
+        "event7 location7 detail7",
+        "event8 location8 detail8",
+        "event9 location9 detail9"
+      ],
+      "merged_source_order": [
+        "chunk-5",
+        "chunk-9",
+        "chunk-11",
+        "chunk-2",
+        "chunk-10",
+        "chunk-4",
+        "chunk-3",
+        "chunk-1",
+        "chunk-0",
+        "chunk-6",
+        "chunk-8",
+        "chunk-7"
+      ],
+      "positional_mismatch_count": 11,
+      "queries_losing_true_source": 6,
+      "total_controlled_queries": 12,
+      "example": {
+        "query": "event0 location0 detail0",
+        "selected_sources": [
+          "chunk-5",
+          "chunk-9",
+          "chunk-11",
+          "chunk-2",
+          "chunk-10",
+          "chunk-4"
+        ],
+        "true_source": "chunk-0",
+        "wrong_description_source_pairs": 6,
+        "true_source_retained": false
+      },
+      "actual_path2chunk_sources": [
+        "seed-source",
+        "chunk-5",
+        "chunk-9",
+        "chunk-11",
+        "chunk-2",
+        "chunk-10",
+        "chunk-4"
+      ],
+      "paired_record_control_retained": 12
+    },
+    "first_edge_only": {
+      "expected_edge_sources": [
+        "edge-ab",
+        "edge-bc"
+      ],
+      "selected": [
+        "edge-ab",
+        "node-a",
+        "node-b",
+        "node-c"
+      ],
+      "second_edge_missing": true
+    },
+    "last_path_only": {
+      "earlier_path_score_components": [
+        9,
+        9
+      ],
+      "last_path_score_components": [
+        0,
+        0
+      ],
+      "selected": [
+        "seed",
+        "distractor"
+      ],
+      "earlier_evidence_missing": true
+    },
+    "description_cache_collision": {
+      "selected": [
+        "seed",
+        "evidence-b"
+      ],
+      "second_entity_source_missing": true,
+      "cause": "Distinct nodes use the first description string as cache key."
+    },
+    "in_memory_implementation_repairs": {
+      "all_edge_sources": [
+        "edge-ab",
+        "edge-bc",
+        "node-a",
+        "node-b",
+        "node-c"
+      ],
+      "all_path_sources": [
+        "seed",
+        "gold-evidence",
+        "distractor"
+      ],
+      "entity_key_cache_sources": [
+        "seed",
+        "evidence-b",
+        "evidence-c"
+      ],
+      "production_code_modified": false
+    },
+    "relation_fusion": {
+      "input_records": [
+        {
+          "description": "Alice invited Bob on January 1",
+          "source_id": "january",
+          "keywords": "invitation",
+          "weight": 1
+        },
+        {
+          "description": "Bob paid Alice on February 1",
+          "source_id": "february",
+          "keywords": "payment",
+          "weight": 1
+        }
+      ],
+      "merged_edge": {
+        "weight": 2,
+        "description": "Alice invited Bob on January 1<SEP>Bob paid Alice on February 1",
+        "keywords": "invitation<SEP>payment",
+        "source_id": "february<SEP>january"
+      },
+      "note": "Descriptions still contain dates/directions as text; structured record binding is absent."
+    }
+  },
+  "real_graph_fallback_probes": [
+    {
+      "query_id": "32",
+      "question": "Who introduced the bread delivery service and recommend Alice for the delivery?",
+      "gold_timestamps": [
+        "20260318_15:00",
+        "20260329_13:00"
+      ],
+      "fixed_seed": "\"ALICE\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-7caeaad985c94ff88810184741a0a0d5",
+        "chunk-5236b78b5d4233e67f96fd08819486b5"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260329_13:00"
+        ],
+        [
+          "20260531_08:01"
+        ]
+      ],
+      "gold_recall": 0.5,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    },
+    {
+      "query_id": "32",
+      "question": "Who introduced the bread delivery service and recommend Alice for the delivery?",
+      "gold_timestamps": [
+        "20260318_15:00",
+        "20260329_13:00"
+      ],
+      "fixed_seed": "\"BREAD DELIVERY\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-5236b78b5d4233e67f96fd08819486b5",
+        "chunk-b73e3ba6c4ff76878f47a5c79831bc0f"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260531_08:01"
+        ],
+        [
+          "20260502_08:14"
+        ]
+      ],
+      "gold_recall": 0.0,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    },
+    {
+      "query_id": "115",
+      "question": "What is the address where Li Hua wants the bread delivery to be made?",
+      "gold_timestamps": [
+        "20260314_17:00"
+      ],
+      "fixed_seed": "\"ALICE\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-7caeaad985c94ff88810184741a0a0d5",
+        "chunk-5236b78b5d4233e67f96fd08819486b5"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260329_13:00"
+        ],
+        [
+          "20260531_08:01"
+        ]
+      ],
+      "gold_recall": 0.0,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    },
+    {
+      "query_id": "115",
+      "question": "What is the address where Li Hua wants the bread delivery to be made?",
+      "gold_timestamps": [
+        "20260314_17:00"
+      ],
+      "fixed_seed": "\"BREAD DELIVERY\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-5236b78b5d4233e67f96fd08819486b5",
+        "chunk-b73e3ba6c4ff76878f47a5c79831bc0f"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260531_08:01"
+        ],
+        [
+          "20260502_08:14"
+        ]
+      ],
+      "gold_recall": 0.0,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    },
+    {
+      "query_id": "119",
+      "question": "What does Li Hua suggest to Hailey regarding the frequency of bread delivery?",
+      "gold_timestamps": [
+        "20260318_15:00"
+      ],
+      "fixed_seed": "\"ALICE\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-7caeaad985c94ff88810184741a0a0d5",
+        "chunk-5236b78b5d4233e67f96fd08819486b5"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260329_13:00"
+        ],
+        [
+          "20260531_08:01"
+        ]
+      ],
+      "gold_recall": 0.0,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    },
+    {
+      "query_id": "119",
+      "question": "What does Li Hua suggest to Hailey regarding the frequency of bread delivery?",
+      "gold_timestamps": [
+        "20260318_15:00"
+      ],
+      "fixed_seed": "\"BREAD DELIVERY\"",
+      "selected_sources": [
+        "chunk-e3f927937e7eeeda30e1cc187743da89",
+        "chunk-5236b78b5d4233e67f96fd08819486b5",
+        "chunk-b73e3ba6c4ff76878f47a5c79831bc0f"
+      ],
+      "selected_timestamps": [
+        [
+          "20260510_08:40"
+        ],
+        [
+          "20260531_08:01"
+        ],
+        [
+          "20260502_08:14"
+        ]
+      ],
+      "gold_recall": 0.0,
+      "all_gold_retained": false,
+      "scope": "isolated zero-path fallback, not full query pipeline"
+    }
+  ]
+}
